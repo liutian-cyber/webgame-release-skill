@@ -123,3 +123,24 @@ Scoped strategy-game case: actual fixed-browser touch path at 360×640 reached t
 Use [market selection](market-and-open-source.md), [cover and asset provenance](cover-and-assets.md), [mobile UI](mobile-ui-and-first-session.md), and [MVP production](production-and-technical-reuse.md) only where relevant. Default test screen sizes are starting checks; actual target platform/user requirements take precedence.
 
 **Separate human comprehension gate:** record uncoached first action, explanation, voluntary next run and alternatives; distinguish automation, owner feedback, recruited humans and natural cohort. See [competitive gameplay](competitive-gameplay.md). P0 functional touch PASS is not a learnability or aesthetic PASS. For spot-the-difference, audit every actual pair, contrast, precise regions/false differences, hints and complete transitions at actual mobile scale before expanding.
+
+## Motion comfort and readable feedback | 动态舒适度与可辨反馈
+
+This is a scoped game design and regression gate, not a claim of WCAG conformance. Treat the loss of a critical cue, unreachable essential control or broken core interaction as a blocker. For other comfort improvements state the scope and unresolved limitations.
+
+| Check | Evidence |
+|---|---|
+| Reduced motion | Respect system preference via CSS and, for canvas or scripted presentation, the corresponding media-query state. Remove nonessential decorative movement, scale, shaking and unnecessary flashes; preserve essential actor movement, interaction timing, outcomes and state. Compare real rendered normal/reduced paths. |
+| Readable events | Critical success, failure, progress and damage information must not depend solely on hue or audio. Use concise text/counts, distinct shapes and appropriate contrast; inspect actual grayscale/color-vision variants where feasible, and record anything not tested. Never claim screen-reader or all-device support based only on visual inspection. |
+| Touch targets | Measure actual visible CSS hit targets, spacing, viewport/toolbar overlap and dialog scroll with each language. Internal mobile goal: at least 48 CSS px and good spacing where feasible; if a smaller target is necessary, document why and test its interaction. WCAG 2.2 2.5.8 AA uses 24 CSS px with exceptions; enhanced AAA 2.5.5 uses 44 CSS px with exceptions. Do not conflate internal targets with legal requirements. |
+| Honest game state | Decorative presentation changes must not alter core simulation or outcome. Freeze the baseline, inspect source diff, execute comparable touch sequences, and record actual timer/score/progress. For wins, timeout losses, damage and restart, report separately which branches were exercised on the exact version. |
+
+A bounded internal example: an original portrait arcade candidate received a separate presentation-only revision. Two actual Chromium sessions at 360×640 reduced-motion and 390×844 normal motion ran 20.075 active seconds with the same planned touch path and matched 8 clears, 18 hits, 8/8 shield and upgrade choice. The reduced-motion decorative background stayed static while the normal background moved; essential actors and projectiles remained visible. Independent inspection found the text-based clear cue and shield count visible, rendered controls at least 48 CSS px across 10 measured states, and no observed width overflow or toolbar overlap. Source comparison showed only the HTML and game presentation code changed; assets, audio and simulation routines were unchanged. Different viewports/browser instances, cloud pauses, and limited duration mean this is not a controlled performance comparison. Damage cue was not encountered, full win/timeout was verified on the prior version only, and physical phone, natural player comprehension, color-vision variants, contrast audit and screen-reader use remain untested. The game stayed private.
+
+低动态模式：以实际媒体查询控制非必要的景滚、缩放、粒子等，不停止必要玩法和计时。结果/护盾/进度同时提供数字、文字或形态，不能只靠颜色和声音。触控目标内部建议尽量48 CSS像素与适当间距，真实双语小屏量测，不把内部门槛当法定合规。真实案例中两不同视口、模式各20.075有效秒，触控路径对应的8击败、18命中、8/8盾与强化相同，实见低动背景静止但角色/弹等必要动作保留。10状态实际目标≥48且无观察到的溢出/重叠。不同设备模拟与云负载不控，不能称帧率优化、真机、留存或完整无障碍通过。受击提示未实际触发；新版本未重测完整胜败（上版已实测），色觉变体/对比度/读屏未验，保持私有。
+
+Official primary references (read principles; do not copy protected text or code):
+- [MDN prefers-reduced-motion](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion)
+- [W3C WCAG 2.2 2.3.3 Animation from Interactions (AAA)](https://www.w3.org/WAI/WCAG22/Understanding/animation-from-interactions.html)
+- [W3C WCAG 2.2 1.4.1 Use of Color (A)](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html)
+- [W3C WCAG 2.2 2.5.8 Target Size (Minimum) (AA)](https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html).
