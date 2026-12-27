@@ -14,6 +14,30 @@
 
 **v1.1.5 release note / 更新日志：** Open-source methods are adopted only in small independently checked changes. Real internal browser A/B tests found two missing enemy sprites at a fixed 360-width test and enemy sprites disappearing under a fixed 390-width changed-background stress test (the background itself remained visible in both versions); substituting direct transparent PNG rendering for a complex SVG symbol reference in three places kept the same underlying art, world anchors and mechanics while restoring those specific visual elements. Separate work audited a 30-scene game with 270 authored differences, replaced six first-round selections and improved four local difference regions without regenerating artwork; actual small-screen interaction checked first play, replay discovery counts, next scene, synchronized zoom/hint/reload and immediate valid input after a mistake. This is scoped browser and authored-content evidence, not a general browser compatibility guarantee, universal player testing, retention, or commercial art approval. 中文：本版把开源学习变成可复现小变更与独立复核。正常360测试缺两敌兵，390背景变更压力下敌兵消失（前后两版背景本身均可见）；直接透明PNG替代三处复杂SVG引用恢复指定缺失敌兵；找茬30关270处真实素材审查后调整6项首轮选择、4处局部亮度，不再生成整图，并实测小屏首关、复玩图鉴、下关、提示同步缩放/刷新恢复及误点后正确点击。只证明限定环境和分支，不代表所有设备、真实玩家、留存或商业美术达标。
 
+## Built from real mistakes, not a generic prompt collection / 真实踩坑形成的流程，不是通用提示词
+
+We started a small mobile-first HTML5 game studio with AI-assisted development. Early prototypes clipped rooms on phones, lost visual clarity when assets were placed on the map, confused players with rules that passed simulations, and failed to make the first win rewarding. That is why we built a reproducible workflow.
+
+1. **Start with demand.** Compare public charts, similar games and player complaints. An inviting cover, clear first action, satisfying first success and a reason to return matter more than a running prototype.
+2. **Design for real screens.** Midnight Shelter clipped the right-side rooms and moved monsters out of view; a stable full-map layout tested at 360/390 CSS pixels fixed the observed issue in those browser tests. Upgrades must visibly change, with clear combat sound and hit feedback.
+3. **Honest goals and rules.** Verify actual monster elimination versus timeout defeat, and Mahjong Night's legitimate Hu versus challenge-target scoring. Check Chow/Pong/Kong, replacement draws, fan breakdown and celebration independently.
+4. **Replay.** Hidden Little Town grew to 30 distinct original scenes and 270 local differences; next scene, synchronized zoom, hints, progress and replay collection were tested in scoped browser interactions. Riverhold's missing enemy sprites were restored with direct raster rendering, and actual cargo-return victory and timeout defeat were checked. Riverhold's commercial visuals still need work; it is not a released success story.
+5. **Protect time and money.** Separate mock SDK tests from official non-billable tests, grant rewarded ads only on genuine callbacks, test cancel/failure/duplicates, and distinguish drafts, review, qualification, publication and real human results.
+
+This skill records a workflow from research, original art/cover/UI, first-level design and bilingual mobile QA, commercial asset/audio rights, SDK adaptation and store release to feedback-driven iteration. No revenue guarantee.
+
+我们从零做移动端HTML5小游戏，希望成为可商业化的产品。早期手机裁切、地图素材模糊、模拟测试正常但玩家看不懂、通关无爽感，促成这套可复现的验收方法。
+
+1. **先对比排行榜和差评再选题。** 封面简介、第一步、首胜、复玩都要设计。
+2. **真实屏幕验收。** 《午夜避难所》曾右侧房间被裁、怪物跑出视线，实测360/390 CSS像素浏览器尺寸修复观察到的布局问题；升级外观和战斗音效应当明显。
+3. **规则与目标分开。** 实际击杀与超时判负严格区分。《麻将之夜》把合法胡牌与闯关目标分开，并验证吃碰杠、补牌、番型与庆祝。
+4. **复玩质量。** 《寻物小镇》扩充为30个不同原画场景、270处差异，限定浏览器分支检查切关、双图同步缩放、提示、存档和复玩图鉴。Riverhold修复敌兵渲染消失，真实验证货队往返胜利与超时失败，但商业美术仍需提高，并未商业发布。
+5. **保护时间和金钱。** 严格区分广告模拟与官方非计费验证，只在真实奖励回调时发奖，测试失败、取消与重复回调；区分草稿、审核、资格、公开与真实收入留存。
+
+将选题、原画封面UI、首关、双语手机浏览器验收、商用图音许可、平台SDK和发布、反馈迭代都固化为可复现流程。不承诺收入。
+
+**Free download / 免费下载：** [Frozen release v1.1.5](https://github.com/liutian-cyber/webgame-release-skill/releases/tag/v1.1.5). The release ZIP remains unchanged; this README adds context only. 发行包未变，此处仅补充研发经历。
+
 Start with [SKILL.md](SKILL.md); read only relevant references:
 - [Market and open-source research](references/market-and-open-source.md) / 市场调研、选题评分与开源
 - [Cover and assets](references/cover-and-assets.md) / 封面与商用权利
