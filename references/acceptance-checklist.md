@@ -76,3 +76,5 @@ Implementation references, not mandatory engine changes or licensed asset source
 |Data / 复盘|Actual platform data, acquisition window, metric definitions, real sessions/players distinct and actual reported income; no invented growth.|
 
 Use [market selection](market-and-open-source.md), [cover and asset provenance](cover-and-assets.md), [mobile UI](mobile-ui-and-first-session.md), and [MVP production](production-and-technical-reuse.md) only where relevant. Default test screen sizes are starting checks; actual target platform/user requirements take precedence.
+
+**Separate human comprehension gate:** record uncoached first action, explanation, voluntary next run and alternatives; distinguish automation, owner feedback, recruited humans and natural cohort. See [competitive gameplay](competitive-gameplay.md). P0 functional touch PASS is not a learnability or aesthetic PASS. For spot-the-difference, audit every actual pair, contrast, precise regions/false differences, hints and complete transitions at actual mobile scale before expanding.

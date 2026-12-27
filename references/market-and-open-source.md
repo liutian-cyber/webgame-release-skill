@@ -64,3 +64,5 @@ Trailcase received a slightly stronger internal assessment because it could expr
 ### Historical product lesson | 真实经验
 
 A convenience-store implementation passed extensive automated level tests but the owner rejected it as uninteresting. This showed that technical completeness is not sufficient. Real Chinese mahjong, American mahjong and solitaire are separate audiences; not all mahjong interest is evidence of Chinese-rule demand. Validate the specific mechanic and real first-session value first.
+
+**Before implementation:** [Competitive gameplay](competitive-gameplay.md) converts comparable mechanics and dated reviews into original choices, consequences and independent learnability/replay gates. A list of complaints is not a product design.
