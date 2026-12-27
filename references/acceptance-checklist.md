@@ -19,9 +19,30 @@ P0 = 不通过就不发布；前置视觉P0及持久化P0不通过还阻止下�
 |真实反馈|攻击实际命中→相应音效/血量变化；升级实际属性和可见外观变强；胡牌/找对/过关真实事件→明显标记、声音、庆祝和奖励。禁止虚构胜利、只报数字、结果不清楚。|
 |状态|胜利与失败互斥；最后一次真实touch必须保留庆祝弹窗，不得由同一触摸后继click误关闭、跳关或重玩；之后新手势/键盘正常操作，自动过关在声明时间内才发生且可取消。暂停冻结时间和玩法动画/音效；后台冻结、恢复稳定；重载保存进度/设置，重开仅由玩家明确操作；下关入口永远可找到，自动推进可取消。|
 |音频|原创或允许商用音乐与音效，各自可明确控制；浏览器首次手势解锁；背景音不盖过动作反馈，不持续嘈杂；暂停/后台/平台广告时停音。至少一次真人实际听感核对或明确未验。|
-|广告|主动选择的激励广告，完整官方奖励回调后才兑现；不强制、不假装广告或假发奖励、不叠加/重复；中断/无填充保持可玩；广告期间暂停和禁输入，结束后恢复。插屏仅在平台允许的自然间隔，前两次结果优先不打扰；准确跟踪真实SDK状态。|
+|广告|按[广告P0分层](marketplace-release.md#ad-p0-evidence-and-recovery--广告故障分层验收)验证单请求/去重、真实官方奖励完成、正常无库存/频控、失败/超时/取消、后台/重载、暂停原因/音量/存档恢复、实际移动端广告覆盖与关闭。Mock/官方非计费测试/自然上线证据分开；广告破图及未复现用户反馈保持-open，不可假测计费或收益。广告免费版验证无SDK/请求后才标N/A。|
 |稳定性|启动/主循环/胜负/重开无阻塞报错、无无限循环、无持续增长的粒子/监听器；正确处理缺失素材、断网和SDK不可用。60fps是目标，必须说明测试设备/采样，不能只因模型跑通就宣称中档手机60fps。|
 |打包/平台|根index.html和必要资源齐全、ZIP CRC有效、无秘密/私有历史/测试桩、无不相关SDK。新版平台实际加载且点击成功，官方检查如需须完成。未经授权不要收费/改变协议。|
+
+### Camera, scale and event-driven motion P0 | 真实游戏镜头、比例及动作门
+
+For dynamic world games, expand the in-context visual gate with these four measurable checks (apply relevant equivalents to other genres):
+
+1. **Stable camera and controls / 稳定镜头与控制。** Record real input against world/map and HUD anchors through combat, build, pause, and viewport-height/inset changes. Without intentional camera input or a clearly signaled designed transition, the world must not jump, zoom, reset or unexpectedly change composition. Test the minimum supported viewports; preserve essential controls, inspect geometry over time and check whether world/entity nodes are unnecessarily replaced. Distinguish browser emulation from actual physical-device verification.
+2. **Shared world scale and anchors / 世界比例与脚点统一。** Use a consistent world-unit scale, projection, lighting, and believable entity footprints; anchor sprite frames at their feet/base, preserve anchor across different animation frames and facing, and sort occlusion by actual ground contact. At real CSS size/DPR, the target, action silhouette and routing must remain legible; asset-sheet quality alone does not prove integration quality.
+3. **Real movement and attack / 真实移动与攻击。** Use distinct, readable poses/state transitions for idle, locomotion, windup, strike and recovery as the mechanic needs. Verify actual input and animation timing against hit, target and HP/state changes, including pause/resume and interruption. Static sprites merely sliding or HP decreasing without a real attack pose do not satisfy the motion gate. A limited number of directions/frames may be acceptable only if the actual target-size result is clear; record the real count, not the intended artwork specification.
+4. **Cohesive live UI / 整体视觉协调。** Judge the final integrated screen and real interaction, not an isolated render or engine demo: camera scale, terrain, entities, HUD and controls must feel like one coherent playable world. Compare the actual target viewport against the previously researched comparable works for composition and readability without copying assets. An independent aesthetic rejection or unresolved user-reported defect remains HOLD; camera, animation, error-free execution or simulated victory cannot by themselves establish commercial visual readiness.
+
+Implementation references, not mandatory engine changes or licensed asset sources: [Phaser official isometric depth-sorting example](https://phaser.io/oss/examples/v4.1.0/depth%20sorting/view/isometric-map) (ground-related depth), [PixiJS animated-sprite guidance](https://github.com/pixijs/pixijs-skills/blob/main/skills/pixijs-scene-sprite/references/animated-sprite.md) (frame sequences). Use compatible original/licensed assets and existing architecture; do not copy third-party code or artwork without checking license.
+
+**Observed case / 真实案例（未发布）:** An earlier RTS candidate was rejected by its owner after physical-phone play: unexpected screen changes, poor proportions, attack sprites without visible attack poses and an incoherent interface. An isolated camera revision corrected three identified jump-screen sources. Browser emulation at 360×640 and 390×844 each captured at least 23.7 seconds and 22 measurement samples with fixed viewBox, unchanged terrain/guard nodes, simulated viewport height reduction (660 to 605 and back), Attack/Build/pause actions, visible controls and no observed errors. Separately, a new original four-character sheet was processed into 20 RGBA fixed-foot-anchor pose frames (idle, two walk poses, windup, strike; two horizontal facings, not eight). Two touch-driven browser combat wins took about 58 and 57 seconds, with 17 and 13 actual hit events respectively (30 total: cavalry 11, guard 7, archer 2, enemy 10), actual attack poses aligned with HP events, pause freeze, no observed errors or external network requests, and a real 22-second recording. These are browser-side camera and animation findings only, not a guarantee of a physical-phone fix. The overall art was still below the required commercial standard, and the final integrated UI needed renewed visual and dynamic verification. 中文：旧RTS版真机被否，存在跳屏、比例失衡、无攻击姿态与界面割裂。分离镜头候选定位三处跳屏原因；小屏浏览器模拟两轮各≥23.7秒、22次采样，viewBox/地形与卫兵节点稳定，模拟高度660→605→恢复，真实攻击/建造/暂停操作可见、0报错。原创四角色20固定脚锚RGBA姿态帧（待机、两步行、蓄势、出击），仅2水平朝向；两场真实触控浏览器胜利约58/57秒、17+13真实命中（骑兵11/卫兵7/弓兵2/敌10），姿态与HP事件同步、暂停冻结、0报错及外网请求，留22秒实际录像。仅验证浏览器中的局部镜头/动画机制；不保证物理手机问题解决，更未通过整体商业美术及最终合并界面复验，不应发布。
+
+**Merged-candidate follow-up / 合并版复验：** The integrated private revision subsequently passed both 360 and 390 CSS-width camera checks and a real touch-driven 390-width browser victory in 58.76 game seconds, with 16 actual strike events and a frozen pause state. The separate independent quality review still allowed private evaluation only, not commercial readiness. Real-device feedback and aesthetic review remain separate from browser metrics.
+
+### Replay motivation and commercial UX | 再玩动力与商业体验门
+
+- In addition to a genuine first win, design and actually play several consecutive runs: keep basic controls fair and understandable, but let meaningful choices, goals, challenges, discoveries, rewards or other system interactions change the next run. Avoid counting a cosmetic reskin, renamed stage, random unfairness, or another hand-pattern label alone as meaningful variation.
+- During a first-session or repeated-run playtest, observe whether a player can understand why another run is worth starting, choose it voluntarily, and discover a visibly different consequence. Record which options appeared, what action changed which state, time-to-first satisfying event, abandonment point, and voluntary replay; distinguish actual observations from the intended design. Do not imply a retention percentage from one tester or a simulated victory.
+- Commercial UX is a separate decision: evaluate first-glance appeal, clear tradeoffs/progression, satisfying real feedback, desire to replay, and overall visual cohesion at the actual device size. Internal successful runs justify technical readiness only; if independent quality review still rejects the game, keep it private. Actual cohorts and platform-defined retention/earnings are measured only after legitimate exposure. 中文：先验证首次胜利，再实玩连续几局，检验真实选择、目标、挑战、发现或奖励是否产生下一局的新鲜结果，不只换皮、换关名、换胡牌名。记录玩家是否自愿再开及原因、实际状态和放弃点，不能把模拟或单个测试者当留存。商业体验与技术通过独立判断；未达标仍限私测，只有实际平台自然数据才可证明留存及收益。
 
 ## 验收记录模板
 
@@ -30,7 +51,7 @@ P0 = 不通过就不发布；前置视觉P0及持久化P0不通过还阻止下�
 - 测试矩阵（真实设备/模拟设备/平台、分辨率、语言、模式）：
 - 实际操作：起局→玩法→首胜或明确失败→继续/重玩→暂停→重载→语言/音量。
 - 规则模拟：测试名称、样本规模、失败与复测；明确“MODEL ONLY”。
-- SDK：mock状态和官方测试状态分别列出，记录回调和状态恢复。
+- SDK广告P0：候选SHA和SDK版本，mock/官方非计费测试/自然真实观测分列，实际请求→状态序列→终态及原因，音量/计时/输入、存档及奖励差值，设备/视口、广告容器截图/视频、未解决真机反馈；绝不制造生产计费请求或收益。
 - 真实试听/录像/截图/错误日志位置：
 - 独立视觉P0：两参照→原创落实证据，实际原尺寸合成、有效主体尺寸、评审者及逐项结果；动态片段起止/实际输入/问题时间点、固定锚点和运动检查、证据类型及真实设备/模拟区别、未复现反馈的处理状态；不得将技术通过当美术通过。
 - 持久化P0：原始字节/候选/证据备份身份、SHA256、大小、读回结果、恢复路径；未验阻止下一阶段。
