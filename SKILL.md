@@ -2,7 +2,7 @@
 name: webgame-release-skill
 description: Research, select, design, build, test, and release mobile-first HTML5 casual games. Use for new games or updates involving market evidence, visual direction and cover art, first-session playability, commercial asset rights, reproducible QA, ethical ads, marketplace packaging, and evidence-based iteration. Do not use for unrelated websites or equate a smoke test with market demand.
 metadata:
-  version: "1.1.4"
+  version: "1.1.5"
   language: "en, zh-CN"
   updated: "2026-12-27"
 ---
@@ -33,7 +33,7 @@ metadata:
 
 ## 3. Build only what the gate needs | 研发门
 
-Read [production-and-technical-reuse.md](references/production-and-technical-reuse.md) to select the engine, reuse components and define MVP scope. For existing genres, read the matching section in [game-profiles.md](references/game-profiles.md). Split game rules, UI/state, assets, save/migration, audio and platform adapters. One owner per code or art edit; independent review. Preserve proven quality and avoid duplicate tests. Tools must be legal, authorized and within budget.
+Read [production-and-technical-reuse.md](references/production-and-technical-reuse.md) to select the engine, reuse components and define MVP scope. For existing genres, read the matching section in [game-profiles.md](references/game-profiles.md). Split game rules, UI/state, assets, save/migration, audio and platform adapters. One owner per code or art edit; independent review. Preserve proven quality and avoid duplicate tests. For open-source learning, handle one bounded topic and relevant primary repository/revision/license at a time: report actual source observation → original adaptation hypothesis → independent before/after verification on the same frozen input → minimal applied change with measured result and rollback. Do not import code, change engines or expand scope merely because a repository is popular. Record a verified reusable lesson in the Skill only after the evidence is checked; mark untested proposals separately. See [raster visibility and visual regression](references/acceptance-checklist.md#raster-visibility-regression--栅格可见性回归). 中文：分批学习开源、逐项给出源/许可及拟应用点，独立用同条件前后实测，小改动真实应用并保存证据/回滚，确认后才沉淀Skill；不因星标数盲目迁移引擎。 Tools must be legal, authorized and within budget.
 
 优先低成本且已验证的技术路线：先定艺术与操控首屏、规则和美术同步验证一局后再扩关、按真实交互和试玩反馈扩展。不同模型/协作者按实际可用能力分工，禁止假装已经调用或无依据宣称提速。
 
