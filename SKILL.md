@@ -2,7 +2,7 @@
 name: webgame-release-skill
 description: Research, select, design, build, test, and release mobile-first HTML5 casual games. Use for new games or updates involving market evidence, visual direction and cover art, first-session playability, commercial asset rights, reproducible QA, ethical ads, marketplace packaging, and evidence-based iteration. Do not use for unrelated websites or equate a smoke test with market demand.
 metadata:
-  version: "1.1.5"
+  version: "1.1.6"
   language: "en, zh-CN"
   updated: "2026-12-27"
 ---
@@ -12,6 +12,8 @@ metadata:
 **Outcome:** a playable game someone wants to open and continue, backed by reproducible quality checks and independently verified release status. Reuse proven work; spend no new money or publish externally without the owner's authorization. No promised income, guaranteed demand, or invented evidence.
 
 **目标：** 做玩家愿意点击、愿意继续玩、可合法商业发行且有证据支撑的游戏。复用可靠成果、控制成本；付费或发布须取得所有者授权，不承诺收入，不编造数据。
+
+**First non-negotiable P0: rights and originality, before visual quality, gameplay appeal or commercialization.** Verify original authorship or the exact commercial-use license/client authorization and provenance for each image, audio, font, code dependency, character and name. Learn from mechanics, not protected expression, brands/IP, recognizable melodies or competitor assets. Isolate or replace any uncertain rights before external release; do not promise absolute legal safety or silently change licensing. 中文：版权及权属P0优先于美术、玩法和商业效果。逐项核实原创归属或明确商用许可（图、音频、字体、代码、角色、名称）；只借鉴机制，不复制受保护表达、品牌/IP、可辨旋律及竞品素材。权利不明隔离/替换且不发布；不承诺绝对无法律风险、不擅改许可。
 
 ## 1. Start with intent and evidence | 立项与证据
 
@@ -44,6 +46,8 @@ Read [acceptance-checklist.md](references/acceptance-checklist.md): P0 gate, P1 
 1. **Rules/model:** deterministic fixtures, invariants, legal wins, save migration, reward state, failing seeds and regressions.
 2. **Real browser/player path:** fresh startup and first completion on actual mobile viewport, touch, status, audio, pause, resume, reload, language, recovery, next level. Mark device/browser, screenshot/recording and limitations.
 3. **Platform:** current candidate in official sandbox/preview; root entry, SDK init/ready, ads/no-fill/cancel/recovery, save/reload and version. Never call a mock real platform certification.
+
+For asynchronous essential scene assets, apply the [transactional scene-load P0](references/acceptance-checklist.md#transactional-scene-load-p0--弱网原子切关): decode all needed assets, commit only the current request, preserve the last playable state and Retry on failure. Test real browser failures and out-of-order results separately from model mocks. 中文：异步关键素材完整解码、仅当前请求提交；失败保留旧图及进度、支持重试并实测网络失败和乱序，不用mock代替。
 
 Run python scripts/validate_release_zip.py candidate.zip for structure and static HTML references. Dynamic resources, rights, gameplay, retention and SDK status require separate checks. Mark each check PASS / FAIL / BLOCKED / NOT TESTED; unresolved P0 stops public release; visual P0 also stops owner acceptance links and content expansion.
 
