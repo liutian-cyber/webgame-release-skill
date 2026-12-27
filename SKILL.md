@@ -2,7 +2,7 @@
 name: webgame-release-skill
 description: Research, select, design, build, test, and release mobile-first HTML5 casual games. Use for new games or updates involving market evidence, visual direction and cover art, first-session playability, commercial asset rights, reproducible QA, ethical ads, marketplace packaging, and evidence-based iteration. Do not use for unrelated websites or equate a smoke test with market demand.
 metadata:
-  version: "1.1.2"
+  version: "1.1.3"
   language: "en, zh-CN"
   updated: "2026-12-27"
 ---
@@ -57,7 +57,7 @@ A cloud scratch directory is temporary, even when reconnecting shows the same pa
 
 ## 5. Package and release conditionally | 发行门
 
-Read [marketplace-release.md](references/marketplace-release.md) before platform work. Produce a clean standalone artifact plus independent SDK editions, each with ZIP/SHA and rollback. Confirm current official media specs, mobile and landscape layout, rights, pricing/eligibility, privacy/AI disclosure, authentic screenshots and gameplay video, and authorization to upload/submit/publish. Reuse existing project records. Record exact status; a qualification link or review queue is not public commercial release. Preserve old public version if the new candidate is blocked.
+Read [marketplace-release.md](references/marketplace-release.md) before platform work, including its ad P0 evidence and recovery matrix for monetized editions. Produce a clean standalone artifact plus independent SDK editions, each with ZIP/SHA and rollback. Confirm current official media specs, mobile and landscape layout, rights, pricing/eligibility, privacy/AI disclosure, authentic screenshots and gameplay video, and authorization to upload/submit/publish. Reuse existing project records. Record exact status; a qualification link or review queue is not public commercial release. Preserve old public version if the new candidate is blocked.
 
 按当天官方要求分别制作各平台包；不把送审、资格流量、正式发布、实际赚到钱混为一谈。平台广告只能使用其官方SDK，不能假广告，不得绕过访问控制或强行点击遮罩。
 
