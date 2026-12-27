@@ -1,8 +1,8 @@
 # Webgame Release Skill | 网页小游戏研发发行标准
 
-**Version 1.1.0 · 2026-12-27** — free public, evidence-first game direction selection, original commercial-use cover/thumbnail art, mobile UI and first-session quality, lean MVP production, reproducible testing, platform release and feedback.
+**Version 1.1.1 · 2026-12-27** — free public, evidence-first game direction selection, original commercial-use cover/thumbnail art, mobile UI and first-session quality, lean MVP production, reproducible testing, platform release and feedback. Adds independent visual P0 and verified durable checkpoints before expansion, owner acceptance or upload.
 
-**中文版：** 免费公开的网页小游戏全周期方法。先用真实竞品证据选择方向，再制作原创有许可封面与手机UI、完成首局试玩、分层质检、按各平台实际要求发行，依据真实反馈迭代。
+**中文版：** 免费公开的网页小游戏全周期方法。先用真实竞品证据选择方向，再制作原创有许可封面与手机UI、完成首局试玩、独立美术P0和持久化验收、分层质检、按各平台实际要求发行，依据真实反馈迭代。
 
 Start with [SKILL.md](SKILL.md); read only relevant references:
 - [Market and open-source research](references/market-and-open-source.md) / 市场调研、选题评分与开源

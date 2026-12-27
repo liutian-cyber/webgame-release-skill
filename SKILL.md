@@ -2,7 +2,7 @@
 name: webgame-release-skill
 description: Research, select, design, build, test, and release mobile-first HTML5 casual games. Use for new games or updates involving market evidence, visual direction and cover art, first-session playability, commercial asset rights, reproducible QA, ethical ads, marketplace packaging, and evidence-based iteration. Do not use for unrelated websites or equate a smoke test with market demand.
 metadata:
-  version: "1.1.0"
+  version: "1.1.1"
   language: "en, zh-CN"
   updated: "2026-12-27"
 ---
@@ -25,28 +25,35 @@ metadata:
 
 - Read [cover-and-assets.md](references/cover-and-assets.md) for covers, visual references, AI art, attribution and commercial-use verification.
 - Read [mobile-ui-and-first-session.md](references/mobile-ui-and-first-session.md) for first-screen hierarchy, portrait/landscape, touch sizes, localization, first-level feedback and rewards.
+- **P0 visual and persistence gate before scaling or owner acceptance:** inspect actual rendered game views of two comparable free publicly accessible games (dated links, transferable principles, no copied assets). Make an original art brief and one playable first screen/core loop at intended quality. A reviewer other than its maker must inspect real rendered 360×640, 390×844 and target desktop screens and real action/upgrade/win feedback against [the visual gate](references/mobile-ui-and-first-session.md#0-p0-visual-approval--前置美术门). Any FAIL/BLOCKED/NOT TESTED → no owner acceptance link, expansion, final promotional claim, or public release. Functional PASS cannot override art failure.
 - Deliver a visual direction, actual playable first screen and one complete core loop before scaling levels. Default to English for an overseas audience; provide accurate Chinese switching and translation of published English text where requested. All menus, actions, help, rules and results must use the selected language.
 - Let a player understand, act, succeed or fail honestly, recover, and choose whether to continue. No fake victory, copied art, mandatory ads or endless setup.
 
-先做可触控的首屏与一局，用原创或许可明确的资产构建统一的配色、材质、按钮、图标、反馈与结算页；广告不能是通关必需项。海外市场默认英文，中文即切即用，按实际视口证据验收。
+先观察两个同类免费公开游戏的实画面、定原创美术方向、做高质量可触控首屏与一局；独立审美验收实际360/390/桌面视口及操作反馈。审美P0未通过就不扩关、不交用户验收链接、不公开发布，功能通过不得抵消。用原创或许可明确的资产构建统一的配色、材质、按钮、图标、反馈与结算页；广告不能是通关必需项。海外市场默认英文，中文即切即用，按实际视口证据验收。
 
 ## 3. Build only what the gate needs | 研发门
 
 Read [production-and-technical-reuse.md](references/production-and-technical-reuse.md) to select the engine, reuse components and define MVP scope. For existing genres, read the matching section in [game-profiles.md](references/game-profiles.md). Split game rules, UI/state, assets, save/migration, audio and platform adapters. One owner per code or art edit; independent review. Preserve proven quality and avoid duplicate tests. Tools must be legal, authorized and within budget.
 
-优先低成本且已验证的技术路线：先一关后多关、先规则后美化、按真实交互和试玩反馈扩展。不同模型/协作者按实际可用能力分工，禁止假装已经调用或无依据宣称提速。
+优先低成本且已验证的技术路线：先定艺术与操控首屏、规则和美术同步验证一局后再扩关、按真实交互和试玩反馈扩展。不同模型/协作者按实际可用能力分工，禁止假装已经调用或无依据宣称提速。
 
 ## 4. Prove quality at three separate layers | 测试门
 
-Read [acceptance-checklist.md](references/acceptance-checklist.md): P0 gate, P1 improvements, M post-release metrics. Keep independent evidence for:
+Read [acceptance-checklist.md](references/acceptance-checklist.md): P0 gate, P1 improvements, M post-release metrics. Keep the distinct visual P0 review in addition to independent evidence for:
 
 1. **Rules/model:** deterministic fixtures, invariants, legal wins, save migration, reward state, failing seeds and regressions.
 2. **Real browser/player path:** fresh startup and first completion on actual mobile viewport, touch, status, audio, pause, resume, reload, language, recovery, next level. Mark device/browser, screenshot/recording and limitations.
 3. **Platform:** current candidate in official sandbox/preview; root entry, SDK init/ready, ads/no-fill/cancel/recovery, save/reload and version. Never call a mock real platform certification.
 
-Run python scripts/validate_release_zip.py candidate.zip for structure and static HTML references. Dynamic resources, rights, gameplay, retention and SDK status require separate checks. Mark each check PASS / FAIL / BLOCKED / NOT TESTED; unresolved P0 stops public release.
+Run python scripts/validate_release_zip.py candidate.zip for structure and static HTML references. Dynamic resources, rights, gameplay, retention and SDK status require separate checks. Mark each check PASS / FAIL / BLOCKED / NOT TESTED; unresolved P0 stops public release; visual P0 also stops owner acceptance links and content expansion.
 
 严格分开规则模拟、真实浏览器试玩、官方平台测试。当前版本必须实测；旧版100%、模型模拟、测试广告均非新版真实市场证据。未测就是未测，不能以截图、上包或宣传文案替代实操。
+
+## 4a. P0 durable checkpoints | 持久化门（全过程）
+
+A cloud scratch directory is temporary, even when reconnecting shows the same path. Immediately after creating each irreplaceable original art master/audio source, runnable source checkpoint, frozen candidate ZIP, and real QA screenshot/recording/report, save original bytes into authorized private Library or an authorized versioned repository. **Before** further generation, merging, moving to the next stage, handing off independent QA, or uploading externally, obtain the receipt/revision and **read back into a fresh directory; compare SHA-256, size and exact artifact identity**. Keep a durable manifest (version, path/name, digest, byte count, backing/library IDs or commit/path, verification time/status, nonsecret recovery steps). Never assume upload attempt, same filename, local path, memory, or a remote preview proves backup. Use [the checkpoint procedure](references/production-and-technical-reuse.md#6-p0-durable-checkpoint--持久化验收). If missing, denied, mismatched, or interrupted, stop dependent work with BLOCKED and recover the last verified revision; don't recreate an allegedly identical original or call past QA valid for new bytes.
+
+云电脑临时目录会丢失，即使路径原样恢复。原图/原始音频、每个可运行源码里程碑、冻结候选ZIP、真实截图/录像/QA报告一生成就立即保存到获准的私有Library或版本仓库；在继续创作、合并、交接、切阶段或外部上传前，必须取得保存凭据并从新目录读回，对比SHA256、字节数及身份，记录持久化清单。保存尝试不等于可恢复。未验、丢失、失败、哈希不一致即P0阻塞下一阶段；恢复确切版本，不能用重做成果当原件或沿用旧QA。不要上传密钥、账号或未经授权的私有资料到公开仓库。
 
 ## 5. Package and release conditionally | 发行门
 
