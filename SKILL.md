@@ -2,7 +2,7 @@
 name: webgame-release-skill
 description: Research, select, design, build, test, and release mobile-first HTML5 casual games. Use for new games or updates involving market evidence, visual direction and cover art, first-session playability, commercial asset rights, reproducible QA, ethical ads, marketplace packaging, and evidence-based iteration. Do not use for unrelated websites or equate a smoke test with market demand.
 metadata:
-  version: "1.1.7"
+  version: "1.1.8"
   language: "en, zh-CN"
   updated: "2026-12-28"
 ---
@@ -50,6 +50,8 @@ Read [acceptance-checklist.md](references/acceptance-checklist.md): P0 gate, P1 
 3. **Platform:** current candidate in official sandbox/preview; root entry, SDK init/ready, ads/no-fill/cancel/recovery, save/reload and version. Never call a mock real platform certification.
 
 For a rendering or performance change, apply the [rendered-performance regression gate](references/acceptance-checklist.md#rendered-performance-regression--真实画面性能回归). An apparently faster blank or wrong layer is a failed test, not an improvement. 中文：优化先验证真实画面和动作完整；空白或错层产生的虚高帧率无效。
+
+For motion comfort and readable event feedback, use the independent [actual-motion and input gate](references/acceptance-checklist.md). Respect reduced-motion preference for nonessential animation, keep essential game motion and state feedback intact, convey critical information through text or shape as well as color, and measure reachable controls at the actual CSS size. 中文：必要动作保留、非必要景滚/粒子/抖动可减停；重要状态不可只靠颜色，实际测触控目标大小与重叠。
 
 For asynchronous essential scene assets, apply the [transactional scene-load P0](references/acceptance-checklist.md#transactional-scene-load-p0--弱网原子切关): decode all needed assets, commit only the current request, preserve the last playable state and Retry on failure. Test real browser failures and out-of-order results separately from model mocks. 中文：异步关键素材完整解码、仅当前请求提交；失败保留旧图及进度、支持重试并实测网络失败和乱序，不用mock代替。
 
