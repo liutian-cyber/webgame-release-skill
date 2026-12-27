@@ -31,3 +31,36 @@
 ## 协作与额度
 
 市场、竞品、文案可优先交给具备相关访问能力的研究模型；编码用适合现有代码的模型；美术可用已授权商业使用素材或原创生成；独立测试多模型互查；主协调者负责整合、源版本、权限、最终签收。没有真实连接或免费额度就如实标记；不要求用户来回复制，不为额度无限轮询，不伪造外部模型回执。可复用的组件、代码、许可清单和失败经验归档，减少重复实现。
+
+## 1.1 Evidence-first selection and scoring | 证据优先选题
+
+**Research / 调研:** decide audience, market, input device, actual target platforms, budget ceiling, time and expected session length. On authorized public platforms, capture recent category rankings/trending samples and preferably at least 3 truly comparable games. Observe real product page, ranking/ratings/labelled plays, date/region and links; play a comparable or open actual gameplay where accessible. Do not call views, votes, impressions, stars or install estimates active players. Review counts indicate category interest, not retention or revenue.
+
+**Complaint extraction / 抱怨提炼:** read recent positive and critical reviews, group recurring issues (tutorial, difficulty, lag, touch, forced ads, repeating levels, language, save loss); separate direct observation, paraphrased complaint and hypothesis, never invent reviews or frequency. If actual reviews are inaccessible, mark the gap. Translate each real complaint into a test: “small buttons” → 48px frequent controls and mobile real-touch test, “same scene repeated” → 3 truly distinct prototype scenes, “ad stuck” → complete/skip/no-fill/reload tests.
+
+**Direction decision card / 立项卡:** target player, 3 actual comparable links/date/data definitions, two strongest needs/opportunities, one differentiating action, core loop, first 30 seconds and actual first win plan, replay benefit, commercial rights and platform eligibility, estimated budget and prototype stop condition, confidence/evidence limits. Don't clone a popular game's name, art, level or protected expression. Choose at most 3 supporting features. Reject concepts with no clear player action, unverified required rights, unacceptable cost, inaccessible essential platform or no competent development route.
+
+### Subjective scoring example (not player data) | 主观决策评分
+
+Score 0–5: 0 absent/fatal, 1 weak, 2 plausible but unverified, 3 observable, 4 strong, 5 unusually strong. Use the same rubric for alternative directions. Proposed weighted rubric: market evidence 25, development feasibility 25, first-session/touch 20, replay/ad suitability 20, original cover/differentiation 10. Weighted result = sum(score/5 × weight). Unknown dimensions ≤2 by default. Scores are an internal hypothesis to decide where to prototype, not scientific measurements or revenue forecasts.
+
+Historical actual research snapshot as of 2026-12-27 (public ratings/votes, NOT player counts):
+- [Dungeons & Bags](https://www.crazygames.com/game/dungeons-and-bags): 9.0/9,212 votes, reference for packing/placement.
+- [Kiomet](https://www.crazygames.com/game/kiomet-com): 8.9/93,257 votes, reference for light real-time strategy.
+- [Railway Bridge](https://www.crazygames.com/game/railway-bridge): 8.2/7,041 votes, reference for bridge puzzle.
+
+Illustrative internal direction assessment from that research, no actual retention measurement:
+
+|Concept 方向|Market 市场 /25|Feasibility 可行 /25|First/touch 首局触控 /20|Replay/ads 重玩广告 /20|Original cover 原创差异 /10|Subjective total 主观合计|
+|---|---:|---:|---:|---:|---:|---:|
+|Trailcase (travel packing puzzle, 旅行收纳)|4/5|5/5|5/5|4/5|4/5|89|
+|Riverhold (light RTS, 轻量即时策略)|5/5|3/5|4/5|5/5|4/5|84|
+|Little Crossings (bridge puzzle, 桥梁解谜)|4/5|3/5|4/5|4/5|4/5|75|
+
+Trailcase received a slightly stronger internal assessment because it could express one-tap/drag puzzles in a low-cost visual prototype. **This is a preference for prototype priority, not evidence it outperforms existing games.** Rating/vote counts are neither comparable active-player counts nor known earnings.
+
+**Go/no-go hypothesis / 继续或停止：** as an example, proceed to small private prototype if internal score ≥70 and no hard blocker; conduct 15 actual beginner tests before expanding beyond the representative core. Suggested trial target ≥12/15 begin unaided within 15s, ≥10/15 complete first representative level, ≥8/15 voluntarily choose another within session, zero P0 blockers. These thresholds are proposed internal gates, not universal standards, measured results, or market proof; tailor to audience and mechanic. Record recruitment/sampling and failure details. If the internal test has not happened, explicitly mark pending. If solo user rejects the core, revise before more development. No testing/model count replaces real market statistics.
+
+### Historical product lesson | 真实经验
+
+A convenience-store implementation passed extensive automated level tests but the owner rejected it as uninteresting. This showed that technical completeness is not sufficient. Real Chinese mahjong, American mahjong and solitaire are separate audiences; not all mahjong interest is evidence of Chinese-rule demand. Validate the specific mechanic and real first-session value first.

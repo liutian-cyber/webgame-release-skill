@@ -20,3 +20,22 @@
 - **公开发布 / Published**：平台显示正式可公开访问且新版真实运行。
 - **Blocked**：明确具体阻碍、已做修复/验证、可行下一步；不能说“全部上架”。
 - **真实收益**：看实际平台结算或数据口径，不推算或虚构。
+
+## 1.1 Platform preflight and verification | 实际发行门
+
+Before creating/updating a listing, check the current official developer site for platform-specific acceptance, technical requirements, current media fields, SDK version, age/content rating, privacy and AI-disclosure requirements, commercial-use terms, promotional/data measurement policies and fees. Document the official source/date, facts confirmed, unknowns, and whether user approval is required. Do not hard-code rules that may change.
+
+|Platform 平台|Packaging and evidence 包及证据|
+|---|---|
+|itch.io|Self-contained HTML5 runtime, current embed settings/mobile and frame size; cover and actual screenshots; honest listing/optional donation or approved price; confirm public URL loads updated game. Official: https://itch.io/docs/creators/html5 |
+|Playgama|Independent current official Bridge adapter, root HTML, required configuration, one official initialization and ready, actual pause/resume/mute/save rules, natural explicit transitions/rewards and no-fill. Verify current build in official sandbox and read its precise review/qualification status. Official: https://wiki.playgama.com/playgama/bridge-sdk/api |
+|Y8|Official current SDK initialization, correct app/game association maintained privately, actual reward completion and lifecycle; check current listing dimensions/video requirements. Draft review is not a commercial launch. Official: https://docs.y8.com/sdk/intro/ and https://docs.y8.com/sdk/ad-placement-guidelines/ |
+|Other platforms|Use current authoritative documentation, verify independently: permitted regions/account, package/media constraints, current review queue, terms, costs, payout/eligibility and release visibility.|
+
+Archive one clean standalone ZIP plus independent platform ZIPs and SHA256, source/test package separate. No unrelated ad vendor, test mock, credential, developer secret, private player data or build history in runtime. Static validator does not prove dynamic scripts or licensing. Use actual same-candidate platform preview and verify meaningful startup: fresh load, real play action, pause/resume, reward success only via completed official callback, cancellation/no-fill/unsupported path, save/reload, locale. If official platform cannot load, do not repeatedly upload or publish; preserve stable public build and diagnose failure (e.g., cross-origin embedding). Third-party messages/data need proper source/session verification.
+
+**Listing package checklist / 上架资料:** short English title/one-line description with Chinese translation, actual mechanic/rules/controls, honest gameplay screenshots of current version, original cover/master/crops at each current official required size, true continuous gameplay footage, appropriate genre/tags, asset attribution/AI declaration and privacy. Do not use generated cover as gameplay screenshot, fabricated rankings, hidden external redirects or misleading promotional promises. For no-fee/donation/paid choice, verify actual setting and authorization rather than guessing.
+
+**Status ledger / 状态台账:** date, platform, internal project ref (do not expose public docs), old/new SHA, package/assets verified, root/SDK test result, submission receipt, explicit official status, public URL and actual version loaded, revenue/metrics as reported by platform with window/definitions. Distinguish upload succeeded, content review, qualification, official directory and payment. Example from actual experience: itch.io public playable versions existed; Playgama qualification/update status was verified but did not establish paid distribution; Y8 review was not a confirmed commercial launch. Don't claim same release state on all platforms or derive income from public links.
+
+**Ad compliance / 广告合规:** default ad-free standalone; official SDK only in platform editions. Explicit optional reward with one grant only from provider's verified completion callback; keep play possible without ads. Lock duplicate requests, reject late/duplicate completion, grant no reward on cancelled/no-fill/error, preserve progress, respect actual pause/mute and release. Interstitial only when current policy permits at player-triggered natural break; no fake ads or click stimulation. First-session experience takes precedence over ad count. Test ad mocks and official platform ads separately. Do not count house/test ads as income.

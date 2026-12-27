@@ -29,3 +29,15 @@
 - 平台要真实视频 → 真实连续浏览器录像并验证元数据，不拿旧版片段或静态图片冒充。
 
 每次变更后重新运行对应P0及受影响规则，保留失败报告；发布后收集新数据。若无真实数据，标明尚待验证，不宣布“产品已证明商业成功”。
+
+## 1.0.1（2026-12-27）实际增量
+
+新8关真实360px触屏验收发现最后一次点差异的兼容点击落入胜利弹窗，导致误关或同关重玩。加入明确P0防穿透回归；修后64次真实触控、8次胜利弹窗、手动/自动推进均确认。静态ZIP检查新增HTML相对本地资源存在性，坏ZIP结构化报错；动态加载仍需真实浏览器验收。
+
+## 1.1.0 | Evidence-first full cycle / 全流程修订
+
+- Product feedback rejected two technically complete but uninteresting prototypes. New market and first-session gates explicitly require comparable evidence, player-value hypothesis and real first-session checks before scaling.
+- Premium cover and UI complaints became distinct small-card/phone/readability, asset-provenance and genuine gameplay screenshot checks. Cover quality and real gameplay are separate evidence.
+- Playgama sandbox once isolated a nested game frame despite URL similarity; direct parent access caused SecurityError. A source/origin/session-validated private message channel preserved one SDK startup, storage and navigation, subsequently verified in actual official QA. This is a fix to a specific architectural error, not a general promise of platform compatibility.
+- Platform stages represent different evidence: public itch.io playable link, Playgama Qualification / Updating after official test, Y8 review rather than confirmed commercial launch. Keep exact status, current candidate hash and old public rollback; no unsupported revenue.
+- Added reusable research, cover, mobile UI, MVP production references and an example scoring rubric from dated public comparable votes. Internal scores and proposed beginner-playtest thresholds are hypotheses, not proven market results. Existing static validator unchanged.
