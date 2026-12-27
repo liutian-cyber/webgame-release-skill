@@ -1,54 +1,61 @@
 ---
 name: webgame-release-skill
-description: Plan, build, improve, verify, and release commercial-use mobile-first HTML5 casual games. Use for new browser games or game updates, including market validation, first-level retention, game UI and sound, reproducible mobile playtesting, ethical ad integration, marketplace packaging, and feedback-driven release gates. Do not apply to unrelated websites or treat a passed smoke test as proven demand.
+description: Research, select, design, build, test, and release mobile-first HTML5 casual games. Use for new games or updates involving market evidence, visual direction and cover art, first-session playability, commercial asset rights, reproducible QA, ethical ads, marketplace packaging, and evidence-based iteration. Do not use for unrelated websites or equate a smoke test with market demand.
 metadata:
-  version: "1.0.0"
-  language: "zh-CN"
+  version: "1.1.0"
+  language: "en, zh-CN"
   updated: "2026-12-27"
 ---
 
-# 网页小游戏研发、质检、发行 Skill
+# Webgame Release Skill | 网页小游戏研发发行标准
 
-目标：做玩家愿意点开、愿意继续玩、可以合法商用、能根据真实数据迭代的产品。速度来自复用、并行、明确验收，而不是粗制滥造。默认不产生新费用；付费服务、改变发行权、签署新条款须由产品所有者决定。
+**Outcome:** a playable game someone wants to open and continue, backed by reproducible quality checks and independently verified release status. Reuse proven work; spend no new money or publish externally without the owner's authorization. No promised income, guaranteed demand, or invented evidence.
 
-## 0. 建立本轮交付记录
+**目标：** 做玩家愿意点击、愿意继续玩、可合法商业发行且有证据支撑的游戏。复用可靠成果、控制成本；付费或发布须取得所有者授权，不承诺收入，不编造数据。
 
-- 新游戏：市场假设、目标玩家、游戏核心循环、差异点、预计第一局时长、首胜与奖励、候选引擎及资产来源、预算、目标平台。
-- 更新：先冻结实际线上版本与当前候选包，记录测试失败或玩家反馈，明确本轮改动和不应改变的玩法。保留可回滚版本和唯一版本号。
-- 通用约束：英语默认、简体中文即时切换，所有菜单、提示、结算、规则、商店介绍真双语；移动优先，默认9:16，同时覆盖平台要求的横屏尺寸。
-- 分工：市场和用户评论、代码、视觉/音效、独立QA、平台发行可并行；一个人/代理对一个源文件或分支负责，主协调者合并并验收。优先许可证明确的开源项目和已获授权免费工具；不同模型有长项，但只有真实结果才算完成，禁止为消耗额度而空跑。
-- 读 [市场与开源复用](references/market-and-open-source.md)；读 [验收清单](references/acceptance-checklist.md)。已有游戏按 [游戏专项标准](references/game-profiles.md) 加载对应项目。
-- 需要发布时读 [发行流程](references/marketplace-release.md)，不得把草稿、测试、送审、资格流量或正式公开混淆。
+## 1. Start with intent and evidence | 立项与证据
 
-## 1. 立项门：先证明值得做
+- New game: define the audience, platform, budget and time. Research real comparable products and reviews, decide whether to build a small playable prototype or stop. Read [market-and-open-source.md](references/market-and-open-source.md).
+- Update: freeze the actual released version, reproduce the user/player problem, record the candidate and explicit non-goals. Do not reset gameplay, saved progress, or original assets without justification.
+- Deliver a decision card: target player, comparable evidence and links, complaint → testable improvement, one distinct core loop, first win, budget ceiling, evidence needed to proceed.
 
-用近期同类排行榜、真实产品页面和真实评论找至少3个相关竞品（不足时如实降低样本）。记录源链接、日期、实际数据口径、玩家喜欢与抱怨、平台商业条件。不要复制名字、地图、人物、配乐或独特表现。针对抱怨形成至少3个具体可测试的改善项，挑一个核心差异，不堆无关功能。
+新游戏先核实榜单、同类游戏与真实评论；明确成本、首局玩法、差异和放弃标准；不要因技术上能做就开始大量开发。旧游戏冻结可回滚版本，先复现问题，只改本轮必要内容。
 
-形成一句话商店卖点、前三十秒体验分镜、如何首胜、何时产生下局动力、合规可选择广告的自然间隔。先做小而完整的可玩版本；无实际可玩或无法解释第一关爽点不进入扩大制作。
+## 2. Design the experience before expanding | 设计门
 
-## 2. 设计门：先看第一眼，再写大量代码
+- Read [cover-and-assets.md](references/cover-and-assets.md) for covers, visual references, AI art, attribution and commercial-use verification.
+- Read [mobile-ui-and-first-session.md](references/mobile-ui-and-first-session.md) for first-screen hierarchy, portrait/landscape, touch sizes, localization, first-level feedback and rewards.
+- Deliver a visual direction, actual playable first screen and one complete core loop before scaling levels. Default to English for an overseas audience; provide accurate Chinese switching and translation of published English text where requested. All menus, actions, help, rules and results must use the selected language.
+- Let a player understand, act, succeed or fail honestly, recover, and choose whether to continue. No fake victory, copied art, mandatory ads or endless setup.
 
-- 做可玩的首屏/首关，主按钮明确；15秒内理解玩法，尽量10秒内开始核心操作。每个操作都有可辨认的视觉、声音或文字反馈。
-- 以原画或商用许可证清晰的素材建立配色、字体、图标、卡片、按钮、胜负页、道具/人物状态的统一视觉系统。拒绝纯色占位框、廉价表格UI、低清模糊图；使用真正适合手机的画面。
-- 首关需要宽容、可恢复，胜利要有原因、奖励、庆祝和下一关入口。默认让玩家自主下一步；自动推进必须可取消，暂停时不得跳关。
-- 把关键数值、规则、语言、场景清单、音频、平台适配分层。遵循原有项目引擎和工作法；代码缩减以消除重复、资源复用和减少复杂度为目标，不为少行数破坏功能。记录改动前后体积和实测性能。
-- UI更新优先复用组件和布局；不要每一版重写全项目。保留单位/武器、按钮、资源和地图的视觉层级，升级必须在实际图像、轮廓或材质上可见。
+先做可触控的首屏与一局，用原创或许可明确的资产构建统一的配色、材质、按钮、图标、反馈与结算页；广告不能是通关必需项。海外市场默认英文，中文即切即用，按实际视口证据验收。
 
-## 3. 测试门：三层证据，不互相替代
+## 3. Build only what the gate needs | 研发门
 
-A. 规则/模型与单元测试：数学规则、资源、关卡边界、合法牌、真实胜负、关卡解锁、回退、广告状态、存档版本迁移。记录失败种子并添加回归。
-B. 真实浏览器试玩：320/360×640、390×844、常见桌面与平台横屏（例如760×570、1280×720），至少实际完成首关。验证触控/UI无遮挡，暂停、恢复、静音、双语、页面重载、胜负和下一关。浏览器录像/截图源自真实操作。
-C. 平台实际集成：同一候选包在正式平台的预览、SDK基础认证、真测试广告回调、存档、性能与平台媒体规格。历史100%不能代替新版实测；遇到跨源/握手/认证问题，定位真正错误，保留已上线旧版，不强制点击遮罩或绕过安全边界。
+Read [production-and-technical-reuse.md](references/production-and-technical-reuse.md) to select the engine, reuse components and define MVP scope. For existing genres, read the matching section in [game-profiles.md](references/game-profiles.md). Split game rules, UI/state, assets, save/migration, audio and platform adapters. One owner per code or art edit; independent review. Preserve proven quality and avoid duplicate tests. Tools must be legal, authorized and within budget.
 
-用 [验收清单](references/acceptance-checklist.md) 填写证据记录，按实际验证状态标记 PASS/FAIL/BLOCKED/NOT TESTED。模型或SDK mock不是真浏览器、平台测试广告不是真实广告收入、内部试玩不是真实市场留存。P0未通过不得公开发布。
+优先低成本且已验证的技术路线：先一关后多关、先规则后美化、按真实交互和试玩反馈扩展。不同模型/协作者按实际可用能力分工，禁止假装已经调用或无依据宣称提速。
 
-## 4. 发行门：一次构建、多平台独立适配
+## 4. Prove quality at three separate layers | 测试门
 
-独立基础包（无假广告、无特殊平台依赖），每个平台单独SDK适配。复用源代码和真实素材、生成新ZIP和SHA256。用 `python scripts/validate_release_zip.py candidate.zip` 静态检查包结构；继续实际浏览器和平台验收。确认商店简介、封面、真实实机截图、需要时无剪辑真实试玩视频、双语和商用资产证明。
+Read [acceptance-checklist.md](references/acceptance-checklist.md): P0 gate, P1 improvements, M post-release metrics. Keep independent evidence for:
 
-同一游戏更新原项目记录，避免重复创建，保留旧文件和回滚入口；确认用户授权的发布范围及费用。先完成资格/审核提交，再确认平台正式公开。数据真实性优先：曝光→详情页进入→成功加载→首局→首胜→继续/重玩→后续留存→真实收入，分清人数与事件数。
+1. **Rules/model:** deterministic fixtures, invariants, legal wins, save migration, reward state, failing seeds and regressions.
+2. **Real browser/player path:** fresh startup and first completion on actual mobile viewport, touch, status, audio, pause, resume, reload, language, recovery, next level. Mark device/browser, screenshot/recording and limitations.
+3. **Platform:** current candidate in official sandbox/preview; root entry, SDK init/ready, ads/no-fill/cancel/recovery, save/reload and version. Never call a mock real platform certification.
 
-## 5. 复盘门：把每次微调升级为标准
+Run python scripts/validate_release_zip.py candidate.zip for structure and static HTML references. Dynamic resources, rights, gameplay, retention and SDK status require separate checks. Mark each check PASS / FAIL / BLOCKED / NOT TESTED; unresolved P0 stops public release.
 
-一条真实玩家评论/用户反馈→复现→区分通用与专项故障→修复→新增最小回归→同尺寸/同规则复测→保留旧版→验收上传→记录指标。通用问题升级本 Skill；单款规则只改对应专项。按 [反馈闭环模板](references/feedback-loop.md) 更新版本、证据和修订理由。新游戏读取最新版，不重复踩坑，不把所有产品做成同一种玩法。只有真实玩家数据能够证明市场目标；依据数据再改UI、前30秒、数值、关卡、广告节奏。
+严格分开规则模拟、真实浏览器试玩、官方平台测试。当前版本必须实测；旧版100%、模型模拟、测试广告均非新版真实市场证据。未测就是未测，不能以截图、上包或宣传文案替代实操。
 
+## 5. Package and release conditionally | 发行门
+
+Read [marketplace-release.md](references/marketplace-release.md) before platform work. Produce a clean standalone artifact plus independent SDK editions, each with ZIP/SHA and rollback. Confirm current official media specs, mobile and landscape layout, rights, pricing/eligibility, privacy/AI disclosure, authentic screenshots and gameplay video, and authorization to upload/submit/publish. Reuse existing project records. Record exact status; a qualification link or review queue is not public commercial release. Preserve old public version if the new candidate is blocked.
+
+按当天官方要求分别制作各平台包；不把送审、资格流量、正式发布、实际赚到钱混为一谈。平台广告只能使用其官方SDK，不能假广告，不得绕过访问控制或强行点击遮罩。
+
+## 6. Close the feedback loop | 复盘门
+
+Read [feedback-loop.md](references/feedback-loop.md). After release distinguish impressions, clicks, successful loads, real sessions, first wins, repeat plays, retention, and actual reported earnings. Use real player comments or a reproduced failure to choose the next change. Fix the smallest correct scope, rerun relevant gates, preserve rollback, and update the shared skill only when the lesson generalizes. No unsupported conversion, retention, or revenue claims.
+
+复盘必须区分真实平台口径、内部试玩和模拟。没有有效样本就写尚未证明；先修影响进入/首胜/继续的具体问题，而非盲目加关数。把跨项目可验证的经验沉淀到通用标准。
