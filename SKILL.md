@@ -2,7 +2,7 @@
 name: webgame-release-skill
 description: Research, select, design, build, test, and release mobile-first HTML5 casual games. Use for new games or updates involving market evidence, visual direction and cover art, first-session playability, commercial asset rights, reproducible QA, ethical ads, marketplace packaging, and evidence-based iteration. Do not use for unrelated websites or equate a smoke test with market demand.
 metadata:
-  version: "1.1.1"
+  version: "1.1.2"
   language: "en, zh-CN"
   updated: "2026-12-27"
 ---
@@ -25,7 +25,7 @@ metadata:
 
 - Read [cover-and-assets.md](references/cover-and-assets.md) for covers, visual references, AI art, attribution and commercial-use verification.
 - Read [mobile-ui-and-first-session.md](references/mobile-ui-and-first-session.md) for first-screen hierarchy, portrait/landscape, touch sizes, localization, first-level feedback and rewards.
-- **P0 visual and persistence gate before scaling or owner acceptance:** inspect actual rendered game views of two comparable free publicly accessible games (dated links, transferable principles, no copied assets). Make an original art brief and one playable first screen/core loop at intended quality. A reviewer other than its maker must inspect real rendered 360×640, 390×844 and target desktop screens and real action/upgrade/win feedback against [the visual gate](references/mobile-ui-and-first-session.md#0-p0-visual-approval--前置美术门). Any FAIL/BLOCKED/NOT TESTED → no owner acceptance link, expansion, final promotional claim, or public release. Functional PASS cannot override art failure.
+- **P0 visual and persistence gate before scaling or owner acceptance:** inspect actual rendered game views of two comparable free publicly accessible games (dated links, transferable principles, no copied assets). Make an original art brief and one playable first screen/core loop at intended quality. A reviewer other than its maker must inspect real rendered 360×640, 390×844 and target desktop screens and real action/upgrade/win feedback against [the visual gate](references/mobile-ui-and-first-session.md#0-p0-visual-approval--前置美术门). Any FAIL/BLOCKED/NOT TESTED → no owner acceptance link, expansion, final promotional claim, or public release. Functional PASS cannot override art failure. Approve representative art on the actual background at true display size; inspect at least 20 seconds of applicable live motion and record device/evidence limitations under the visual addendum.
 - Deliver a visual direction, actual playable first screen and one complete core loop before scaling levels. Default to English for an overseas audience; provide accurate Chinese switching and translation of published English text where requested. All menus, actions, help, rules and results must use the selected language.
 - Let a player understand, act, succeed or fail honestly, recover, and choose whether to continue. No fake victory, copied art, mandatory ads or endless setup.
 
