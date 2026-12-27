@@ -2,6 +2,32 @@
 
 Use when starting an MVP, improving first impressions or fixing game feel. A game must feel intentional, not a desktop form squeezed onto a phone.
 
+## 0. P0 visual approval | 前置美术门
+
+This is distinct from technical QA. **No owner acceptance link, bulk levels, final-looking promotion, or release until every applicable visual row passes**; FAIL/BLOCKED/NOT TESTED blocks the next phase. Internal rough prototypes remain internal. Do not average away an aesthetic failure with passing rules/layout tests.
+
+1. **Two relevant free public game references:** open each real game view or official actual gameplay screenshot, record title, URL, date, screenshot/scene and specific observed principles (mood, material, scene legibility, controls/feedback). A marketing render/search title is not evidence. Learn general principles, never copy recognizable art/assets, layouts or branded identity. If two cannot be inspected, record BLOCKED. Example independently observed on 2026-12-27:
+   - [Empire: City Builder developer release](https://itch.io/t/7307637/empire-city-builder-free-medieval-city-building-strategy-playable-in-your-browser), [actual developer screenshot](https://img.itch.zone/aW1nLzMxNzc0MDI0LnBuZw%3D%3D/original/ugWMgX.png): world-led arrangement; distinct rooftops/buildings, trees and river banks; narrow status bar and compact construction group.
+   - [Cradlecrown official devlog](https://huseyineneserturk.itch.io/cradlecrown/devlog/1740249/cradlecrown-v27v30-civilization-rules-performance-fixes-and-a-rewritten-tutorial), [v2.7 actual running-game capture](https://www.huseyineneserturk.com/_astro/v27-hud-en.DlFqrFJ2_Zgkjqs.webp): consistent bronze/paper theme, narrow status cluster and fixed contextual selection controls, protected playfield. Both are genre-relevant visual references, not verified mobile usability or performance, and must not be copied. Choose different comparators for different genres.
+2. **Art brief before expansion:** genre fantasy, camera/viewpoint, player actions, coherent palette/materials/light, silhouettes and scale of main entities/props, typography, purposeful icons, responsive layout and motion/audio cues. Build one representative *playable* first screen with near-final original art. Preserve original masters and frozen runtime bytes.
+3. **Independent reviewer (not the maker):** open native-size current-candidate 360×640, 390×844 and actual target desktop (e.g.1280×720) screenshots of first screen, normal action, selected/disabled and paused states, changed model/attributes after upgrade/progress, victory and failure when applicable. Use real touch/click and actual audio listening evidence; screenshots alone do not verify motion or sound. Compare EN/中文 fit. Record candidate SHA, reviewer/date, exact viewports, concrete evidence and result/reason for each row. A browser viewport is not a physical device. Save verified artifacts immediately; see durable P0.
+
+|Mandatory criterion / 必过项|PASS evidence / 实际可见证据|
+|---|---|
+|Theme unity / 主题统一|World, characters/objects, frames, typography, materials, colors, light, icons and motion feel like one intentionally designed product.|
+|World first / 场景优先|Normal playfield is the focus; one compact persistent HUD, secondary contextual controls. Avoid equal-weight box walls, browser/SaaS dashboard chrome, tiny portrait letterboxed into desktop without reason, and obscured enemies, goals or actions. Respect world aspect, perspective, and touch-coordinate mapping.|
+|Finished assets / 正式资产|Objects/characters/buildings show distinct readable silhouettes and roles; coherent detail, material, perspective, lighting, contact and composition at actual size; no emoji as official system icons, generic placeholders or crude geometry masquerading as finished assets. Purposeful high-quality vector/abstract/pixel styles may pass; respect each product’s explicit aesthetic direction. If the owner rejects a style, change that game's full world treatment consistently, not merely paste polished sprites on an unsuitable background.|
+|Hierarchy and primary action / 层级CTA|Obvious primary action and goal, secondary resources and tools, clear labels and button state, adequate contrast/spacing, all targets visible at each required size.|
+|Exclusive states / 互斥状态|Normal, selected, blocked, paused, win and loss visually match true mutually exclusive game states; input cannot leak through modal. Don't rely on color alone.|
+|Actual action/upgrade/win feedback / 真视听反馈|Real interaction is timely and visible/audible; progression changes real object appearance and attributes, success/failure explains cause and next/retry. Verify ear-listening separately, not simply audio file exists or media plays. No excessive flashes, fake celebrations or loud interference.|
+|Originality and consistency / 原创与同版|Actual near-final world matches cover/brief; source/rights recorded; images are current actual candidate and checked independently, not generated mockups. For no-character/no-building genres, apply to actual core objects/state and record why.|
+ 
+Each row PASS or HOLD. Current art gates cannot be waived by no clipping, tests, or marketing assets. Keep standard rights, gameplay, ad and marketplace P0 intact. Save artifacts and readback verification before further work.
+
+中文：先看两个同类免费公开游戏实画面并记URL/日期/观察，借鉴原则不复制资产。先原创美术与可操作首屏，独立于作者的人打开实际360/390/桌面截图，实操动作、升级、胜负和试听，逐项核对主题统一、游戏世界非仪表盘、角色建筑核心物件正式质量、主CTA、目标视野、互斥状态、真视听反馈。拒绝正式emoji和几何占位；高质量有意抽象/矢量仍允许，但尊重具体游戏明确风格要求。FAIL、BLOCKED、NOT TESTED均禁止用户验收链接、扩关及公开；功能PASS不能抵消。证据与精确候选必须持久化。
+
+Principles informed by [OpenAI game UI frontend](https://github.com/openai/plugins/blob/main/plugins/game-studio/skills/game-ui-frontend/SKILL.md) on themed HUD and protecting play, and the [MIT Game UI Skill](https://github.com/maitrithanh/game-ui-skill) on design briefs, tactile states and visual inspection (third-party fonts have separate licenses). No code or assets from either are included; our independent reviews, preservation requirement and stage-stop are our own process.
+
 ## 1. Design matrix | 视觉与交互矩阵
 
 |Area 要素|Baseline and actual measurement 实测标准|

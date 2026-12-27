@@ -17,13 +17,13 @@ Use smallest reliable architecture capable of visual target. No guaranteed 10× 
 ## 2. Milestones | 研发计划
 
 - M0 direction evidence/budget/stop gate.
-- M1 one genuine core loop: actual failure/success, next/retry. Placeholder assets acceptable only in private prototype.
-- M2 one polished representative level: actual first win, touch, visual identity, rights, audio, save and language. Have independent person try; if poor, redesign. Don't build 50 levels first.
-- M3 expand proven loop with genuinely new goals/state/layout/scene/detail, measured difficulty and independent reviews. Test representative first/middle/last; disclose exact coverage.
+- M1 internal core-loop prototype plus art brief / two observed comparable free public games; actual failure/success and next/retry. Placeholder assets acceptable only in internal development, not owner acceptance preview.
+- M2 polished representative level: actual first win, touch, visual identity, rights, audio, save and language. Independent visual P0 review at actual 360/390/desktop and state-linked feedback; if poor, redesign. Do not request owner acceptance or build more levels before P0 clears.
+- M3 only after visual **and durable** P0 PASS, expand proven loop with genuinely new goals/state/layout/scene/detail, measured difficulty and independent reviews. Test representative first/middle/last; disclose exact coverage.
 - M4 freeze source, independent QA, platform-specific SDK builds, original assets and official media.
 - M5 approved release, actual data/feedback, reversible fixes.
 
-Every milestone records deliverables/pass/remaining budget/stop trigger. Never inflate content/tools to look busy.
+Every milestone records deliverables/pass/remaining budget/stop trigger and verified durable artifact manifest (see section 6). Never inflate content/tools to look busy.
 
 ## 3. Component boundaries and reuse | 共享组件
 
@@ -49,3 +49,31 @@ Reuse proven components only where appropriate; one owner per changed artifact, 
 ## 5. Evidence handoff | 研发交接
 
 Capture baseline, exact input/output versions and hash, tests/commands/results, compatible features, failure causes, performance/sizing environment, unknowns and next action. If account/service unavailable, save useful artifact, report specific blocker and safe fallback. Do not transfer private code/credentials to third parties without authorization; no endless retries or unnecessary quota. Simulation success is not official certification or revenue.
+
+## 6. P0 durable checkpoint | 持久化验收
+
+Treat workspace scratch, downloads, local caches, temporary preview service, agent replies and remote browser sessions as **recreatable or temporary**, not backup. An online/reconnected computer can present the same path with no files. Every irreversible or expensive output gets a durable authorized copy before dependent work proceeds.
+
+|Checkpoint immediately after / 生成后立即保存|Required exact durable artifacts / 保存内容|
+|---|---|
+|Original visual/audio generation|Original image master, layers/transparent asset or audio original, not only scaled export; source provenance/license, needed edit information and resulting hashes. Preserve expensive outputs individually or as a verified package as soon as generated; don't wait for every level.|
+|Runnable milestone / source changes|A reproducible runnable source snapshot or versioned commit with necessary assets, dependency lock/config, build instructions, and tested entry point. Save prior release and rollback reference separately. A commit is durable only once the authorized remote revision/path is verified and required assets are included/recoverable.|
+|Frozen candidate before independent QA or external upload|Exact release ZIP or immutable verified commit/artifact, SHA256, bytes, build identity, source match and version. Save the exact runtime material received by reviewer/publishing agent; no mislabeled latest or different platform edition.|
+|Each real QA output|Original actual gameplay screenshot/continuous recording, test log/report and fixture/source SHA; save promptly while bytes still exist, before closing the browser/session or beginning more tests. Preserve genuine failure evidence too. No personal/account/payment screenshots in shared/public deliverables.|
+|Release/approval status|Official permitted receipt or status evidence, actual candidate digest and prior rollback location. No secret/session data, credentials or unauthorized private content in artifacts.|
+
+### Save and independently verify the bytes / 保存与读回
+
+1. Calculate source SHA-256 and byte count before leaving its location. Keep source and its real identity. For a multi-file project create a clean immutable ZIP or a manifest listing essential relative paths and each digest; do not rely on modification date, filename, Git commit alone, or a locally calculated checksum as persistence evidence.
+2. Place the exact bytes in an **authorized** durable destination: the owner's private Library, or suitable remote Git versioned artifact/commit under the permitted repository and access scope. Do not upload unlicensed assets, secrets, customer data or private code/assets to a public repo. If work is on an existing synced Git project, use its approved remote revision and artifacts instead of needless duplicates. Follow the runtime's official Library or repository workflow and retain successful receipt/remote revision. No cost or new account enrollment without authorization.
+3. Read the saved revision **back into a separate fresh folder** via the authorized official interface, verify actual bytes against original SHA-256, size and identity; for ZIP test CRC/manifest/root/required files. For remote source verify commit/path and retrieve the identified bytes, not just a successful push. Keep both original and readback digest, date/time and exact reference/revision. If bytes differ or cannot be read, record BLOCKED; do not claim backup.
+4. Save a small recovery manifest, also to a durable authorized destination; verify its readback. Include:
+   - project, candidate version/edition, original relative filename(s), type (master/runnable source/candidate/QA), source SHA-256, bytes;
+   - Library ID/backing file ID/version or approved remote repository/commit/path/release asset; no signed URLs or secret tokens;
+   - receipt success, readback SHA-256/bytes, result, checked date and reviewer; QA source version and evidence limits;
+   - current stage, previous verified baseline, recovery instruction/link that authorized coordinator can use.
+   If a manifest cannot be read back, record its own BLOCKED state in the prior durable ledger.
+5. Share durable artifact identity and digest with the coordinating project record before handing off; verify receiving agent can recover the same version. Separate artifact identities for different platform SDKs. Do not base a downstream upload on a path-only handoff.
+6. **Proceed only when every required artifact has verified durable bytes.** Failed/uncertain backup is P0: pause dependent work, preserve surviving inputs, recover last verified revision, and communicate exact blocker. After reconnection or reset, check durable manifest and existing bytes before testing or publishing. If a candidate no longer exists, it is not releaseable. Rebuild as a new version only from legitimate surviving source/assets and re-run impacted gates; never relabel rebuilt bytes as the lost hash, invent lost screenshot/QA, or treat another version as proof.
+
+中文：临时目录、预览链接、下载缓存和口头进度都不是备份。原图/原音频、可运行源码、冻结候选及每份真实QA证据须**一生成/一产生立即持久保存**。计算原件SHA256、字节数；在授权私有Library或版本仓库保存，取得可恢复身份；从新目录读回同一版本比对哈希/字节/必要文件，保存并读回恢复清单。未成功/未读回/不一致/丢失即 P0 BLOCKED，禁止合并、继续制作依赖内容、独立QA交接或外部提交该候选。重连后先核对真文件，若仅剩旧版就标明旧SHA；重建需新版本和重新实测。禁止将秘密或私有素材写入公开仓库，不为备份新增费用。
