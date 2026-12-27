@@ -46,6 +46,14 @@ Reuse proven components only where appropriate; one owner per changed artifact, 
 - Tower defense: true kill/defense objective before victory, not timer alone; enemy and controls visible on phone, genuine resource/upgrade/action-to-feedback, pause.
 - Actual platform preview once exposed cross-origin parent frame access failure despite local model. Keep one SDK initialization; safe authenticated dedicated messaging or single document. Authenticate source/origin/session, restrict commands/data and reject stale callbacks. Never disable browser security or fake results. Retest official platform.
 
+### Essential media staging and bounded prefetch | 关键素材分阶段加载及限量预取
+
+Use [the transactional scene-load gate](acceptance-checklist.md#transactional-scene-load-p0--弱网原子切关) for an asynchronously replaced playable view. Separate active state, pending request ID and staged decoded resources. Check identity at the final commit and change view plus accompanying state together; retain known-good content during failure or supersession. Test model races for coverage, then actual browser resource fault injection and visible progress. Bounded likely-next prefetch is optional after the current view is playable; avoid eagerly loading the whole library.
+
+Primary learning sources: [PhotoSwipe](https://github.com/dimsemenov/PhotoSwipe) (MIT) for image lifecycle and surrounding content and [Quicklink](https://github.com/GoogleChromeLabs/quicklink) (Apache-2.0) for constrained speculative loading. Reference principles only: no imported dependencies or copied implementation. Independently verify a narrow original adaptation.
+
+中文：活跃态、候选token和已解码素材分开；仅最新有效请求完整后统一提交，失败保留旧可玩态。首屏可操作后视条件限量加载下一关，不盲目整库预载。开源借鉴加载及预取思路，不复制代码、不强行引入依赖，以实测故障及同条件前后对照验收。
+
 ## 5. Evidence handoff | 研发交接
 
 Capture baseline, exact input/output versions and hash, tests/commands/results, compatible features, failure causes, performance/sizing environment, unknowns and next action. If account/service unavailable, save useful artifact, report specific blocker and safe fallback. Do not transfer private code/credentials to third parties without authorization; no endless retries or unnecessary quota. Simulation success is not official certification or revenue.
