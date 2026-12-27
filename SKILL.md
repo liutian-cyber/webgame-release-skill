@@ -2,7 +2,7 @@
 name: webgame-release-skill
 description: Research, select, design, build, test, and release mobile-first HTML5 casual games. Use for new games or updates involving market evidence, visual direction and cover art, first-session playability, commercial asset rights, reproducible QA, ethical ads, marketplace packaging, and evidence-based iteration. Do not use for unrelated websites or equate a smoke test with market demand.
 metadata:
-  version: "1.1.3"
+  version: "1.1.4"
   language: "en, zh-CN"
   updated: "2026-12-27"
 ---
@@ -17,7 +17,7 @@ metadata:
 
 - New game: define the audience, platform, budget and time. Research real comparable products and reviews, decide whether to build a small playable prototype or stop. Read [market-and-open-source.md](references/market-and-open-source.md).
 - Update: freeze the actual released version, reproduce the user/player problem, record the candidate and explicit non-goals. Do not reset gameplay, saved progress, or original assets without justification.
-- Deliver a decision card: target player, comparable evidence and links, complaint → testable improvement, one distinct core loop, first win, budget ceiling, evidence needed to proceed.
+- Deliver a decision card: target player, comparable evidence and links, complaint → testable improvement, one distinct core loop, first win, budget ceiling, evidence needed to proceed. Read [competitive-gameplay.md](references/competitive-gameplay.md) to translate comparable mechanics and player reviews into original choices, variation and uncoached learnability/replay tests before expanding.
 
 新游戏先核实榜单、同类游戏与真实评论；明确成本、首局玩法、差异和放弃标准；不要因技术上能做就开始大量开发。旧游戏冻结可回滚版本，先复现问题，只改本轮必要内容。
 
@@ -57,12 +57,12 @@ A cloud scratch directory is temporary, even when reconnecting shows the same pa
 
 ## 5. Package and release conditionally | 发行门
 
-Read [marketplace-release.md](references/marketplace-release.md) before platform work, including its ad P0 evidence and recovery matrix for monetized editions. Produce a clean standalone artifact plus independent SDK editions, each with ZIP/SHA and rollback. Confirm current official media specs, mobile and landscape layout, rights, pricing/eligibility, privacy/AI disclosure, authentic screenshots and gameplay video, and authorization to upload/submit/publish. Reuse existing project records. Record exact status; a qualification link or review queue is not public commercial release. Preserve old public version if the new candidate is blocked.
+Read [marketplace-release.md](references/marketplace-release.md) and dated [platform-monetization.md](references/platform-monetization.md) before platform work, including the marketplace ad P0 evidence and recovery matrix for monetized editions. Produce a clean standalone artifact plus independent SDK editions, each with ZIP/SHA and rollback. Confirm current official media specs, mobile and landscape layout, rights, pricing/eligibility, privacy/AI disclosure, authentic screenshots and gameplay video, and authorization to upload/submit/publish. Reuse existing project records. Record exact status; a qualification link or review queue is not public commercial release. Preserve old public version if the new candidate is blocked.
 
 按当天官方要求分别制作各平台包；不把送审、资格流量、正式发布、实际赚到钱混为一谈。平台广告只能使用其官方SDK，不能假广告，不得绕过访问控制或强行点击遮罩。
 
 ## 6. Close the feedback loop | 复盘门
 
-Read [feedback-loop.md](references/feedback-loop.md). After release distinguish impressions, clicks, successful loads, real sessions, first wins, repeat plays, retention, and actual reported earnings. Use real player comments or a reproduced failure to choose the next change. Fix the smallest correct scope, rerun relevant gates, preserve rollback, and update the shared skill only when the lesson generalizes. No unsupported conversion, retention, or revenue claims.
+Read [feedback-loop.md](references/feedback-loop.md). After release distinguish impressions, clicks, successful loads, real sessions, first wins, repeat plays, retention, and actual reported earnings. Separate valid impressions from requests, reported earnings from eligible balance, payout request, processed status and actual received funds. Use real player comments or a reproduced failure to choose the next change. Fix the smallest correct scope, rerun relevant gates, preserve rollback, and update the shared skill only when the lesson generalizes. No unsupported conversion, retention, or revenue claims.
 
 复盘必须区分真实平台口径、内部试玩和模拟。没有有效样本就写尚未证明；先修影响进入/首胜/继续的具体问题，而非盲目加关数。把跨项目可验证的经验沉淀到通用标准。
