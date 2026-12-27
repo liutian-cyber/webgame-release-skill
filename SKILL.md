@@ -2,7 +2,7 @@
 name: webgame-release-skill
 description: Research, select, design, build, test, and release mobile-first HTML5 casual games. Use for new games or updates involving market evidence, visual direction and cover art, first-session playability, commercial asset rights, reproducible QA, ethical ads, marketplace packaging, and evidence-based iteration. Do not use for unrelated websites or equate a smoke test with market demand.
 metadata:
-  version: "1.1.8"
+  version: "1.1.9"
   language: "en, zh-CN"
   updated: "2026-12-28"
 ---
@@ -52,6 +52,8 @@ Read [acceptance-checklist.md](references/acceptance-checklist.md): P0 gate, P1 
 For a rendering or performance change, apply the [rendered-performance regression gate](references/acceptance-checklist.md#rendered-performance-regression--真实画面性能回归). An apparently faster blank or wrong layer is a failed test, not an improvement. 中文：优化先验证真实画面和动作完整；空白或错层产生的虚高帧率无效。
 
 For motion comfort and readable event feedback, use the independent [actual-motion and input gate](references/acceptance-checklist.md). Respect reduced-motion preference for nonessential animation, keep essential game motion and state feedback intact, convey critical information through text or shape as well as color, and measure reachable controls at the actual CSS size. 中文：必要动作保留、非必要景滚/粒子/抖动可减停；重要状态不可只靠颜色，实际测触控目标大小与重叠。
+
+When a result, pause, upgrade or next-chapter overlay replaces a live drag surface, run the [terminal gesture and chapter-transition gate](references/acceptance-checklist.md). The gesture that was already in progress must not trigger a newly visible irreversible action; do not remove native keyboard activation. Distinguish actual outcomes/continuation from scripted fixtures, and separate genuinely different chapter objectives from retention claims. 中文：实时动作面换结算/切关时验旧触点释放不误触、新独立操作有效且键盘可用；实际结果、合成存档和真人留存分开。
 
 For asynchronous essential scene assets, apply the [transactional scene-load P0](references/acceptance-checklist.md#transactional-scene-load-p0--弱网原子切关): decode all needed assets, commit only the current request, preserve the last playable state and Retry on failure. Test real browser failures and out-of-order results separately from model mocks. 中文：异步关键素材完整解码、仅当前请求提交；失败保留旧图及进度、支持重试并实测网络失败和乱序，不用mock代替。
 
