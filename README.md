@@ -38,6 +38,16 @@ This skill records a workflow from research, original art/cover/UI, first-level 
 
 **Free download / 免费下载：** [Frozen release v1.1.5](https://github.com/liutian-cyber/webgame-release-skill/releases/tag/v1.1.5). The release ZIP remains unchanged; this README adds context only. 发行包未变，此处仅补充研发经历。
 
+**Optional CLI installation / 可选命令行安装（仅免费核心，不含 Pro）：**
+
+For genuine use in a supported coding agent, review `SKILL.md` and the included files first, then use Vercel’s [Skills CLI documentation](https://www.skills.sh/docs/faq) to install the free core.
+
+```bash
+npx skills add liutian-cyber/webgame-release-skill
+```
+
+本命令供实际使用者在支持的编码代理中安装免费核心；请先阅读 `SKILL.md` 和所含文件。它不是付费 Pro 版。没有声称已被 skills.sh 收录。
+
 Start with [SKILL.md](SKILL.md); read only relevant references:
 - [Market and open-source research](references/market-and-open-source.md) / 市场调研、选题评分与开源
 - [Cover and assets](references/cover-and-assets.md) / 封面与商用权利
