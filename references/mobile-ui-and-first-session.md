@@ -2,6 +2,8 @@
 
 Use when starting an MVP, improving first impressions or fixing game feel. A game must feel intentional, not a desktop form squeezed onto a phone.
 
+For a measurable before/after UI revision, fill the optional [visual contract](visual-contract.md) privately. Its checker reports only the consistency of submitted values; visual and actual touch review remain mandatory.
+
 ## 0. P0 visual approval | 前置美术门
 
 This is distinct from technical QA. **No owner acceptance link, bulk levels, final-looking promotion, or release until every applicable visual row passes**; FAIL/BLOCKED/NOT TESTED blocks the next phase. Internal rough prototypes remain internal. Do not average away an aesthetic failure with passing rules/layout tests.
