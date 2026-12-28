@@ -39,6 +39,8 @@ Additional references for the addendum: [create-game-assets](https://github.com/
 
 Principles informed by [OpenAI game UI frontend](https://github.com/openai/plugins/blob/main/plugins/game-studio/skills/game-ui-frontend/SKILL.md) on themed HUD and protecting play, and the [MIT Game UI Skill](https://github.com/maitrithanh/game-ui-skill) on design briefs, tactile states and visual inspection (third-party fonts have separate licenses). No code or assets from either are included; our independent reviews, preservation requirement and stage-stop are our own process.
 
+For a menu/CTA revision, read the [first-impression gate](first-impression-gate.md): compare real peer interfaces and review cover, description, actual gameplay screenshots and welcome as a single player journey. An owner visual rejection reopens the gate; actual-size evidence and a specific art-direction change are required, not a color swap.
+
 ## 1. Design matrix | 视觉与交互矩阵
 
 |Area 要素|Baseline and actual measurement 实测标准|

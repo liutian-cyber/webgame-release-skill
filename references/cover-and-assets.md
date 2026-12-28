@@ -2,6 +2,8 @@
 
 Use when making game art, promotion, screenshots, audio or asset packs. Design for a player browsing a feed, not a full-size poster. A cover may attractively depict the real game; it must not show unavailable features or protected characters.
 
+Apply the [first-impression four-surface gate](first-impression-gate.md) together with this asset workflow; a nice cover alone never passes the menu, copy and authentic gameplay screenshot checks.
+
 ## 1. Research the shelf | 看竞品陈列
 
 - Collect 4–6 comparable covers from game pages or marketplaces; record URL/date. Inspect at actual card size (or labelled small preview). Identify methods, not protected expression: recognizable subject, contrast, depth, readable title, focal point, localizable text, negative space.
