@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "direction": null,
+  "theme_source_sha256": null,
+  "theme": {
+    "colors": {},
+    "spacing_css_px": {},
+    "radius_css_px": {},
+    "materials": {},
+    "type_min_css_px": {}
+  },
+  "comparisons": [
+    {
+      "scene": null,
+      "locale": null,
+      "viewport_css_px": [null, null],
+      "orientation": null,
+      "renderer_method": null,
+      "shared_conditions": null,
+      "before": {"candidate_sha256": null, "capture_sha256": null},
+      "after": {"candidate_sha256": null, "capture_sha256": null},
+      "texts": [],
+      "controls": []
+    }
+  ]
+}
