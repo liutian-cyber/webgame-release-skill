@@ -160,3 +160,12 @@ Actual bounded case: an original single-stage browser candidate entered a new ru
 中文：真实长按跨终态、释放旧指针、独立新操作、误拖/取消、鼠标键盘分别验证，记录状态与原始事件。七项隔离控件验证不替代整关；有0 detail仍可能是指针事件。真实首关103.592秒胜利时释放不误重开，新触控才重启。后续真双关104.158与67.433秒，真实首救援5.242秒、12/12，结果、主动切关、重玩和双语可见；合成档真实刷新独立标记。未测真实胜利档重载、第二关超时、实体手机和真实辅助技术，不宣称真人留存或已公开。
 
 Primary technical references: [MDN click event](https://developer.mozilla.org/en-US/docs/Web/API/Element/click_event), [MDN pointer events](https://developer.mozilla.org/en-US/docs/Web/API/Pointer_events), [W3C Pointer Events](https://www.w3.org/TR/pointerevents/). Read principles; do not transplant protected source or treat an implementation-specific observation as a specification guarantee.
+
+## Progression assets and terminal choices / 多关卡与升级（适用时 P0）
+See [progression differentiation gate](progression-differentiation-gate.md): all advertised stages have actual-size render review and distinct play/constraint identity. Standard progression and optional enhancement visuals/effects match the actual gameplay; clear no-ad path and honest failure, expiry, fresh-tap and settlement reload are verified. A hue/key/number alone, mock ad, or unlocked fixture is not evidence of attractive differentiation, actual ad delivery, or continuous play.
+
+## Named comparator + solution-first regression (P0)
+- [ ] Exact identity and actual linked gameplay evidence verified; icon/share card/concept excluded.
+- [ ] Same viewport entry, interaction, gameplay, terminal capture and uninterrupted recording; each independent reviewer passes critical dimensions and compares to verified named baseline.
+- [ ] If reference unverified or any critical failure: HOLD; problem → concrete measure → measured result → next owner/action; continue independent lawful work. See [benchmark-visual-acceptance.md](benchmark-visual-acceptance.md).
+- [ ] 版权先、解决第二；实机身份、同尺寸实录、独立双评审、未通过继续整改，保留旧公开版。

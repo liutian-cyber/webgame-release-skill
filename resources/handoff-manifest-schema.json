@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Explicitly reviewed exported H5 runtime inventory; keep private",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version","files"],
+  "properties": {
+    "version": {"const":1},
+    "files": {
+      "type":"array","minItems":1,"maxItems":2000,
+      "items": {"type":"object","additionalProperties":false,"required":["path","sha256"],
+        "properties":{"path":{"type":"string","minLength":1,"maxLength":220},"sha256":{"type":"string","pattern":"^[a-f0-9]{64}$"}}}
+    }
+  }
+}

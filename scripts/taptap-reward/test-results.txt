@@ -1,0 +1,32 @@
+PASS no host: unsupported, no pause or grant
+PASS no automatic work on construction
+PASS synthetic click rejected, no host interaction
+PASS invalid claim rejected
+PASS strict success, only official orientation parameter, idempotent duplicate
+PASS unrewarded close {"isEnded":false}
+PASS unrewarded close {"isEnded":"true"}
+PASS unrewarded close {"isEnded":1}
+PASS unrewarded close {}
+PASS unrewarded close null
+PASS unrewarded close undefined
+PASS duplicate click while pending busy, no second load
+PASS Android error callback no reward
+PASS iOS load rejection numeric normalization
+PASS show rejection cannot trigger second show or reward
+PASS load timeout, late resolve cannot show or reward
+PASS showing timeout, late close denied
+PASS early close during registration fails closed
+PASS close before show resolves fails closed
+PASS global singleton second adapter blocked, no second request or stale credit
+PASS failed atomic commit is not described as a reward
+PASS throwing atomic commit is not described as a reward
+PASS pause exception still releases exactly once, no native create
+PASS create throws: paired release
+PASS unsupported ad instance, paired release
+PASS explicit dispose while active: no late grant
+PASS resume exception is flagged but completion not retried
+PASS invalid load/show result fails closed
+PASS numeric error formats and malformed input
+PASS reentrant close/error during commit cannot steal terminal or award twice
+PASS non-click pointer or key event cannot initiate
+31/31 synthetic-only tests; zero network/native ads

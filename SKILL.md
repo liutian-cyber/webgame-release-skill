@@ -2,7 +2,7 @@
 name: webgame-release-skill
 description: Research, select, design, build, test, and release mobile-first HTML5 casual games. Use for new games or updates involving market evidence, visual direction and cover art, first-session playability, commercial asset rights, reproducible QA, ethical ads, marketplace packaging, and evidence-based iteration. Do not use for unrelated websites or equate a smoke test with market demand.
 metadata:
-  version: "1.1.11"
+  version: "1.1.16"
   language: "en, zh-CN"
   updated: "2026-12-28"
 ---
@@ -16,6 +16,8 @@ metadata:
 **First non-negotiable P0: rights and originality, before visual quality, gameplay appeal or commercialization.** Verify original authorship or the exact commercial-use license/client authorization and provenance for each image, audio, font, code dependency, character and name. Learn from mechanics, not protected expression, brands/IP, recognizable melodies or competitor assets. Isolate or replace any uncertain rights before external release; do not promise absolute legal safety or silently change licensing. 中文：版权及权属P0优先于美术、玩法和商业效果。逐项核实原创归属或明确商用许可（图、音频、字体、代码、角色、名称）；只借鉴机制，不复制受保护表达、品牌/IP、可辨旋律及竞品素材。权利不明隔离/替换且不发布；不承诺绝对无法律风险、不擅改许可。
 
 Before approval, use the independent [asset provenance evidence gate](references/asset-provenance-gate.md) on the frozen runtime ZIP and a private manifest; structural PASS never substitutes for human rights/title checks. 中文：权源材料一致性另验，未人工清权即阻止发布。
+
+**Second operating principle: actively solve blockers and report verified measures/results/next steps instead of only reporting problems.** Use the [named comparator visual acceptance gate](references/benchmark-visual-acceptance.md) when a specific benchmark is designated; no icon, mockup or same-name match substitutes for verified actual gameplay. 中文：版权后第二前提主动解决；指定竞品实机UI为最低参照，未核实继续合法整改且不标通过。
 
 ## 1. Start with intent and evidence | 立项与证据
 
@@ -33,6 +35,8 @@ Before approval, use the independent [asset provenance evidence gate](references
 - **P0 visual and persistence gate before scaling or owner acceptance:** inspect actual rendered game views of two comparable free publicly accessible games (dated links, transferable principles, no copied assets). Make an original art brief and one playable first screen/core loop at intended quality. A reviewer other than its maker must inspect real rendered 360×640, 390×844 and target desktop screens and real action/upgrade/win feedback against [the visual gate](references/mobile-ui-and-first-session.md#0-p0-visual-approval--前置美术门). Any FAIL/BLOCKED/NOT TESTED → no owner acceptance link, expansion, final promotional claim, or public release. Functional PASS cannot override art failure. Approve representative art on the actual background at true display size; inspect at least 20 seconds of applicable live motion and record device/evidence limitations under the visual addendum.
 - Deliver a visual direction, actual playable first screen and one complete core loop before scaling levels. Default to English for an overseas audience; provide accurate Chinese switching and translation of published English text where requested. All menus, actions, help, rules and results must use the selected language.
 - Let a player understand, act, succeed or fail honestly, recover, and choose whether to continue. No fake victory, copied art, mandatory ads or endless setup.
+- **P0 progression differentiation when stages/upgrades are advertised as distinct:** [all-stage progression gate](references/progression-differentiation-gate.md) compares actual views, encounter/difficulty differences, item/elite appearance and measured reward effect, and terminal input/save outcomes for every stage. Merely changing a tint, number or label does not prove new value. 中文：逐关实际画面、玩法、难度与升级外形变化验收，奖励可选且实证；前置存档测试不冒充自然连续通关。
+- **Cold start and meaningful optional rewards:** When initial loading or multi-hit progression changes, apply the [cold-start and reward value checks](references/progression-differentiation-gate.md#cold-start-and-reward-value--加载及奖励价值), including real slow-network presentation and completion-versus-exit evidence. Do not reuse an ad-enabled build unchanged on an ad-free host. 中文：冷启动和广告价值按实际加载、失败恢复、普通可通关、合法完成授奖验收。
 
 先观察两个同类免费公开游戏的实画面、定原创美术方向、做高质量可触控首屏与一局；独立审美验收实际360/390/桌面视口及操作反馈。审美P0未通过就不扩关、不交用户验收链接、不公开发布，功能通过不得抵消。用原创或许可明确的资产构建统一的配色、材质、按钮、图标、反馈与结算页；广告不能是通关必需项。海外市场默认英文，中文即切即用，按实际视口证据验收。
 
@@ -74,9 +78,11 @@ A cloud scratch directory is temporary, even when reconnecting shows the same pa
 
 **When releasing this workflow toolkit, not a game:** stage only reviewed generic documentation and tools, plus blank templates and explicitly fictional fixtures. Keep real project source, assets, media, ZIPs, private identifiers, URLs, logs, saves, credentials and deployment details outside the public package. Use an explicit file allowlist and hashes, inspect text and file types, reject unknown/nested/binary/symlink/traversal paths, compare FREE/PRO shared core byte for byte, freeze ZIP and retrieve official published bytes for verification. Structural scanning does not replace manual content review. 中文：工具包独立白名单打包、查隐私与真实游戏源、免费付费核心逐字节一致、冻结并正式下载回验；不向Skill发行真实游戏及素材。
 
-Read [marketplace-release.md](references/marketplace-release.md) and dated [platform-monetization.md](references/platform-monetization.md) before platform work, including the marketplace ad P0 evidence and recovery matrix for monetized editions. Produce a clean standalone artifact plus independent SDK editions, each with ZIP/SHA and rollback. Confirm current official media specs, mobile and landscape layout, rights, pricing/eligibility, privacy/AI disclosure, authentic screenshots and gameplay video, and authorization to upload/submit/publish. Reuse existing project records. Record exact status; a qualification link or review queue is not public commercial release. Preserve old public version if the new candidate is blocked.
+Read [marketplace-release.md](references/marketplace-release.md), the [anonymized field record and actual release-status examples](references/marketplace-field-record.md), and dated [platform-monetization.md](references/platform-monetization.md) before platform work, including the marketplace ad P0 evidence and recovery matrix for monetized editions. Produce a clean standalone artifact plus independent SDK editions, each with ZIP/SHA and rollback. Confirm current official media specs, mobile and landscape layout, rights, pricing/eligibility, privacy/AI disclosure, authentic screenshots and gameplay video, and authorization to upload/submit/publish. Reuse existing project records. Record exact status; a qualification link or review queue is not public commercial release. Preserve old public version if the new candidate is blocked.
 
 按当天官方要求分别制作各平台包；不把送审、资格流量、正式发布、实际赚到钱混为一谈。平台广告只能使用其官方SDK，不能假广告，不得绕过访问控制或强行点击遮罩。
+
+**Optional local handoff adapter:** [13-platform research index and offline package workflow](references/platform-handoff-offline.md) provides a single-platform, manifest-bound H5 packer. This is original offline tooling; it does not implement actual upload/login/installation or verify a platform. Choose one destination, verify official eligibility/rules and exact owner approval before any external operation. A local ZIP, browser launch, draft, review, qualification, and public playable release are distinct states. 中文：新增13个平台研究清单和原创单平台离线交接，非13平台一键直发；逐文件哈希白名单，拒绝私密文件、外部URL、跨平台默认执行；官方资格、SDK及上架状态须单独验真。 Optional [TapTap H5 reward prototype](scripts/taptap-reward/README.md): local synthetic callback guard only, one attempted reward per page host singleton, real official non-billable repeated-callback correlation not established. Keep real ads disabled until verified and authorized. 中文：TapTap原创激励原型仅每页面宿主一次尝试、31项模拟测试，重复关联需官方非计费宿主验真，不能冒称无限奖励或广告上线。
 
 ## 6. Close the feedback loop | 复盘门
 
