@@ -14,6 +14,12 @@ Use after direction approval or reproduction of a specific existing failure. A c
 
 Use smallest reliable architecture capable of visual target. No guaranteed 10× speed or 50% less code before measurable baseline, same functionality, comparable workload and report.
 
+### Minimal 3D toolchain / 3D最小工具链
+
+Preserve a working renderer such as [Three.js](https://github.com/mrdoob/three.js) (MIT). Use an original asset authoring tool such as [Blender](https://www.blender.org/) separately to inspect actual model bounds, origin, contact/material, and multiple camera angles before rendering in the game at target display size. A beautiful static model render is not game QA. Add a physics dependency such as [Rapier](https://github.com/dimforge/rapier) (Apache-2.0; current JS bindings in the main project) only to answer a reproduced contact/collision need; it is not a substitute for genre rules or a full simulation. Do not replace a functioning engine or adopt multiple overlapping renderers just because a tool list is popular. Use actual browser tests for final movement, touch, size and frame timing.
+
+Inspect exact-version licenses and service conditions before any installation or redistribution. [MCP for Blender](https://github.com/ahujasid/mcp-for-blender) documents a change from MIT through 2.3.4 to GPLv3-or-later from 2.4.0, as well as separate optional network/paid services. Independent local authoring avoids unneeded runtime or service dependencies. [Hunyuan3D-2](https://github.com/Tencent-Hunyuan/Hunyuan3D-2/blob/main/LICENSE) has geographic limits that also address outputs; do not assume a free model permits worldwide commercial distribution. An internal local model inspection established multi-angle visibility and contact observations only; no new AI model, paid cloud renderer or new physics engine was used. 中文：渲染、物理、建模、实际测试分开选最小所需工具；已有引擎先保留。自有模型本地多角度验接地、锚点、遮挡和材质，最终仍验实际游戏；精确版本与生成输出地域许可都必须核查。
+
 ## 2. Milestones | 研发计划
 
 - M0 direction evidence/budget/stop gate.
