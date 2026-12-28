@@ -2,7 +2,7 @@
 name: webgame-release-skill
 description: Research, select, design, build, test, and release mobile-first HTML5 casual games. Use for new games or updates involving market evidence, visual direction and cover art, first-session playability, commercial asset rights, reproducible QA, ethical ads, marketplace packaging, and evidence-based iteration. Do not use for unrelated websites or equate a smoke test with market demand.
 metadata:
-  version: "1.1.9"
+  version: "1.1.10"
   language: "en, zh-CN"
   updated: "2026-12-28"
 ---
@@ -60,6 +60,8 @@ For asynchronous essential scene assets, apply the [transactional scene-load P0]
 Run python scripts/validate_release_zip.py candidate.zip for structure and static HTML references. Dynamic resources, rights, gameplay, retention and SDK status require separate checks. Mark each check PASS / FAIL / BLOCKED / NOT TESTED; unresolved P0 stops public release; visual P0 also stops owner acceptance links and content expansion.
 
 严格分开规则模拟、真实浏览器试玩、官方平台测试。当前版本必须实测；旧版100%、模型模拟、测试广告均非新版真实市场证据。未测就是未测，不能以截图、上包或宣传文案替代实操。
+
+Before expanding a core loop, read [consequential-play.md](references/consequential-play.md): test real player input → state consequence → feedback → next choice; measure first meaningful action, passive vs active paths, actual pacing and recovery, and genre-specific pickup/expiry or resource/build/training branches. Do not equate automated play with human comprehension or enjoyment. 中文：扩关前真实验证操作→状态后果→反馈→下一次选择；测首个有效行动、主动/被动差异、节奏恢复，以及适用的拾取到期或资源建设训练分支；自动触控不代表真人理解与好玩。
 
 ## 4a. P0 durable checkpoints | 持久化门（全过程）
 
