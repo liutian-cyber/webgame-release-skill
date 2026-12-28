@@ -2,7 +2,7 @@
 name: webgame-release-skill
 description: Research, select, design, build, test, and release mobile-first HTML5 casual games. Use for new games or updates involving market evidence, visual direction and cover art, first-session playability, commercial asset rights, reproducible QA, ethical ads, marketplace packaging, and evidence-based iteration. Do not use for unrelated websites or equate a smoke test with market demand.
 metadata:
-  version: "1.1.10"
+  version: "1.1.11"
   language: "en, zh-CN"
   updated: "2026-12-28"
 ---
@@ -28,6 +28,7 @@ Before approval, use the independent [asset provenance evidence gate](references
 ## 2. Design the experience before expanding | 设计门
 
 - Read [cover-and-assets.md](references/cover-and-assets.md) for covers, visual references, AI art, attribution and commercial-use verification.
+- **First-impression P0:** use the [four-surface gate](references/first-impression-gate.md) for actual current ranked/category peers and their cover, opening copy, current gameplay screenshots and playable menu. Design these as one honest, visually coherent player journey; independent reviewer compares actual-size before/after screenshots plus real touch entrance. A rejected or untested surface blocks delivery and publishing even after functional PASS. 中文：热榜竞品实查封面、简介、截图、按钮，四项共同原创设计并按实际尺寸独立评审；功能过不抵消审美失败。
 - Read [mobile-ui-and-first-session.md](references/mobile-ui-and-first-session.md) for first-screen hierarchy, portrait/landscape, touch sizes, localization, first-level feedback and rewards.
 - **P0 visual and persistence gate before scaling or owner acceptance:** inspect actual rendered game views of two comparable free publicly accessible games (dated links, transferable principles, no copied assets). Make an original art brief and one playable first screen/core loop at intended quality. A reviewer other than its maker must inspect real rendered 360×640, 390×844 and target desktop screens and real action/upgrade/win feedback against [the visual gate](references/mobile-ui-and-first-session.md#0-p0-visual-approval--前置美术门). Any FAIL/BLOCKED/NOT TESTED → no owner acceptance link, expansion, final promotional claim, or public release. Functional PASS cannot override art failure. Approve representative art on the actual background at true display size; inspect at least 20 seconds of applicable live motion and record device/evidence limitations under the visual addendum.
 - Deliver a visual direction, actual playable first screen and one complete core loop before scaling levels. Default to English for an overseas audience; provide accurate Chinese switching and translation of published English text where requested. All menus, actions, help, rules and results must use the selected language.
@@ -70,6 +71,8 @@ A cloud scratch directory is temporary, even when reconnecting shows the same pa
 云电脑临时目录会丢失，即使路径原样恢复。原图/原始音频、每个可运行源码里程碑、冻结候选ZIP、真实截图/录像/QA报告一生成就立即保存到获准的私有Library或版本仓库；在继续创作、合并、交接、切阶段或外部上传前，必须取得保存凭据并从新目录读回，对比SHA256、字节数及身份，记录持久化清单。保存尝试不等于可恢复。未验、丢失、失败、哈希不一致即P0阻塞下一阶段；恢复确切版本，不能用重做成果当原件或沿用旧QA。不要上传密钥、账号或未经授权的私有资料到公开仓库。
 
 ## 5. Package and release conditionally | 发行门
+
+**When releasing this workflow toolkit, not a game:** stage only reviewed generic documentation and tools, plus blank templates and explicitly fictional fixtures. Keep real project source, assets, media, ZIPs, private identifiers, URLs, logs, saves, credentials and deployment details outside the public package. Use an explicit file allowlist and hashes, inspect text and file types, reject unknown/nested/binary/symlink/traversal paths, compare FREE/PRO shared core byte for byte, freeze ZIP and retrieve official published bytes for verification. Structural scanning does not replace manual content review. 中文：工具包独立白名单打包、查隐私与真实游戏源、免费付费核心逐字节一致、冻结并正式下载回验；不向Skill发行真实游戏及素材。
 
 Read [marketplace-release.md](references/marketplace-release.md) and dated [platform-monetization.md](references/platform-monetization.md) before platform work, including the marketplace ad P0 evidence and recovery matrix for monetized editions. Produce a clean standalone artifact plus independent SDK editions, each with ZIP/SHA and rollback. Confirm current official media specs, mobile and landscape layout, rights, pricing/eligibility, privacy/AI disclosure, authentic screenshots and gameplay video, and authorization to upload/submit/publish. Reuse existing project records. Record exact status; a qualification link or review queue is not public commercial release. Preserve old public version if the new candidate is blocked.
 
