@@ -2,7 +2,7 @@
 name: webgame-release-skill
 description: Research, select, design, build, test, and release mobile-first HTML5 casual games. Use for new games or updates involving market evidence, visual direction and cover art, first-session playability, commercial asset rights, reproducible QA, ethical ads, marketplace packaging, post-launch organic discovery, and evidence-based iteration. Do not use for unrelated websites or equate a smoke test with market demand.
 metadata:
-  version: "1.1.21"
+  version: "1.1.22"
   language: "en, zh-CN"
   updated: "2026-12-29"
 ---
@@ -80,6 +80,8 @@ A cloud scratch directory is temporary, even when reconnecting shows the same pa
 云电脑临时目录会丢失，即使路径原样恢复。原图/原始音频、每个可运行源码里程碑、冻结候选ZIP、真实截图/录像/QA报告一生成就立即保存到获准的私有Library或版本仓库；在继续创作、合并、交接、切阶段或外部上传前，必须取得保存凭据并从新目录读回，对比SHA256、字节数及身份，记录持久化清单。保存尝试不等于可恢复。未验、丢失、失败、哈希不一致即P0阻塞下一阶段；恢复确切版本，不能用重做成果当原件或沿用旧QA。不要上传密钥、账号或未经授权的私有资料到公开仓库。
 
 ## 5. Package and release conditionally | 发行门
+
+**P0 platform-quality enforcement gate before every external write:** run [platform-quality freeze](references/platform-quality-freeze.md) on complete current private platform/account history and exact candidate before upload, submit, update or publish, including delegated workers. Account ban/permanent rejection = STOP; ordinary warning/rejection or unknown receipt = HOLD until actual remediation/evidence and official permission/readback. No rename/account/workaround, another platform approval, owner pressure or repeat timer overrides this. `scripts/platform_quality_gate.py` is mandatory preflight, not an upload tool; typed `PUBLISHER_WRITE` tasks must use its `claim_release` and immediate official ≤5-minute prewrite/heartbeat/completion wrappers with manual review; generic leases require explicitly LOCAL/READ_ONLY and do not authorize publishing. 中文：真实质量警告/拒审/封禁先冻结发行，逐项根因与同一候选独立实测，官方书面许可后才能评估恢复；账户封禁/永久拒绝硬终止，不换号换名。
 
 **When releasing this workflow toolkit, not a game:** stage only reviewed generic documentation and tools, plus blank templates and explicitly fictional fixtures. Keep real project source, assets, media, ZIPs, private identifiers, URLs, logs, saves, credentials and deployment details outside the public package. Use an explicit file allowlist and hashes, inspect text and file types, reject unknown/nested/binary/symlink/traversal paths, compare FREE/PRO shared core byte for byte, freeze ZIP and retrieve official published bytes for verification. Structural scanning does not replace manual content review. 中文：工具包独立白名单打包、查隐私与真实游戏源、免费付费核心逐字节一致、冻结并正式下载回验；不向Skill发行真实游戏及素材。
 
