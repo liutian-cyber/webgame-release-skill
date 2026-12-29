@@ -1,0 +1,54 @@
+[
+  {
+    "title_alias": "Synthetic Orchard Puzzle",
+    "platform": "example",
+    "build": "fixture-only",
+    "state": "public_verified",
+    "day": "2026-12-28",
+    "utc_offset": "+08:00",
+    "period_kind": "calendar_day",
+    "period_complete": true,
+    "observed_at": "2026-12-29T08:00:00+08:00",
+    "source_kind": "synthetic",
+    "aligned_ctr": true,
+    "aligned_qualification": true,
+    "metrics": {
+      "impressions": 40,
+      "clicks": 1,
+      "launches": 1,
+      "qualified_plays": 0,
+      "ad_impressions": null,
+      "average_seconds": null,
+      "estimated_revenue": null,
+      "settled_revenue": null,
+      "received_revenue": null,
+      "currency": null
+    }
+  },
+  {
+    "title_alias": "Synthetic Cave Puzzle",
+    "platform": "example",
+    "build": "fixture-only",
+    "state": "qualification",
+    "day": "2026-12-28",
+    "utc_offset": "+08:00",
+    "period_kind": "platform_day",
+    "period_complete": false,
+    "observed_at": "2026-12-29T08:00:00+08:00",
+    "source_kind": "synthetic",
+    "aligned_ctr": false,
+    "aligned_qualification": true,
+    "metrics": {
+      "impressions": 140,
+      "clicks": 2,
+      "launches": 40,
+      "qualified_plays": 6,
+      "ad_impressions": null,
+      "average_seconds": 80,
+      "estimated_revenue": 0.02,
+      "settled_revenue": null,
+      "received_revenue": null,
+      "currency": "USD"
+    }
+  }
+]
