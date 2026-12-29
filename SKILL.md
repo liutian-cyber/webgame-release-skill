@@ -2,12 +2,14 @@
 name: webgame-release-skill
 description: Research, select, design, build, test, and release mobile-first HTML5 casual games. Use for new games or updates involving market evidence, visual direction and cover art, first-session playability, commercial asset rights, reproducible QA, ethical ads, marketplace packaging, post-launch organic discovery, and evidence-based iteration. Do not use for unrelated websites or equate a smoke test with market demand.
 metadata:
-  version: "1.1.20"
+  version: "1.1.21"
   language: "en, zh-CN"
   updated: "2026-12-29"
 ---
 
 # Webgame Release Skill | 网页小游戏研发发行标准
+
+For multi-AI projects, stalled tasks, or GPT-led coordination, first use the bundled [Game AI Orchestration Skill](skills/game-ai-orchestration/SKILL.md). It includes a provider capability inventory, independent assignments, an offline queue and fencing helper, actual-result verification and realistic sanitized development lessons. Coordinate multiple assistants only if actually available; no cross-provider automation, credentials, paid service, or private game source is included. 中文：多人/多AI游戏研发先用内置GPT调度Skill，明确分工、交接、根因排查、独立验收及待办恢复；工具不自称能调用所有AI。
 
 **Outcome:** a playable game someone wants to open and continue, backed by reproducible quality checks and independently verified release status. Reuse proven work; spend no new money or publish externally without the owner's authorization. No promised income, guaranteed demand, or invented evidence.
 

@@ -1,0 +1,91 @@
+[
+  {
+    "id": "DESIGN",
+    "status": "ready",
+    "owner": "coordinator",
+    "goal": "Synthetic task: DESIGN",
+    "deliverable": "example versioned output",
+    "acceptance": [
+      {
+        "criterion": "independent verification exists",
+        "verified": false
+      }
+    ],
+    "evidence": [],
+    "next_action": "claim after dependencies cleared",
+    "last_update": "2027-01-04T08:45:00+08:00",
+    "next_check": "2027-01-04T09:05:00+08:00",
+    "deadline": null,
+    "lane": "design",
+    "dependencies": [],
+    "attempts": []
+  },
+  {
+    "id": "ART",
+    "status": "ready",
+    "owner": "visual worker",
+    "goal": "Synthetic task: ART",
+    "deliverable": "example versioned output",
+    "acceptance": [
+      {
+        "criterion": "independent verification exists",
+        "verified": false
+      }
+    ],
+    "evidence": [],
+    "next_action": "claim after dependencies cleared",
+    "last_update": "2027-01-04T08:45:00+08:00",
+    "next_check": "2027-01-04T09:05:00+08:00",
+    "deadline": null,
+    "lane": "art",
+    "dependencies": [],
+    "attempts": []
+  },
+  {
+    "id": "BUILD",
+    "status": "ready",
+    "owner": "coder",
+    "goal": "Synthetic task: BUILD",
+    "deliverable": "example versioned output",
+    "acceptance": [
+      {
+        "criterion": "independent verification exists",
+        "verified": false
+      }
+    ],
+    "evidence": [],
+    "next_action": "claim after dependencies cleared",
+    "last_update": "2027-01-04T08:45:00+08:00",
+    "next_check": "2027-01-04T09:05:00+08:00",
+    "deadline": null,
+    "lane": "source",
+    "dependencies": [
+      "DESIGN",
+      "ART"
+    ],
+    "attempts": []
+  },
+  {
+    "id": "RELEASE",
+    "status": "ready",
+    "owner": "coordinator",
+    "goal": "Synthetic task: RELEASE",
+    "deliverable": "example versioned output",
+    "acceptance": [
+      {
+        "criterion": "independent verification exists",
+        "verified": false
+      }
+    ],
+    "evidence": [],
+    "next_action": "claim after dependencies cleared",
+    "last_update": "2027-01-04T08:45:00+08:00",
+    "next_check": "2027-01-04T09:05:00+08:00",
+    "deadline": null,
+    "lane": "official-publish",
+    "dependencies": [
+      "BUILD"
+    ],
+    "attempts": []
+  }
+]
