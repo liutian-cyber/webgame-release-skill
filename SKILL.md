@@ -1,8 +1,8 @@
 ---
 name: webgame-release-skill
-description: Research, select, design, build, test, and release mobile-first HTML5 casual games. Use for new games or updates involving market evidence, visual direction and cover art, first-session playability, commercial asset rights, reproducible QA, ethical ads, marketplace packaging, and evidence-based iteration. Do not use for unrelated websites or equate a smoke test with market demand.
+description: Research, select, design, build, test, and release mobile-first HTML5 casual games. Use for new games or updates involving market evidence, visual direction and cover art, first-session playability, commercial asset rights, reproducible QA, ethical ads, marketplace packaging, post-launch organic discovery, and evidence-based iteration. Do not use for unrelated websites or equate a smoke test with market demand.
 metadata:
-  version: "1.1.17"
+  version: "1.1.18"
   language: "en, zh-CN"
   updated: "2026-12-29"
 ---
@@ -88,5 +88,7 @@ Read [marketplace-release.md](references/marketplace-release.md), the [anonymize
 ## 6. Close the feedback loop | 复盘门
 
 Read [feedback-loop.md](references/feedback-loop.md). After release distinguish impressions, clicks, successful loads, real sessions, first wins, repeat plays, retention, and actual reported earnings. Separate valid impressions from requests, reported earnings from eligible balance, payout request, processed status and actual received funds. Use real player comments or a reproduced failure to choose the next change. Fix the smallest correct scope, rerun relevant gates, preserve rollback, and update the shared skill only when the lesson generalizes. No unsupported conversion, retention, or revenue claims.
+
+For organic growth, read [post-launch traffic](references/post-launch-traffic.md). Verify player-facing access/indexing, actual free program eligibility and authorization, then measure aligned daily funnels; never trade fake engagement, assume promotion is guaranteed, or promote an uncleared title. Use the optional offline checker with the synthetic fixture; it is not a traffic or publishing API. 中文：发行后先确认可搜索试玩，逐个平台核免费流量入口与真实资格；按同口径自然日漏斗分析，缺失为未知，小样本不归因。示例脚本仅离线校验，不自动引流、刷量或提审。
 
 复盘必须区分真实平台口径、内部试玩和模拟。没有有效样本就写尚未证明；先修影响进入/首胜/继续的具体问题，而非盲目加关数。把跨项目可验证的经验沉淀到通用标准。
