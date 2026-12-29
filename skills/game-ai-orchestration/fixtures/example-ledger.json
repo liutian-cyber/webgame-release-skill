@@ -18,7 +18,8 @@
     "deadline": null,
     "lane": "design",
     "dependencies": [],
-    "attempts": []
+    "attempts": [],
+    "task_kind": "LOCAL"
   },
   {
     "id": "ART",
@@ -39,7 +40,8 @@
     "deadline": null,
     "lane": "art",
     "dependencies": [],
-    "attempts": []
+    "attempts": [],
+    "task_kind": "LOCAL"
   },
   {
     "id": "BUILD",
@@ -63,7 +65,8 @@
       "DESIGN",
       "ART"
     ],
-    "attempts": []
+    "attempts": [],
+    "task_kind": "LOCAL"
   },
   {
     "id": "RELEASE",
@@ -86,6 +89,15 @@
     "dependencies": [
       "BUILD"
     ],
-    "attempts": []
+    "attempts": [],
+    "task_kind": "PUBLISHER_WRITE",
+    "release_identity": {
+      "studio": "fictional-studio",
+      "platform": "itch.io",
+      "account": "fictional-account",
+      "family": "fictional-family",
+      "build_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "operation": "UPLOAD"
+    }
   }
 ]

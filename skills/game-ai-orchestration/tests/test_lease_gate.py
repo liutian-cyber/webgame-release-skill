@@ -4,7 +4,7 @@ sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"scripts"))
 import lease_gate as l
 now=dt.datetime.fromisoformat("2026-12-29T18:35:00+08:00")
 def row(id="T",deps=None,lane="a"):
- return {"id":id,"status":"ready","lane":lane,"owner":"coordinator","dependencies":deps or [],"acceptance":[{"criterion":"actual test","verified":False}],"evidence":[]}
+ return {"id":id,"task_kind":"LOCAL","status":"ready","lane":lane,"owner":"coordinator","dependencies":deps or [],"acceptance":[{"criterion":"actual test","verified":False}],"evidence":[]}
 class LeaseTests(unittest.TestCase):
  def test_no_duplicate_lease(self):
   a,t=l.claim([row()],"T","worker",now)
