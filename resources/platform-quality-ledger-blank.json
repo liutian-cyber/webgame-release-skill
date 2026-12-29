@@ -1,0 +1,14 @@
+{
+  "schema": 2,
+  "studio": "UNKNOWN",
+  "platform": "UNKNOWN",
+  "current_readback": {"kind":"OFFICIAL_ACCOUNT_READBACK","ref":"UNKNOWN","verified_at":"2026-01-01T00:00:00Z","verified":false,"binding":{}},
+  "history_complete": false,
+  "previous_digest": null,
+  "accounts": [],
+  "families": [],
+  "people": [],
+  "notices": [],
+  "recoveries": [],
+  "receipts": []
+}
