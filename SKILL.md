@@ -2,7 +2,7 @@
 name: webgame-release-skill
 description: Research, select, design, build, test, and release mobile-first HTML5 casual games. Use for new games or updates involving market evidence, visual direction and cover art, first-session playability, commercial asset rights, reproducible QA, ethical ads, marketplace packaging, post-launch organic discovery, and evidence-based iteration. Do not use for unrelated websites or equate a smoke test with market demand.
 metadata:
-  version: "1.1.19"
+  version: "1.1.20"
   language: "en, zh-CN"
   updated: "2026-12-29"
 ---
