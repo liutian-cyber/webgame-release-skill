@@ -2,7 +2,7 @@
 name: webgame-release-skill
 description: Research, select, design, build, test, and release mobile-first HTML5 casual games. Use for new games or updates involving market evidence, visual direction and cover art, first-session playability, commercial asset rights, reproducible QA, ethical ads, marketplace packaging, post-launch organic discovery, and evidence-based iteration. Do not use for unrelated websites or equate a smoke test with market demand.
 metadata:
-  version: "1.1.18"
+  version: "1.1.19"
   language: "en, zh-CN"
   updated: "2026-12-29"
 ---
@@ -67,6 +67,8 @@ Run python scripts/validate_release_zip.py candidate.zip for structure and stati
 
 严格分开规则模拟、真实浏览器试玩、官方平台测试。当前版本必须实测；旧版100%、模型模拟、测试广告均非新版真实市场证据。未测就是未测，不能以截图、上包或宣传文案替代实操。
 
+When the owner designates a named simulator/gameplay benchmark, or a title promises a simulated activity, use [simulator authenticity and native media gate](references/simulator-and-media-evidence.md): verify meaningful actual input and consequence across the complete activity against the reference, with an active/passive contrast; do not approve automatic completion as hands-on simulation. That reference also specifies genuine native rendering evidence and first-review video capture. 中文：指定参照实机UI为最低门；真实全流程、主动/被动分支、操作结果及错误恢复必须实证，自动通关不得冒充模拟操作；真实像素录制须独立验真。
+
 Before expanding a core loop, read [consequential-play.md](references/consequential-play.md): test real player input → state consequence → feedback → next choice; measure first meaningful action, passive vs active paths, actual pacing and recovery, and genre-specific pickup/expiry or resource/build/training branches. Do not equate automated play with human comprehension or enjoyment. 中文：扩关前真实验证操作→状态后果→反馈→下一次选择；测首个有效行动、主动/被动差异、节奏恢复，以及适用的拾取到期或资源建设训练分支；自动触控不代表真人理解与好玩。
 
 ## 4a. P0 durable checkpoints | 持久化门（全过程）
@@ -79,7 +81,7 @@ A cloud scratch directory is temporary, even when reconnecting shows the same pa
 
 **When releasing this workflow toolkit, not a game:** stage only reviewed generic documentation and tools, plus blank templates and explicitly fictional fixtures. Keep real project source, assets, media, ZIPs, private identifiers, URLs, logs, saves, credentials and deployment details outside the public package. Use an explicit file allowlist and hashes, inspect text and file types, reject unknown/nested/binary/symlink/traversal paths, compare FREE/PRO shared core byte for byte, freeze ZIP and retrieve official published bytes for verification. Structural scanning does not replace manual content review. 中文：工具包独立白名单打包、查隐私与真实游戏源、免费付费核心逐字节一致、冻结并正式下载回验；不向Skill发行真实游戏及素材。
 
-Read [marketplace-release.md](references/marketplace-release.md), the [anonymized field record and actual release-status examples](references/marketplace-field-record.md), and dated [platform-monetization.md](references/platform-monetization.md) before platform work, including the marketplace ad P0 evidence and recovery matrix for monetized editions. Produce a clean standalone artifact plus independent SDK editions, each with ZIP/SHA and rollback. Confirm current official media specs, mobile and landscape layout, rights, pricing/eligibility, privacy/AI disclosure, authentic screenshots and gameplay video, and authorization to upload/submit/publish. Reuse existing project records. Record exact status; a qualification link or review queue is not public commercial release. Preserve old public version if the new candidate is blocked.
+Read [marketplace-release.md](references/marketplace-release.md), the [anonymized field record and actual release-status examples](references/marketplace-field-record.md), and dated [platform-monetization.md](references/platform-monetization.md) before platform work, including the marketplace ad P0 evidence and recovery matrix for monetized editions. Produce a clean standalone artifact plus independent SDK editions, each with ZIP/SHA and rollback. Confirm current official media specs, mobile and landscape layout, rights, pricing/eligibility, privacy/AI disclosure, authentic screenshots and gameplay video (see [native media gate](references/simulator-and-media-evidence.md#2-first-review-native-media--首审真实媒体门)), and authorization to upload/submit/publish. Reuse existing project records. Record exact status; a qualification link or review queue is not public commercial release. Preserve old public version if the new candidate is blocked.
 
 按当天官方要求分别制作各平台包；不把送审、资格流量、正式发布、实际赚到钱混为一谈。平台广告只能使用其官方SDK，不能假广告，不得绕过访问控制或强行点击遮罩。
 

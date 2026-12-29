@@ -36,3 +36,11 @@ These entries use intentionally different state labels; they cannot be aggregate
 - Remaining thirteen-registry entries are research leads, including product-specific native/handoff candidates; see per-record gates. Open source may save engineering time but does not confer platform eligibility, official SDK support, legal clearance, free access, or release authorization.
 
 中文：TapTap真实官方H5及IAA文档已定位，B站Toy官方投稿入口已定位，后续分别验证账号资格、产品格式、模拟与官方非计费测试、提交回执；不保证每个注册号适用、免费或成功，不把13项候选说成13个实际直发API。
+
+## Supplemental field lesson (2026-12-29) | 后续匿名实证
+
+- An additional standalone browser candidate was verified public and playable on itch.io. Its independent platform edition entered Playgama Qualification, not formal catalog publication. No claim about changed portfolio totals, natural player acquisition, revenue or payout follows from these scoped observations.
+- On Y8, an independent draft build and author preview were verified; all five required image slots accepted Draft. The only remaining required media was native continuous gameplay video. Higher-resolution capture caused protective pause; a separate smooth recording had insufficient native dimensions; neither met the video gate. Submission had not occurred. Keep the existing draft, use a proved capture method or official support. See [native media gate](simulator-and-media-evidence.md).
+- An official verification/activation step on an ad-supported marketplace had no confirmed nonbillable test path. Local contract QA was not official certification; production advertisement clicks/requests were not used. Keep the affected official test NOT TESTED/BLOCKED and pursue a supported route, never duplicate projects or generate paid ad traffic.
+
+中文：一款独立候选在itch.io正式公开可玩核实，另一平台版进入Playgama资格期，不算正式商业目录。Y8私有草稿、作者预览及五个媒体槽均已验真，录像高分辨率触发保护暂停、顺滑版原像素不足，均未达标，未提交审核。广告激活缺明确官方非计费测试，不刷生产广告，不声称官方已认证。仅记录已做和未通过的事实，不声明真人、收入或提现。
