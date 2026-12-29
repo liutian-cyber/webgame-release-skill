@@ -2,6 +2,7 @@
 """Offline orchestration task ledger validation and triage; no network or mutations."""
 import argparse, datetime as dt, json, re, sys
 from pathlib import Path
+from lease_gate import release_like
 
 STATES = {"ready","running","verifying","blocked","external_wait","complete","cancelled"}
 OUTCOMES = {"success","retryable_failure","permission_required","service_unavailable","no_response","no_progress"}
@@ -24,6 +25,10 @@ def check(data, asof):
         k=t.get("id")
         if not nonempty(k) or not re.fullmatch(r"[a-zA-Z0-9-]+",k) or k in tasks:errors.append(label+": invalid or duplicate task ID");continue
         tasks[k]=t
+        kind=t.get('task_kind')
+        if kind not in {'LOCAL','READ_ONLY','PUBLISHER_WRITE'}:errors.append(k+": explicit task_kind required")
+        elif kind=='PUBLISHER_WRITE' and (not isinstance(t.get('release_identity'),dict) or set(t['release_identity'])!={'studio','platform','account','family','build_sha256','operation'}):errors.append(k+": publisher write needs exact release_identity")
+        elif kind!='PUBLISHER_WRITE' and release_like(t):errors.append(k+": local/read-only conflicts with structured external write fields")
         for f in ("goal","owner","deliverable","next_action"):
             if not nonempty(t.get(f)):errors.append(k+": missing "+f)
         st=t.get("status")
@@ -62,7 +67,7 @@ def check(data, asof):
         due=safe_time(t.get("next_check")) ; deadline=safe_time(t.get("deadline"))
         if st in ("complete","cancelled"): continue
         if deadline and deadline<=asof:actions.append({"id":k,"action":"deadline_due","detail":t.get("next_action")})
-        if st=="ready" and not open_deps and t.get("lane") not in lanes:actions.append({"id":k,"action":"ready_for_owner","detail":t["next_action"]})
+        if st=="ready" and not open_deps and t.get("lane") not in lanes:actions.append({"id":k,"action":"release_preflight_required" if "release_identity" in t else "release_identity_required" if release_like(t) else "ready_for_owner","detail":t["next_action"]})
         elif st=="ready":continue
         elif due and due<=asof:actions.append({"id":k,"action":"check_now" if st in ("running","verifying","external_wait") else "resolve_or_replan","detail":t.get("next_action")})
     # Kahn's algorithm detects dependency cycles without recursive traversal.

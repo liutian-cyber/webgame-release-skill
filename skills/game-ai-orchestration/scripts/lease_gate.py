@@ -20,8 +20,23 @@ def owned(t, token, now):
         raise ValueError("stale or absent lease")
     if dtm(l["expires_at"])<=now:raise ValueError("expired lease; reconcile former worker first")
     return l
+def release_like(t):
+    # Explicit declaration is mandatory: absent/unknown type is not local permission.
+    external_ops={'CREATE','SUBMIT','RESUBMIT','UPLOAD','UPDATE','PUBLISH','APPEAL','SEND','POST','PROMOTE','PURCHASE','DELETE','REGISTER','CONNECT'}
+    structured_write=any(isinstance(t.get(k),str) and t[k].strip().upper() in external_ops for k in ('operation','action'))
+    return (t.get('task_kind') not in {'LOCAL','READ_ONLY'} or 'release_identity' in t or
+            ('external_write' in t and t.get('external_write') is not False) or structured_write)
+
+def _require_nonrelease(t):
+    if release_like(t):raise ValueError("task must be explicitly LOCAL or READ_ONLY; publisher writes use typed release wrapper")
+
 def claim(ledger,key,worker,now,minutes=15):
-    """Only ready tasks with complete dependencies and exclusive lane."""
+    """General non-release task lease. Release tasks require separate platform preflight."""
+    _require_nonrelease(task(ledger,key))
+    return _claim(ledger,key,worker,now,minutes)
+
+def _claim(ledger,key,worker,now,minutes=15):
+    """Internal lease transition; release wrapper recomputes the platform gate first."""
     if not worker or not isinstance(minutes,int) or not 1<=minutes<=60:raise ValueError("invalid worker or lease time")
     rows=copy.deepcopy(ledger);t=task(rows,key)
     if t.get("status")!="ready" or t.get("lease"):raise ValueError("not ready; reconcile prior lease")
@@ -35,12 +50,18 @@ def claim(ledger,key,worker,now,minutes=15):
     t["last_update"]=now.isoformat()
     return rows,t["lease"]["token"]
 def heartbeat(ledger,key,token,now,minutes=15):
+    _require_nonrelease(task(ledger,key))
+    return _heartbeat(ledger,key,token,now,minutes)
+def _heartbeat(ledger,key,token,now,minutes=15):
     rows=copy.deepcopy(ledger);t=task(rows,key);l=owned(t,token,now)
     if not isinstance(minutes,int) or not 1<=minutes<=60:raise ValueError("invalid lease extension")
     l["expires_at"]=(now+dt.timedelta(minutes=minutes)).isoformat()
     t["last_update"]=now.isoformat()
     return rows
 def finish(ledger,key,token,now,acceptance,evidence):
+    _require_nonrelease(task(ledger,key))
+    return _finish(ledger,key,token,now,acceptance,evidence)
+def _finish(ledger,key,token,now,acceptance,evidence):
     rows=copy.deepcopy(ledger);t=task(rows,key);owned(t,token,now)
     if not acceptance or not all(x.get("verified") is True and x.get("criterion") for x in acceptance):
         raise ValueError("unverified acceptance")
@@ -67,6 +88,9 @@ def unknown_effect(ledger,key,token,now,evidence):
     t["evidence"].append({"kind":"attempt_evidence","reference":evidence})
     return rows
 def reconcile_ready(ledger,key,now,stopped_evidence,effect_check=None):
+    _require_nonrelease(task(ledger,key))
+    return _reconcile_ready(ledger,key,now,stopped_evidence,effect_check)
+def _reconcile_ready(ledger,key,now,stopped_evidence,effect_check=None):
     """Manual/master verified release only; never assume unanswered equals failed."""
     rows=copy.deepcopy(ledger);t=task(rows,key)
     if t.get("status")!="blocked" or t.get("lease") or not stopped_evidence:
@@ -83,6 +107,7 @@ def reconcile_existing(ledger,key,now,stopped_evidence,acceptance,evidence):
     The coordinator must authenticate the provider evidence and verify all criteria.
     If criteria remain unmet, keep the task blocked and separate corrective work.
     """
+    _require_nonrelease(task(ledger,key))
     rows=copy.deepcopy(ledger);t=task(rows,key)
     if t.get("status")!="blocked" or t.get("lease") or not t.get("uncertain_effect") or not stopped_evidence:
         raise ValueError("unknown effect must be reconciled and old worker stopped")
