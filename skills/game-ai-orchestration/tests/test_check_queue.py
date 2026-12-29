@@ -4,7 +4,7 @@ sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"scripts"))
 from check_queue import check,instant
 NOW=instant("2026-12-29T18:35:00+08:00")
 def row(id="T1",state="ready"):
-    return {"id":id,"status":state,"goal":"deliver tested artifact","owner":"assigned owner","deliverable":"versioned archive","acceptance":[{"criterion":"entry path verified","verified":False}],"evidence":[],"next_action":"check first artifact","last_update":"2026-12-29T18:30:00+08:00","next_check":"2026-12-29T18:35:00+08:00","deadline":None,"lane":"lane-"+id,"dependencies":[],"attempts":[]}
+    return {"id":id,"task_kind":"LOCAL","status":state,"goal":"deliver tested artifact","owner":"assigned owner","deliverable":"versioned archive","acceptance":[{"criterion":"entry path verified","verified":False}],"evidence":[],"next_action":"check first artifact","last_update":"2026-12-29T18:30:00+08:00","next_check":"2026-12-29T18:35:00+08:00","deadline":None,"lane":"lane-"+id,"dependencies":[],"attempts":[]}
 class QueueTests(unittest.TestCase):
     def test_ready(self):self.assertEqual(check([row()],NOW)["actions"][0]["action"],"ready_for_owner")
     def test_duplicate(self):self.assertFalse(check([row(),row()],NOW)["valid"])
