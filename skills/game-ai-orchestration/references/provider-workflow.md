@@ -24,6 +24,7 @@ These providers are examples of capabilities, not promises that GPT can call the
 
 ```text
 TASK ID: ART-002 | BASE: current approved SHA | OWNER: visual assistant
+TASK_KIND: LOCAL (or READ_ONLY; PUBLISHER_WRITE requires exact release_identity and separate current preflight)
 STATUS: requested (not accepted)
 GOAL: Improve riverbank image readability at actual phone scale
 ALLOWED: original artwork and isolated asset manifest only
