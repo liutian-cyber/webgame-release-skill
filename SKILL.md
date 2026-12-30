@@ -2,7 +2,7 @@
 name: webgame-release-skill
 description: Research, select, design, build, test, and release mobile-first HTML5 casual games. Use for new games or updates involving market evidence, visual direction and cover art, first-session playability, commercial asset rights, reproducible QA, ethical ads, marketplace packaging, post-launch organic discovery, and evidence-based iteration. Do not use for unrelated websites or equate a smoke test with market demand.
 metadata:
-  version: "1.1.41"
+  version: "1.1.43"
   language: "en, zh-CN"
   updated: "2026-12-30"
 ---
@@ -68,6 +68,8 @@ Read [acceptance-checklist.md](references/acceptance-checklist.md): P0 gate, P1 
 **Applicable ordered language tasks:** use [the narrow ordered-events and blind word-contrast addendum](references/consequential-play.md#ordered-semantic-tasks-and-blind-word-contrast--时序语义与盲测改词). Equal final resources or placement do not establish order; show real compensation invalidating an earlier event and genuine redo, and match layout while changing only the request. Guessing is not semantic understanding; no real learning gain is claimed. Existing active-time exclusions remain mandatory. 中文：时序同终态反例、真实撤销补偿重作、同布局盲改词；猜对不证明理解与学习，旧参与时长门不变。
 
 **Semantic completion P0 for every advertised result:** independently prove genuine required target events, not a percentage, nearby coordinate, label or animation end; use an ordinary negative incomplete/wrong-action control that cannot grant success. Follow the [semantic completion gate](references/consequential-play.md#semantic-completion-is-not-progress--真实交互语义完成硬门), with actual first/middle/end and same-candidate owner evidence. For fixed-camera GPU color/depth caching, also require [native cache proof and invalidation](references/simulator-and-media-evidence.md#fixed-view-native-colordepth-cache--固定镜头真实颜色与深度缓存). Never count a tiny fixture as commercial live acceptance. 中文：实际目标未达，即使显示100%也不得结算/验收；普通负反例必须拒绝；固定缓存须真实同场、遮挡、透明和失效证据，任何缺失HOLD。
+
+**Capture-isolated diagnosis when motion/recording stalls or a helper takes over:** [three proofs / two warm runs](references/simulator-and-media-evidence.md#capture-isolated-same-route-timing-and-helper-capability--同路线分离采集与协作能力门); verify lawful same-candidate/browser/input/artifact capability, separate cold network, capture-OFF warm rAF intervals/state, and an independent matched warm native visual capture. Unknown/short timing samples remain null/HOLD; no FPS/GPU cause or release inference; avoid repeating the same failed route. 中文：冷启动、关闭采集暖机回调、另一次暖机真实录像分证；真实协作者能力与环境独立，未知不假填。
 
 For a rendering or performance change, apply the [rendered-performance regression gate](references/acceptance-checklist.md#rendered-performance-regression--真实画面性能回归). An apparently faster blank or wrong layer is a failed test, not an improvement. For 3D render-pass or material/shadow changes, also apply [the renderer pass accounting gate](references/simulator-and-media-evidence.md#renderer-pass-accounting-and-material-preserving-optimization--渲染通道与材质保真). Match counter scope and preserve actual alpha/optical/depth/motion functions. A state-complete run with missing real middle or ending frames remains visual HOLD; counters alone do not establish phone FPS. 中文：优化先验证真实画面和动作完整；空白或错层产生的虚高帧率无效。
 
