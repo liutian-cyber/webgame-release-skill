@@ -1,3 +1,3 @@
-# Conditional first-scene ready diagnostic / 首屏就绪静态诊断
-FREE v1.1.37 / PRO v1.1.38. Narrow version-matched diagnosis for official static readiness rejection: verify supported documented method, report once after real visible/actionable first scene, direct nonnegative actual elapsed milliseconds, separate actual official pack outcome and outstanding host warnings. 19 fictional timeline declarations per shared core; no vendor code, real project data, actual host compatibility or release claim. Existing free availability and paid-only tools retained.
-中文：同版官方就绪拒绝才窄诊断，真实可操作首屏单次实报、不得伪造耗时，真实官方pack和宿主警告分别核验；仅19项虚构时序，不含真实项目或发布。原内容保留。
+# Official transport ZIP identity / 官方传输包一致性
+FREE v1.1.39 / PRO v1.1.40. New offline byte comparator checks identical safe ZIP entry sets, CRC, exact contents and only a privately verified official top-level appid binding in root configuration; actual private receipt, target native validation and public publication remain independent. 20 synthetic ZIP assertions per shared core. No real assets, IDs, credentials, private receipts or official device claim. All existing paid-only tools and historical files remain available.
+中文：实际原包与官方传输包分别冻结，逐项CRC及字节核验；仅允许经私下核实的官方根配置appid绑定，真实测试回执不等于真机或公开上线。仅虚构ZIP，保留原工具。
