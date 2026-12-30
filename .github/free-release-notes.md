@@ -1,3 +1,3 @@
-# Douyin Small Station mobile versus PC / 抖音小站两端独立适配
-FREE v1.1.36 / PRO v1.1.37. Original dated summary of official version 1.3.1: current active mobile scope, independent conditional PC entry and owner consent, strict mobile final ZIP <50 MiB, expanded/entry limits, PC cap 200 MiB with actual physical subpackage trigger >4 MiB, package-local dependencies and network prohibition, actual post-converter pixel readback and independent target input/save/host evidence. 23 fictional ZIP/byte-boundary checks per shared core, no vendor code, game assets, private data, approval or publishing automation. Existing free availability and paid-only tools retained.
-中文：移动/PC独立范围、整ZIP实际字节与物理分包、不靠网络逃限、转码实际像素读回、真实目标宿主输入存档；仅23项虚构结构检验不证明授权、设备或发布。原内容保留。
+# Conditional first-scene ready diagnostic / 首屏就绪静态诊断
+FREE v1.1.37 / PRO v1.1.38. Narrow version-matched diagnosis for official static readiness rejection: verify supported documented method, report once after real visible/actionable first scene, direct nonnegative actual elapsed milliseconds, separate actual official pack outcome and outstanding host warnings. 19 fictional timeline declarations per shared core; no vendor code, real project data, actual host compatibility or release claim. Existing free availability and paid-only tools retained.
+中文：同版官方就绪拒绝才窄诊断，真实可操作首屏单次实报、不得伪造耗时，真实官方pack和宿主警告分别核验；仅19项虚构时序，不含真实项目或发布。原内容保留。
