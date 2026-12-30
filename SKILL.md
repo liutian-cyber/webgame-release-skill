@@ -2,7 +2,7 @@
 name: webgame-release-skill
 description: Research, select, design, build, test, and release mobile-first HTML5 casual games. Use for new games or updates involving market evidence, visual direction and cover art, first-session playability, commercial asset rights, reproducible QA, ethical ads, marketplace packaging, post-launch organic discovery, and evidence-based iteration. Do not use for unrelated websites or equate a smoke test with market demand.
 metadata:
-  version: "1.1.37"
+  version: "1.1.39"
   language: "en, zh-CN"
   updated: "2026-12-30"
 ---
@@ -101,6 +101,8 @@ Read [marketplace-release.md](references/marketplace-release.md), the [anonymize
 按当天官方要求分别制作各平台包；不把送审、资格流量、正式发布、实际赚到钱混为一谈。平台广告只能使用其官方SDK，不能假广告，不得绕过访问控制或强行点击遮罩。
 
 **Douyin Small Station conditional target P0:** apply [mobile versus PC scope and post-pack evidence](references/marketplace-release.md#douyin-small-station-mobile-versus-pc-scope--抖音小站移动端与pc独立适配) before any target-specific operation; current official availability and explicit PC scope, strict actual ZIP limits/physical splits, package-local dependencies/network policy, transcode readback and independent target host input/save are distinct checks. 中文：抖音小站两端范围、整包字节、真实分包、转码像素读回、真宿主输入/存档各自核验，PC不冒充手机。
+
+**Official transport ZIP identity P0:** freeze and compare the actual authorized pre-transport and officially transformed upload archive using [entry-by-entry identity](references/marketplace-release.md#official-transport-zip-identity--官方传输包一致性); allow only an explicitly documented, verified official root configuration ID binding. Never treat a test-stage receipt as native-device validation or publication. 中文：官方传输包实际逐项字节核验，仅允许经核实的官方配置ID绑定；测试回执非真机或公开。
 
 **Conditional official first-scene ready diagnostic:** if an active, authorized target-specific official pack rejects a readiness API path, verify the exact version and [real ready timing/official pack distinction](references/marketplace-release.md#conditional-first-scene-ready-diagnostic--首屏就绪静态诊断与真实时序); a static-friendly invocation never excuses early, duplicate or fabricated readiness. Re-run actual official packing and verify outstanding warnings in the real host. 中文：同版官方就绪拒绝才针对性核并窄改，真实首屏可操作后单次实报，不假就绪；官方打包和实际宿主告警另验。
 
