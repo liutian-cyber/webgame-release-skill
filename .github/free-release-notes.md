@@ -1,9 +1,4 @@
-# v1.1.33 — Fixed-view cache evidence and actual semantic completion
-
-New bilingual guidance and a separate offline checker: require real fixed-view cache color/depth/alpha/occlusion/shadow evidence, actual shader validation, invalidation, matching full-scene measurements, and independent visual review. A static cache is not a free-camera 3D claim; a small fixture is not the complete game.
-
-For consequential interaction, a progress percentage, elapsed timer, success label or proxy coordinate must not stand in for the visible action actually finishing. Verify each target, actual negative/recovery branch and real final screen. Missing evidence or a visible blocked object remains HOLD.
-
-42 new fictional assertions per shared core reject incomplete and misleading declarations. Previous seven-gate and renderer checks remain mandatory; the new checker never approves delivery, release, physical-device performance or human metrics. No actual project media, data or private evidence included.
-
-中文：固定机位真实渲染缓存、实际交互语义完成，不用计时、百分比或静态图代替真实成功。
+## Conditional cross-stage handoff and ambiguous-save recovery
+FREE v1.1.34 and PRO v1.1.35 add narrowly applicable guidance for actual visible and hittable input controls, late notifications referring to an immutable same-attempt native submitted state, and identity-bound persistence reconciliation when a write has an unknown result. The separate optional checker evaluates reported structure using 22 fictional cases per shared core. It never proves actual game quality, real interaction, rendering, storage, legal rights, platform approval or publication. Existing gameplay/visual acceptance and independent review gates remain mandatory. The free shared core remains independently available; the paid convenience package retains all prior paid-only tools/templates.
+ 
+新增跨场景实际控件命中/行为结果、异步同尝试真实中段留证、写后不确定结果精准身份与读回防重。适用时独立验证；虚构结构用例不能代替真实游戏/真机/法律/发行验收。免费核心仍独立免费，付费包原有工具模板保持。
