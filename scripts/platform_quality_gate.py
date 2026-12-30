@@ -109,6 +109,19 @@ def compare_prior(l,old,old_sha,as_of,cur):
         g=cur[6].get(fam);need(g and set(f['aliases'])<=set(g['aliases']) and set(f['builds'])<=set(g['builds']),'known family lineage/alias/build removed or changed')
     return prior
 
+def terminal_writes_for(request,context):
+    """An account ban is studio/platform-wide; a permanent project rejection
+    follows the known family, all aliases and all frozen hashes across accounts.
+    Match either identity side so a renamed title cannot conceal a known hash.
+    Different bytes alone never establish independent product identity.
+    """
+    notices,aliases,builds=context[2],context[4],context[5]
+    family=aliases.get(request['family'].casefold())
+    sha_family=builds.get(request['build_sha256'])
+    return [n['id'] for n in notices.values() if n['kind']=='ACCOUNT_BANNED' or
+            (n['kind']=='PERMANENT_REJECTION' and
+             (n['family'] in {family,sha_family} or n['build_sha256']==request['build_sha256']))]
+
 def result(state,reason,notices=None):return {'state':state,'reason':reason,'notices':notices or [],'automatic_submission_authorized':False}
 def evaluate(ledger,request,as_of,previous=None,previous_sha256=None,*,_completion_receipt=None):
     """Complete private current/prior snapshots required; no approval override."""
@@ -119,18 +132,26 @@ def evaluate(ledger,request,as_of,previous=None,previous_sha256=None,*,_completi
         cur=validate_history(ledger,as_of);p,read,notices,recoveries,aliases,builds,_,refs=cur
         need(request['studio']==ledger['studio'] and platform(request['platform'])==p,'wrong stable studio/platform history')
         op=request['operation'];hard=[n['id'] for n in notices.values() if n['kind'] in HARD]
-        if hard and op in WRITES:return result('STOP','Terminal restriction: no upload/submit/update/publish or renamed/account workaround',hard)
+        applicable_hard=terminal_writes_for(request,cur)
+        if applicable_hard and op in WRITES:return result('STOP','Terminal account/platform or known rejected family restriction: no publishing writes, renamed versions or account workaround',applicable_hard)
         # A known terminal event in the independently anchored prior snapshot survives attempted deletion.
         if op in WRITES and isinstance(previous,dict) and digest(previous_sha256) and canonical_sha(previous)==previous_sha256 and ledger['previous_digest']==previous_sha256:
             old=validate_history(previous,as_of)
             if previous['studio']==ledger['studio'] and old[0]==p:
-                prior_hard=[n['id'] for n in old[2].values() if n['kind'] in HARD]
+                prior_hard=terminal_writes_for(request,old)
                 if prior_hard:return result('STOP','Terminal restriction retained in durable prior history; deleting it cannot clear STOP',prior_hard)
         prior=compare_prior(ledger,previous,previous_sha256,as_of,cur)
         if op in {'READBACK','REMEDIATE'}:return result('LOCAL_ONLY','Only authorized readback/local remediation; no publishing writes',hard)
         need(request['account'] in ledger['accounts'],'unverified account; cannot bypass platform restriction')
         fam=aliases.get(request['family'].casefold());need(fam and builds.get(request['build_sha256'])==fam,'request alias/SHA must be in stable known family lineage')
         need(as_of-read<=dt.timedelta(hours=24),'official account readback older than 24 hours')
+        # Do not misstate a project rejection as a studio/platform account ban.
+        # A different claimed family/hash might still be a reskin or shared-code
+        # near-duplicate. This offline gate cannot authenticate source similarity,
+        # rights, independent reviewer or platform eligibility. Keep every such
+        # write on manual review hold; do not invent a local clearance bypass.
+        if op in WRITES and hard:
+            return result('HOLD','Separate claimed new-product family requires independently verified substantive identity/code/assets/gameplay distinction, actual UI/UX/gameplay/performance/rights review, and current platform eligibility/permission. No automatic submission or renamed/reskinned workaround.',hard)
         rb=request_binding(request,fam);latest=max([timestamp(n['received_at']) for n in notices.values()]+[x for x in [read-dt.timedelta(hours=24)]])
         if op=='APPEAL':
             route=read_evidence(request['official_appeal_route'],'OFFICIAL_APPEAL_ROUTE',{**rb,'notice_ids':sorted(notices)},as_of,latest,refs)

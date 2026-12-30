@@ -1,5 +1,7 @@
 # Competitive gameplay differentiation and human learnability | 竞品玩法差异化与真人上手
 
+Before coding, use [the lawful hands-on playthrough gate](competitor-hands-on.md) to record comparator interaction, outcomes, replay and limits. Secondary evidence alone remains observation, not personal play.
+
 ## Design before coding
 1. Read real comparable official mechanics/tutorials and date-stamped positive and negative player reviews. Record source, actual observation, definition, platform/date and whether source review or independent play. Do not call a store description a playtest, reviews retention, or ratings player counts. Compare similar play intentions.
 2. Extract the repeatable loop, reasons to return and frustrating patterns. Translate into original choices with consequences, not visual clones. Specify unmet need, audience, meaningful alternatives and tradeoffs, replay reason, budget and stop condition; no proprietary asset/code copying or forced ads.

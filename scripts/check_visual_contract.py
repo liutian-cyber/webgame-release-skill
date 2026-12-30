@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Original offline report of submitted UI measurements; never prints input values."""
-import hashlib,json,math,re,sys
+import hashlib,json,math,re,sys,unicodedata
+from datetime import date
 from pathlib import Path
 
 issues=[]
@@ -25,9 +26,79 @@ def rgb_luma(h):
 def ratio(a,b):
     x,y=sorted((rgb_luma(a),rgb_luma(b))); return (y+.05)/(x+.05)
 
+def integer(v,minimum=1): return type(v) is int and v>=minimum
+def finite(v): return type(v) in (int,float) and math.isfinite(v)
+def valid_extent(v): return isinstance(v,list) and len(v)==4 and all(finite(n) for n in v) and v[0]<v[2] and v[1]<v[3]
+def valid_date(v):
+    try: return isinstance(v,str) and date.fromisoformat(v).isoformat()==v
+    except ValueError: return False
+
+def alias_key(v):
+    if not note(v) or any(unicodedata.category(c) in {"Cc","Cf"} for c in v): return None
+    key=unicodedata.normalize("NFKC",v).strip().casefold()
+    return key or None
+
+def check_live(s,comparisons):
+    # This is intentionally a record-consistency check, never a claim that submitted evidence is truthful or commercial art is good.
+    review.add("independent-live-scene-review")
+    if not obj(s,"comparison_index scope actual_runtime_capture same_camera_state native_display_size motion_candidate_sha256 motion_samples foreground reflection geospatial route"): return
+    ix=s['comparison_index']
+    if not integer(ix,0) or ix>=len(comparisons) or s['scope'] not in {"ISOLATED_RUNTIME","INTEGRATED_GAME","PHYSICAL_DEVICE_GAME"} or any(s[k] is not True for k in ('actual_runtime_capture','same_camera_state','native_display_size')):
+        fail('live-scene-native-evidence')
+    if integer(ix,0) and ix<len(comparisons):
+        chosen=comparisons[ix]
+        if not isinstance(chosen,dict) or not isinstance(chosen.get('after'),dict) or not digest(s['motion_candidate_sha256']) or s['motion_candidate_sha256']!=chosen['after'].get('candidate_sha256'): fail('live-scene-candidate-binding')
+    samples=s['motion_samples']; times=[]; caps=[]; states=[]
+    if not isinstance(samples,list) or len(samples)<2: fail('live-scene-motion')
+    else:
+        for v in samples:
+            if not obj(v,"elapsed_ms capture_sha256 action_state_sha256"): continue
+            if not finite(v['elapsed_ms']) or v['elapsed_ms']<0 or not digest(v['capture_sha256']) or not digest(v['action_state_sha256']): fail('live-scene-motion');continue
+            times.append(v['elapsed_ms']);caps.append(v['capture_sha256']);states.append(v['action_state_sha256'])
+        if len(times)!=len(samples) or any(a>=b for a,b in zip(times,times[1:])) or len(set(caps))<2 or len(set(states))<2: fail('live-scene-motion')
+    f=s['foreground']
+    if f is not None and obj(f,"kind camera_constraint view_lock_evidence_sha256 live_state_binding_sha256 unsupported_view_behavior"):
+        if f['kind']!='FIXED_CAMERA_COMPOSITE' or f['camera_constraint']!='FIXED_RELATIVE_FOREGROUND' or not digest(f['view_lock_evidence_sha256']) or not digest(f['live_state_binding_sha256']) or f['unsupported_view_behavior'] not in {'HIDE_OVERLAY','SWITCH_VERIFIED_VIEW'}: fail('fixed-foreground-scope')
+    r=s['reflection']
+    if r is not None and obj(r,"kind target_px draws_off draws_on triangles_off triangles_on refresh_interval_ms measurement_scope metric p95_ms budget_p95_ms sample_evidence_sha256 first_target_sha256 moved_target_sha256 device_fps_claim"):
+        sz=r['target_px']; counts=['draws_off','draws_on','triangles_off','triangles_on']
+        if r['kind']!='LIVE_SECOND_RENDER' or not isinstance(sz,list) or len(sz)!=2 or not all(integer(n) for n in sz) or not all(integer(r[k],0) for k in counts) or not number(r['refresh_interval_ms']) or not digest(r['sample_evidence_sha256']): fail('reflection-measurement')
+        elif r['draws_on']<=r['draws_off'] or r['triangles_on']<=r['triangles_off']: fail('reflection-measurement')
+        if not digest(r['first_target_sha256']) or not digest(r['moved_target_sha256']) or r['first_target_sha256']==r['moved_target_sha256']: fail('reflection-motion-evidence')
+        if r['measurement_scope'] not in {'SOFTWARE_BROWSER','HARDWARE_DESKTOP','PHYSICAL_DEVICE'} or r['metric'] not in {'CPU_SUBMIT_MS','FRAME_PACING_MS','READBACK_WALL_MS'} or not number(r['p95_ms']) or not number(r['budget_p95_ms']): fail('reflection-measurement')
+        elif r['p95_ms']>r['budget_p95_ms']: fail('reflection-budget-overrun')
+        if type(r['device_fps_claim']) is not bool or (r['device_fps_claim'] and (r['measurement_scope']!='PHYSICAL_DEVICE' or r['metric']!='FRAME_PACING_MS')): fail('reflection-device-fps-scope')
+    g=s['geospatial']
+    if g is not None and obj(g,"reference_crs registered_crs reference_extent registered_extent reference_date source_date date_difference_review_sha256 source_asset_sha256 registered_texture_sha256 license_evidence_sha256 attribution attribution_evidence_sha256 texture_source_pixel_m elevation_source_pixel_m claimed_texture_pixel_m claimed_elevation_pixel_m"):
+        a,b=g['reference_extent'],g['registered_extent']
+        if not note(g['reference_crs']) or g['reference_crs']!=g['registered_crs'] or not valid_extent(a) or not valid_extent(b): fail('geospatial-registration')
+        elif not(a[0]<=b[0]<b[2]<=a[2] and a[1]<=b[1]<b[3]<=a[3]): fail('geospatial-registration')
+        if not valid_date(g['reference_date']) or not valid_date(g['source_date']) or (g['reference_date']!=g['source_date'] and not digest(g['date_difference_review_sha256'])) or (g['date_difference_review_sha256'] is not None and not digest(g['date_difference_review_sha256'])): fail('geospatial-date-review')
+        if not all(digest(g[k]) for k in ('source_asset_sha256','registered_texture_sha256','license_evidence_sha256')) or not note(g['attribution']) or (g['attribution']!='NONE_REQUIRED_BY_VERIFIED_LICENSE' and not digest(g['attribution_evidence_sha256'])) or (g['attribution_evidence_sha256'] is not None and not digest(g['attribution_evidence_sha256'])): fail('geospatial-rights-evidence')
+        res=('texture_source_pixel_m','elevation_source_pixel_m','claimed_texture_pixel_m','claimed_elevation_pixel_m')
+        if not all(number(g[k]) for k in res) or g['claimed_texture_pixel_m']<g['texture_source_pixel_m'] or g['claimed_elevation_pixel_m']<g['elevation_source_pixel_m']: fail('geospatial-resolution-claim')
+    q=s['route']
+    if not obj(q,"budget_minutes elapsed_minutes decision technical_status maker_id reviews"): return
+    if not number(q['budget_minutes']) or not finite(q['elapsed_minutes']) or q['elapsed_minutes']<0 or q['decision'] not in {'CONTINUE','HOLD','ADVANCE_PRIVATE_GATE'}: fail('live-scene-route-record')
+    elif (q['elapsed_minutes']>q['budget_minutes'] and q['decision']!='HOLD') or (q['elapsed_minutes']>=q['budget_minutes'] and q['decision']=='CONTINUE'): fail('live-scene-route-budget')
+    if q['decision']=='HOLD': fail('live-scene-route-hold')
+    if q['technical_status']!='PASS': fail('live-scene-technical-hold')
+    rows=q['reviews']; ids=[]; verdicts=[]
+    maker=alias_key(q['maker_id'])
+    if maker is None or not isinstance(rows,list) or len(rows)<2: fail('live-scene-review-independence');return
+    for v in rows:
+        if not obj(v,"reviewer_id verdict evidence_sha256 observation"): continue
+        key=alias_key(v['reviewer_id'])
+        if key is None or key==maker or not digest(v['evidence_sha256']) or not note(v['observation']): fail('live-scene-review-independence');continue
+        ids.append(key);verdicts.append(v['verdict'])
+    if len(ids)!=len(rows) or len(ids)!=len(set(ids)): fail('live-scene-review-independence')
+    if any(v!='ACCEPT_DIRECTION' for v in verdicts): fail('live-scene-art-hold')
+
 def check(data):
-    if not obj(data,"schema direction theme_source_sha256 theme comparisons"): return
-    if type(data["schema"]) is not int or data["schema"]!=1 or not note(data["direction"]) or not digest(data["theme_source_sha256"]):
+    if not isinstance(data,dict): fail("record-shape");return
+    schema=data.get("schema");keys="schema direction theme_source_sha256 theme comparisons"+(" live_scene" if schema==2 else "")
+    if not obj(data,keys): return
+    if type(data["schema"]) is not int or data["schema"] not in (1,2) or not note(data["direction"]) or not digest(data["theme_source_sha256"]):
         fail("contract-identity")
     th=data["theme"]
     if not obj(th,"colors spacing_css_px radius_css_px materials type_min_css_px"): return
@@ -73,6 +144,7 @@ def check(data):
                 if digest(state): continue
                 if k=="normal" or not obj(state,"not_applicable_reason") or not note(state["not_applicable_reason"]): fail("state-evidence")
     review.add("independent-visual-and-action-review")
+    if schema==2: check_live(data["live_scene"],pairs)
 
 def main():
     try:

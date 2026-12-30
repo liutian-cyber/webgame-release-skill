@@ -2,9 +2,9 @@
 name: webgame-release-skill
 description: Research, select, design, build, test, and release mobile-first HTML5 casual games. Use for new games or updates involving market evidence, visual direction and cover art, first-session playability, commercial asset rights, reproducible QA, ethical ads, marketplace packaging, post-launch organic discovery, and evidence-based iteration. Do not use for unrelated websites or equate a smoke test with market demand.
 metadata:
-  version: "1.1.22"
+  version: "1.1.30"
   language: "en, zh-CN"
-  updated: "2026-12-29"
+  updated: "2026-12-30"
 ---
 
 # Webgame Release Skill | 网页小游戏研发发行标准
@@ -23,6 +23,7 @@ Before approval, use the independent [asset provenance evidence gate](references
 
 ## 1. Start with intent and evidence | 立项与证据
 
+- **Hands-on comparator before design:** use [the actual competitor playthrough and original differentiation workflow](references/competitor-hands-on.md). Use lawful ordinary UI to play a scoped natural loop through actual result and deliberate replay; log identity, evidence and limits. Do not equate promo/video with personal play, AI with human retention, naturally displayed ad with ad testing, or copied expression with an original game. Optional offline check only reports consistency and private byte readback, never commercial or release approval. 中文：先真实试玩拆解五维及原创实验，无法访问如实标未试玩，不绕权限/广告/版权。
 - New game: define the audience, platform, budget and time. Research real comparable products and reviews, decide whether to build a small playable prototype or stop. Read [market-and-open-source.md](references/market-and-open-source.md).
 - Update: freeze the actual released version, reproduce the user/player problem, record the candidate and explicit non-goals. Do not reset gameplay, saved progress, or original assets without justification.
 - Deliver a decision card: target player, comparable evidence and links, complaint → testable improvement, one distinct core loop, first win, budget ceiling, evidence needed to proceed. Read [competitive-gameplay.md](references/competitive-gameplay.md) to translate comparable mechanics and player reviews into original choices, variation and uncoached learnability/replay tests before expanding.
@@ -55,6 +56,7 @@ Read [acceptance-checklist.md](references/acceptance-checklist.md): P0 gate, P1 
 
 1. **Rules/model:** deterministic fixtures, invariants, legal wins, save migration, reward state, failing seeds and regressions.
 2. **Real browser/player path:** fresh startup and first completion on actual mobile viewport, touch, status, audio, pause, resume, reload, language, recovery, next level. Mark device/browser, screenshot/recording and limitations.
+   For original spoken prompts or narration, use [local speech and independent ASR/runtime evidence](references/local-voice-evidence.md): exact voice/training/output rights, no microphone/network, actual playback and real hidden event, separate human audition. 中文：具体声音权源、独立离线转录、真实播放/后台和人工试听分开；未知不发行。
 3. **Platform:** current candidate in official sandbox/preview; root entry, SDK init/ready, ads/no-fill/cancel/recovery, save/reload and version. Never call a mock real platform certification.
 
 For a rendering or performance change, apply the [rendered-performance regression gate](references/acceptance-checklist.md#rendered-performance-regression--真实画面性能回归). An apparently faster blank or wrong layer is a failed test, not an improvement. 中文：优化先验证真实画面和动作完整；空白或错层产生的虚高帧率无效。
@@ -69,7 +71,7 @@ Run python scripts/validate_release_zip.py candidate.zip for structure and stati
 
 严格分开规则模拟、真实浏览器试玩、官方平台测试。当前版本必须实测；旧版100%、模型模拟、测试广告均非新版真实市场证据。未测就是未测，不能以截图、上包或宣传文案替代实操。
 
-When the owner designates a named simulator/gameplay benchmark, or a title promises a simulated activity, use [simulator authenticity and native media gate](references/simulator-and-media-evidence.md): verify meaningful actual input and consequence across the complete activity against the reference, with an active/passive contrast; do not approve automatic completion as hands-on simulation. That reference also specifies genuine native rendering evidence and first-review video capture. 中文：指定参照实机UI为最低门；真实全流程、主动/被动分支、操作结果及错误恢复必须实证，自动通关不得冒充模拟操作；真实像素录制须独立验真。
+When the owner designates a named simulator/gameplay benchmark, or a title promises a simulated activity, use [simulator authenticity and native media gate](references/simulator-and-media-evidence.md): verify meaningful actual input and consequence across the complete activity against the reference, with an active/passive contrast; do not approve automatic completion as hands-on simulation. That reference also specifies genuine native rendering evidence and first-review video capture. For a 3D production experiment, apply its time-boxed live-scene route and optional schema 2 visual-contract evidence (fixed foreground, actual reflection cost, geospatial registration where used); a technical pass or isolated runtime cannot clear failed commercial art. 中文：指定参照实机UI为最低门；真实全流程、主动/被动分支、操作结果及错误恢复必须实证，自动通关不得冒充模拟操作；真实像素录制须独立验真。
 
 Before expanding a core loop, read [consequential-play.md](references/consequential-play.md): test real player input → state consequence → feedback → next choice; measure first meaningful action, passive vs active paths, actual pacing and recovery, and genre-specific pickup/expiry or resource/build/training branches. Do not equate automated play with human comprehension or enjoyment. 中文：扩关前真实验证操作→状态后果→反馈→下一次选择；测首个有效行动、主动/被动差异、节奏恢复，以及适用的拾取到期或资源建设训练分支；自动触控不代表真人理解与好玩。
 
@@ -81,7 +83,7 @@ A cloud scratch directory is temporary, even when reconnecting shows the same pa
 
 ## 5. Package and release conditionally | 发行门
 
-**P0 platform-quality enforcement gate before every external write:** run [platform-quality freeze](references/platform-quality-freeze.md) on complete current private platform/account history and exact candidate before upload, submit, update or publish, including delegated workers. Account ban/permanent rejection = STOP; ordinary warning/rejection or unknown receipt = HOLD until actual remediation/evidence and official permission/readback. No rename/account/workaround, another platform approval, owner pressure or repeat timer overrides this. `scripts/platform_quality_gate.py` is mandatory preflight, not an upload tool; typed `PUBLISHER_WRITE` tasks must use its `claim_release` and immediate official ≤5-minute prewrite/heartbeat/completion wrappers with manual review; generic leases require explicitly LOCAL/READ_ONLY and do not authorize publishing. 中文：真实质量警告/拒审/封禁先冻结发行，逐项根因与同一候选独立实测，官方书面许可后才能评估恢复；账户封禁/永久拒绝硬终止，不换号换名。
+**P0 platform-quality enforcement gate before every external write:** run [platform-quality freeze](references/platform-quality-freeze.md) on complete current private platform/account history and exact candidate before upload, submit, update or publish, including delegated workers. Account ban = studio/platform-wide STOP across accounts; permanent rejection = STOP for the known project family, aliases and all versions/build hashes across accounts. A separate claimed new product is HOLD for independent identity/source lineage, actual quality, rights and current official eligibility/authorization review, with no automatic publishing exception. Ordinary warning/rejection or unknown receipt = HOLD until actual remediation/evidence and official permission/readback. No rename/account/workaround, another platform approval, owner pressure or repeat timer overrides this. `scripts/platform_quality_gate.py` is mandatory preflight, not an upload tool; typed `PUBLISHER_WRITE` tasks must use its `claim_release` and immediate official ≤5-minute prewrite/heartbeat/completion wrappers with manual review; generic leases require explicitly LOCAL/READ_ONLY and do not authorize publishing. 中文：真实质量警告/拒审/封禁先冻结发行，逐项根因与同一候选独立实测，官方书面许可后才能评估恢复；账户封禁/永久拒绝硬终止，不换号换名。
 
 **When releasing this workflow toolkit, not a game:** stage only reviewed generic documentation and tools, plus blank templates and explicitly fictional fixtures. Keep real project source, assets, media, ZIPs, private identifiers, URLs, logs, saves, credentials and deployment details outside the public package. Use an explicit file allowlist and hashes, inspect text and file types, reject unknown/nested/binary/symlink/traversal paths, compare FREE/PRO shared core byte for byte, freeze ZIP and retrieve official published bytes for verification. Structural scanning does not replace manual content review. 中文：工具包独立白名单打包、查隐私与真实游戏源、免费付费核心逐字节一致、冻结并正式下载回验；不向Skill发行真实游戏及素材。
 
