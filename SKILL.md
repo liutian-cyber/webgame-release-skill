@@ -2,7 +2,7 @@
 name: webgame-release-skill
 description: Research, select, design, build, test, and release mobile-first HTML5 casual games. Use for new games or updates involving market evidence, visual direction and cover art, first-session playability, commercial asset rights, reproducible QA, ethical ads, marketplace packaging, post-launch organic discovery, and evidence-based iteration. Do not use for unrelated websites or equate a smoke test with market demand.
 metadata:
-  version: "1.1.43"
+  version: "1.1.45"
   language: "en, zh-CN"
   updated: "2026-12-30"
 ---
@@ -105,6 +105,8 @@ Read [marketplace-release.md](references/marketplace-release.md), the [anonymize
 按当天官方要求分别制作各平台包；不把送审、资格流量、正式发布、实际赚到钱混为一谈。平台广告只能使用其官方SDK，不能假广告，不得绕过访问控制或强行点击遮罩。
 
 **Douyin Small Station conditional target P0:** apply [mobile versus PC scope and post-pack evidence](references/marketplace-release.md#douyin-small-station-mobile-versus-pc-scope--抖音小站移动端与pc独立适配) before any target-specific operation; current official availability and explicit PC scope, strict actual ZIP limits/physical splits, package-local dependencies/network policy, transcode readback and independent target host input/save are distinct checks. 中文：抖音小站两端范围、整包字节、真实分包、转码像素读回、真宿主输入/存档各自核验，PC不冒充手机。
+
+**Recovered deployment / existing storefront update:** follow [exact recovered runtime projection and actual store readback](references/marketplace-release.md#recovered-deployment-to-existing-storefront-and-native-play--已部署版本恢复原条目更新与宿主验真). Use exact authorized deployed revision, explicit runtime manifest and metadata exclusions, existing listing/slot, independent official-download byte match, then actual exact-build host play with separate save/relaunch and overlay safety. Unknown/failed host evidence stays HOLD. 中文：恢复精确部署版本、运行文件投影与原条目实际新下载验SHA；真iframe、保存重开、平台遮挡分别验收。
 
 **Official transport ZIP identity P0:** freeze and compare the actual authorized pre-transport and officially transformed upload archive using [entry-by-entry identity](references/marketplace-release.md#official-transport-zip-identity--官方传输包一致性); allow only an explicitly documented, verified official root configuration ID binding. Never treat a test-stage receipt as native-device validation or publication. 中文：官方传输包实际逐项字节核验，仅允许经核实的官方配置ID绑定；测试回执非真机或公开。
 
