@@ -1,7 +1,7 @@
-# v1.1.31 — Renderer pass accounting and material-preserving optimization
+# v1.1.32 — Seven non-compensating game acceptance gates
 
-New bilingual guide and optional offline checker: distinguish main/offscreen/shadow counters; verify decoded alpha and the intended optical function before changing a material; use actual static geometry and retain live dynamic contact shadows; require actual start/middle/end captures and independent visual review. A counter decrease is not physical-device FPS or a commercial-quality pass.
+New bilingual owner-delivery workflow, an empty evidence form, offline evidence-consistency checker and fictional negative calibration. A private playable link is not exempt from acceptance: rights, named real comparison, blind first session, sustained consequential play, independent vetoes, real target production behavior and child education where applicable. A rejected or unobserved critical gate means HOLD; never average scores or treat a working button or automated success as commercial quality.
 
-The 26 new fictional assertions reject mismatched scope, non-opaque alpha, required transmission, baked dynamic objects, missing actual frames and self-approval. All prior core functionality remains. This free release contains only reusable documentation, scripts and fictional fixtures, not project media or private data.
+61 new fictional tests per core check mismatched builds, lack of independent review, fake quality/learning/retention claims, repetitive or automatic play, missing artifacts, and invalid evidence bytes. The checker never authorizes delivery or release. No actual game assets, user information or private testing data included.
 
-中文：渲染通道与材质保真。计数口径、透明材质、真实静态和动态阴影及中尾帧必须核验，计数下降不代表实机帧率或商用品质通过。
+中文：七项硬门落实为逐项独立核验、任一否决即退回；私链、自动通关、评分均不能代替真实合格游戏。

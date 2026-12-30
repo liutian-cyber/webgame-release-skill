@@ -1,0 +1,150 @@
+{
+  "schema": 1,
+  "candidate_sha256": null,
+  "environment_sha256": null,
+  "maker_id": null,
+  "owner_feedback": {
+    "status": "NOT_TESTED",
+    "rejection_sha256": null,
+    "remediation": null
+  },
+  "rights": {
+    "status": "NOT_TESTED",
+    "candidate_sha256": null,
+    "evidence_sha256": null
+  },
+  "comparator": {
+    "status": "NOT_TESTED",
+    "identity_sha256": null,
+    "play_evidence_sha256": null,
+    "named_required": false,
+    "relation": null,
+    "ordinary_ui": false,
+    "screens_match": false,
+    "environment_sha256": null,
+    "complete": []
+  },
+  "first_session": {
+    "status": "NOT_TESTED",
+    "candidate_sha256": null,
+    "evidence_sha256": null,
+    "tester_id": null,
+    "tester_kind": null,
+    "environment_sha256": null,
+    "unaided": false,
+    "answers_or_script": false,
+    "autoplay_or_state_injection": false,
+    "goal_ms": null,
+    "core_loop_ms": null,
+    "observed_window_ms": null,
+    "active_meaningful_ms": null,
+    "padding_counted": false,
+    "full_result_observed": false
+  },
+  "play_value": {
+    "status": "NOT_TESTED",
+    "candidate_sha256": null,
+    "evidence_sha256": null,
+    "environment_sha256": null,
+    "input_changes_visible_state": false,
+    "recoverable_mistake": false,
+    "second_distinct_mechanism": false,
+    "voluntary_replay": false,
+    "strategy_status": null,
+    "strategy_evidence_sha256": null,
+    "strategy_na_reason": null
+  },
+  "reviews": [
+    {
+      "role": "VISUAL",
+      "reviewer_id": null,
+      "reviewer_kind": null,
+      "critical": {
+        "welcome": "NOT_TESTED",
+        "art_material": "NOT_TESTED",
+        "hud": "NOT_TESTED",
+        "motion": "NOT_TESTED",
+        "result": "NOT_TESTED",
+        "comparative_floor": "NOT_TESTED"
+      },
+      "verdict": "NOT_TESTED",
+      "candidate_sha256": null,
+      "environment_sha256": null,
+      "independent": false,
+      "saw_answer_script_or_other_review": false,
+      "actual_ui_review": false,
+      "negative_calibration_rejected": false,
+      "calibration_sha256": null,
+      "capture_sha256": null,
+      "trace_sha256": null,
+      "review_sha256": null
+    },
+    {
+      "role": "PRODUCT",
+      "reviewer_id": null,
+      "reviewer_kind": null,
+      "critical": {
+        "cold_start": "NOT_TESTED",
+        "goal": "NOT_TESTED",
+        "decision_consequence": "NOT_TESTED",
+        "error_recovery": "NOT_TESTED",
+        "second_mechanism": "NOT_TESTED",
+        "replay": "NOT_TESTED",
+        "meaningful_3_to_5": "NOT_TESTED",
+        "comparative_floor": "NOT_TESTED"
+      },
+      "verdict": "NOT_TESTED",
+      "candidate_sha256": null,
+      "environment_sha256": null,
+      "independent": false,
+      "saw_answer_script_or_other_review": false,
+      "actual_ui_review": false,
+      "negative_calibration_rejected": false,
+      "calibration_sha256": null,
+      "capture_sha256": null,
+      "trace_sha256": null,
+      "review_sha256": null
+    }
+  ],
+  "targets": {
+    "device": {
+      "status": "NOT_TESTED",
+      "candidate_sha256": null,
+      "evidence_sha256": null,
+      "kind": null
+    },
+    "audio": {
+      "status": "NOT_TESTED",
+      "candidate_sha256": null,
+      "evidence_sha256": null,
+      "kind": null
+    },
+    "language": {
+      "status": "NOT_TESTED",
+      "candidate_sha256": null,
+      "evidence_sha256": null,
+      "kind": null
+    },
+    "save": {
+      "status": "NOT_TESTED",
+      "candidate_sha256": null,
+      "evidence_sha256": null,
+      "kind": null
+    },
+    "ads": {
+      "status": "NOT_TESTED",
+      "candidate_sha256": null,
+      "evidence_sha256": null,
+      "kind": null
+    }
+  },
+  "education": {
+    "kind": null,
+    "evidence": null
+  },
+  "claims": {
+    "human_retention": false,
+    "real_learning_gain": false,
+    "revenue_verified": false
+  }
+}

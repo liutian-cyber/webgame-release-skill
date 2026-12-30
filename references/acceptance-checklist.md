@@ -2,6 +2,10 @@
 
 P0 = 不通过就不发布；前置视觉P0及持久化P0不通过还阻止下一阶段、扩关和用户验收链接；P1 = 优化或记录已知限制；M = 真实发布后指标，不得用模拟数据冒充。每一项附候选版本/结果/证据/测试环境。未测就是NOT TESTED。
 
+## 最终交付聚合硬门 / Final owner-delivery veto
+
+All individually applicable gates below are necessary, not sufficient. Before a private owner acceptance link, expansion, submission, update or release, complete [the owner-delivery hard gate](owner-delivery-hard-gate.md). Independent visual and product reviewers each assess the actual same frozen candidate and conditions; any critical FAIL/BLOCKED/NOT TESTED or open owner rejection vetoes, no averaging or self-score. A successful smoke/measurement/fictional fixture is not a playable or commercial game. No auto-approval.
+
 ## P0通用门槛
 
 |门槛|操作验收|
