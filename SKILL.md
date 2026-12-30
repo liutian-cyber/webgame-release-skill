@@ -2,7 +2,7 @@
 name: webgame-release-skill
 description: Research, select, design, build, test, and release mobile-first HTML5 casual games. Use for new games or updates involving market evidence, visual direction and cover art, first-session playability, commercial asset rights, reproducible QA, ethical ads, marketplace packaging, post-launch organic discovery, and evidence-based iteration. Do not use for unrelated websites or equate a smoke test with market demand.
 metadata:
-  version: "1.1.49"
+  version: "1.1.51"
   language: "en, zh-CN"
   updated: "2026-12-30"
 ---
@@ -64,6 +64,8 @@ Read [acceptance-checklist.md](references/acceptance-checklist.md): P0 gate, P1 
 2. **Real browser/player path:** fresh startup and first completion on actual mobile viewport, touch, status, audio, pause, resume, reload, language, recovery, next level. Mark device/browser, screenshot/recording and limitations.
    For original spoken prompts or narration, use [local speech and independent ASR/runtime evidence](references/local-voice-evidence.md): exact voice/training/output rights, no microphone/network, actual playback and real hidden event, separate human audition. 中文：具体声音权源、独立离线转录、真实播放/后台和人工试听分开；未知不发行。
 3. **Platform:** current candidate in official sandbox/preview; root entry, SDK init/ready, ads/no-fill/cancel/recovery, save/reload and version. Never call a mock real platform certification.
+
+**Applicable split-license local character LOD:** read [the offline authoring route](references/production-and-technical-reuse.md#split-license-offline-character-authoring--本地参数化人体与分层许可) and [protected character ROI](references/simulator-and-media-evidence.md#protected-character-region-lod-review--人物低模重点区域保真); check separate graphical rights, actual visible faces/eyes/hands/joints, and same-camera rendered evidence.
 
 **Applicable semantic asset states:** use [same-asset visual continuity and contact](references/visual-contract.md#semantic-asset-state-continuity-and-contact--同资产语义状态与真实接触) for real state visibility without labels, correct pose/contact, and actual narrow-screen essential text fit. Independent in-game evidence remains separate.
 
