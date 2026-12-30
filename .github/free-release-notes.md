@@ -1,5 +1,5 @@
-# v1.1.49: semantic asset-state continuity / 同资产语义状态与真实接触
+# v1.1.51 — Offline character authoring and protected-region LOD / 本地人物建模与重点区域保真
 
-- Compare fixed context and stable, visible anchors; non-text object states must be distinguishable, with genuine contact and occlusion where applicable.
-- Inspect actual action-to-state mapping and critical text bounds at the narrowest supported viewport. Normalize duplicate semantic keys and reject off-screen fixed anchors.
-- Includes 20 fictional consistency tests. Independent checks found and corrected three adversarial cases. The helper cannot authenticate evidence, certify art, physical-device performance, learning, rights or release quality. No private game source, art or curriculum is included.
+- Separate exact-version GPL tool code used locally from licensed graphical components, authored output and independent third-party rights. Optional MPFB 2.0.18 route with official references, no bundled tool or source/character assets.
+- Verify actual low-poly loader evidence and matched face/eyes/hand/joint crops with source-frame bounds, planned visibility and occlusion evidence, distinct device declarations, and no cross-group crop reuse.
+- 34 fictional consistency cases; independently reproduced and repaired adversarial omissions. No authenticity, rights, artistic, physical-device or publishing certification. No real game, character or private evidence supplied.
