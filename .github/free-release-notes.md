@@ -1,3 +1,5 @@
-# Official transport ZIP identity / 官方传输包一致性
-FREE v1.1.39 / PRO v1.1.40. New offline byte comparator checks identical safe ZIP entry sets, CRC, exact contents and only a privately verified official top-level appid binding in root configuration; actual private receipt, target native validation and public publication remain independent. 20 synthetic ZIP assertions per shared core. No real assets, IDs, credentials, private receipts or official device claim. All existing paid-only tools and historical files remain available.
-中文：实际原包与官方传输包分别冻结，逐项CRC及字节核验；仅允许经私下核实的官方根配置appid绑定，真实测试回执不等于真机或公开上线。仅虚构ZIP，保留原工具。
+# v1.1.41: complete gameplay formation / 玩法形成全流程
+
+- Original reusable process: establish intent, audience, dated evidence and stop condition; actually play comparators or label access limitations; independent team options/disagreement; original decision and all-level progression outline.
+- Each level includes objective, concrete mechanics and actions, resources, challenge, failure/retry, outcome, reward and UI cue. Design 180–300 meaningful seconds before scaling; commercial art, rights and owner gates stay independent.
+- 20 fictional outline assertions test structural omissions, unverified play, duplicate reviewers, repeated-mechanic declaration, active-time and optional ads. No automatic development or release authorization, actual user/game data or acceptance claim.
