@@ -1,5 +1,5 @@
-# v1.1.45: recovered deployment and existing-store readback / 既有部署恢复与原条目读回
+# v1.1.47: classic-script same-realm startup isolation / 经典脚本宿主同域启动隔离
 
-- Recover the exact authorized deployed source revision after a lost temporary workspace, compare the complete approved runtime projection and exclude reviewed host-only metadata explicitly. Equivalent runtime contents do not imply identical outer ZIP bytes.
-- Update the authorized existing listing/slot once, reconcile uncertainty, verify the official stored artifact using a genuinely separate download with exact byte digest/size. Actual iframe build identity, natural gameplay, save/relaunch and overlay/safe-area remain separate.
-- 27 fictional archive assertions, including path/CRC, explicit metadata, changed bytes, incorrect listing/slot, and falsely independent local file/hardlink readback. No actual project, account, store or device claim; unresolved host failures remain HOLD.
+- Narrow original classic-script fixture for lexical name collisions, duplicate evaluation and concurrent/reentrant startup; synchronously publish one owned attempt before dependency work.
+- Preserve failure and avoid replay of partial effects; different/unknown owner is a conflict. Match production errors to exact official bytes, source location and actual host before attributing cause; real input and lifecycle remain separate.
+- Eight fictional Node VM cases, no actual game, production host, physical-device performance or release claim.
