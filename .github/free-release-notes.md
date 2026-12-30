@@ -1,14 +1,7 @@
-## Verified Free Skill v1.1.30 / 免费版
+# v1.1.31 — Renderer pass accounting and material-preserving optimization
 
-- Add evidence-first competitor playtesting and replay verification.
-- Add local original speech provenance, independent recognition, and real playback QA.
-- Add high-to-low geometry, real runtime evidence, lossless asset overlays, and safe shared-file updates.
-- Make the Free / Pro purchase paths clear without including paid tools in this archive.
+New bilingual guide and optional offline checker: distinguish main/offscreen/shadow counters; verify decoded alpha and the intended optical function before changing a material; use actual static geometry and retain live dynamic contact shadows; require actual start/middle/end captures and independent visual review. A counter decrease is not physical-device FPS or a commercial-quality pass.
 
-The frozen Free / Pro candidates passed 689 combined local synthetic and regression assertions. These do not authenticate real play, audio rights, commercial quality, platform approval, or revenue.
+The 26 new fictional assertions reject mismatched scope, non-opaque alpha, required transmission, baked dynamic objects, missing actual frames and self-approval. All prior core functionality remains. This free release contains only reusable documentation, scripts and fictional fixtures, not project media or private data.
 
-中文：新增同行实玩、复游证据、原创本地语音、真实资产轻量化和无损透明裁片质检。冻结免费/专业候选合计689项本地合成与回归测试通过；不是平台审核、真人留存或收益证明。只公开免费版。
-
-**Verified Free ZIP:** 69 files, 278,286 bytes. SHA-256: `31539cd6b0eaa96c5d1877e6116294cd974e8fd5ce352f699ed4bd8d49dfef49`.
-
-Pro (current files and price are shown on the storefronts): [itch.io](https://wanglaosan2026.itch.io/webgame-release-skill-pro) · [Gumroad](https://3773576682959.gumroad.com/l/webgame-release-skill-pro).
+中文：渲染通道与材质保真。计数口径、透明材质、真实静态和动态阴影及中尾帧必须核验，计数下降不代表实机帧率或商用品质通过。

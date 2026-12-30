@@ -2,7 +2,7 @@
 name: webgame-release-skill
 description: Research, select, design, build, test, and release mobile-first HTML5 casual games. Use for new games or updates involving market evidence, visual direction and cover art, first-session playability, commercial asset rights, reproducible QA, ethical ads, marketplace packaging, post-launch organic discovery, and evidence-based iteration. Do not use for unrelated websites or equate a smoke test with market demand.
 metadata:
-  version: "1.1.30"
+  version: "1.1.31"
   language: "en, zh-CN"
   updated: "2026-12-30"
 ---
@@ -59,7 +59,7 @@ Read [acceptance-checklist.md](references/acceptance-checklist.md): P0 gate, P1 
    For original spoken prompts or narration, use [local speech and independent ASR/runtime evidence](references/local-voice-evidence.md): exact voice/training/output rights, no microphone/network, actual playback and real hidden event, separate human audition. 中文：具体声音权源、独立离线转录、真实播放/后台和人工试听分开；未知不发行。
 3. **Platform:** current candidate in official sandbox/preview; root entry, SDK init/ready, ads/no-fill/cancel/recovery, save/reload and version. Never call a mock real platform certification.
 
-For a rendering or performance change, apply the [rendered-performance regression gate](references/acceptance-checklist.md#rendered-performance-regression--真实画面性能回归). An apparently faster blank or wrong layer is a failed test, not an improvement. 中文：优化先验证真实画面和动作完整；空白或错层产生的虚高帧率无效。
+For a rendering or performance change, apply the [rendered-performance regression gate](references/acceptance-checklist.md#rendered-performance-regression--真实画面性能回归). An apparently faster blank or wrong layer is a failed test, not an improvement. For 3D render-pass or material/shadow changes, also apply [the renderer pass accounting gate](references/simulator-and-media-evidence.md#renderer-pass-accounting-and-material-preserving-optimization--渲染通道与材质保真). Match counter scope and preserve actual alpha/optical/depth/motion functions. A state-complete run with missing real middle or ending frames remains visual HOLD; counters alone do not establish phone FPS. 中文：优化先验证真实画面和动作完整；空白或错层产生的虚高帧率无效。
 
 For motion comfort and readable event feedback, use the independent [actual-motion and input gate](references/acceptance-checklist.md). Respect reduced-motion preference for nonessential animation, keep essential game motion and state feedback intact, convey critical information through text or shape as well as color, and measure reachable controls at the actual CSS size. 中文：必要动作保留、非必要景滚/粒子/抖动可减停；重要状态不可只靠颜色，实际测触控目标大小与重叠。
 
