@@ -1,5 +1,5 @@
-# v1.1.43: capture-isolated same-route diagnosis / 同路线分离采集诊断
+# v1.1.45: recovered deployment and existing-store readback / 既有部署恢复与原条目读回
 
-- Narrow bounded diagnostic for timeouts: verify lawful exact-candidate helper browser/input/artifact capability; separate cold network from two warm runs, first capture-OFF callback interval/state measurement, then separate matching native visual capture.
-- Distinguish callback cadence, actual captured frames, encoding and physical displayed frame rate. Unknown or fewer-than-two-callback interval metrics remain null. Do not fabricate GPU timing, cause or native-device proof. A public 2D auxiliary test is not private 3D acceptance.
-- 20 fictional offline timing/identity/scope records only. No production game, actual platform, device, provider status or visual-quality approval.
+- Recover the exact authorized deployed source revision after a lost temporary workspace, compare the complete approved runtime projection and exclude reviewed host-only metadata explicitly. Equivalent runtime contents do not imply identical outer ZIP bytes.
+- Update the authorized existing listing/slot once, reconcile uncertainty, verify the official stored artifact using a genuinely separate download with exact byte digest/size. Actual iframe build identity, natural gameplay, save/relaunch and overlay/safe-area remain separate.
+- 27 fictional archive assertions, including path/CRC, explicit metadata, changed bytes, incorrect listing/slot, and falsely independent local file/hardlink readback. No actual project, account, store or device claim; unresolved host failures remain HOLD.
