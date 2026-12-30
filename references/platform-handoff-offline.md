@@ -12,7 +12,7 @@ Research pointer: [ai-minigame-publisher](https://github.com/paipiange2/ai-minig
 
 Read the registry via `list`; each platform has a portal-reference link, unverified size ceiling and explicit review gate. Names and portals may change. Before a real external operation, visit current official documentation through authorized means, verify individual/company eligibility, product type, identity/region, SDK requirements, rights, charges, settlement, data exposure and destination, and obtain the owner's authorization for the exact artifact/action. Never perform paid hosting, credential generation, submission or publishing automatically. Do not assume a generic H5 ZIP works in a native editor.
 
-- **Candidate:** TapTap Maker/Play, Bilibili Toy, 抖音小站, 小红书小工具, YouTube Playables. Local H5 artifact only; official requirements not yet proven.
+- **Candidate:** TapTap Maker/Play, Bilibili Toy, 抖音小站, 小红书小工具, YouTube Playables. Local H5 artifact only; official requirements not yet proven. For Douyin Small Station, read the dated [mobile versus PC target evidence](marketplace-release.md#douyin-small-station-mobile-versus-pc-scope--抖音小站移动端与pc独立适配); the generic reported size is not the official split-package or PC limit.
 - **Special project:** 抖音兴趣卡, Roblox Build. No generic H5 packing; plan only, confirm required native/card format.
 - **Handoff-only:** 腾讯游点灵, 网易星匣, Google Playground, Unity Spark, Meta Horizon. Plan only. Confirm actual product availability and access; do not equate hosting/cloud demo with marketplace. Source/Git access requires separate owner authorization, and may not be safe to share.
 

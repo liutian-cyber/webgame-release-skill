@@ -2,7 +2,7 @@
 name: webgame-release-skill
 description: Research, select, design, build, test, and release mobile-first HTML5 casual games. Use for new games or updates involving market evidence, visual direction and cover art, first-session playability, commercial asset rights, reproducible QA, ethical ads, marketplace packaging, post-launch organic discovery, and evidence-based iteration. Do not use for unrelated websites or equate a smoke test with market demand.
 metadata:
-  version: "1.1.35"
+  version: "1.1.36"
   language: "en, zh-CN"
   updated: "2026-12-30"
 ---
@@ -99,6 +99,8 @@ A cloud scratch directory is temporary, even when reconnecting shows the same pa
 Read [marketplace-release.md](references/marketplace-release.md), the [anonymized field record and actual release-status examples](references/marketplace-field-record.md), and dated [platform-monetization.md](references/platform-monetization.md) before platform work, including the marketplace ad P0 evidence and recovery matrix for monetized editions. Produce a clean standalone artifact plus independent SDK editions, each with ZIP/SHA and rollback. Confirm current official media specs, mobile and landscape layout, rights, pricing/eligibility, privacy/AI disclosure, authentic screenshots and gameplay video (see [native media gate](references/simulator-and-media-evidence.md#2-first-review-native-media--首审真实媒体门)), and authorization to upload/submit/publish. Reuse existing project records. Record exact status; a qualification link or review queue is not public commercial release. Preserve old public version if the new candidate is blocked.
 
 按当天官方要求分别制作各平台包；不把送审、资格流量、正式发布、实际赚到钱混为一谈。平台广告只能使用其官方SDK，不能假广告，不得绕过访问控制或强行点击遮罩。
+
+**Douyin Small Station conditional target P0:** apply [mobile versus PC scope and post-pack evidence](references/marketplace-release.md#douyin-small-station-mobile-versus-pc-scope--抖音小站移动端与pc独立适配) before any target-specific operation; current official availability and explicit PC scope, strict actual ZIP limits/physical splits, package-local dependencies/network policy, transcode readback and independent target host input/save are distinct checks. 中文：抖音小站两端范围、整包字节、真实分包、转码像素读回、真宿主输入/存档各自核验，PC不冒充手机。
 
 **Optional local handoff adapter:** [13-platform research index and offline package workflow](references/platform-handoff-offline.md) provides a single-platform, manifest-bound H5 packer. This is original offline tooling; it does not implement actual upload/login/installation or verify a platform. Choose one destination, verify official eligibility/rules and exact owner approval before any external operation. A local ZIP, browser launch, draft, review, qualification, and public playable release are distinct states. 中文：新增13个平台研究清单和原创单平台离线交接，非13平台一键直发；逐文件哈希白名单，拒绝私密文件、外部URL、跨平台默认执行；官方资格、SDK及上架状态须单独验真。 Optional [TapTap H5 reward prototype](scripts/taptap-reward/README.md): local synthetic callback guard only, one attempted reward per page host singleton, real official non-billable repeated-callback correlation not established. Keep real ads disabled until verified and authorized. 中文：TapTap原创激励原型仅每页面宿主一次尝试、31项模拟测试，重复关联需官方非计费宿主验真，不能冒称无限奖励或广告上线。
 
