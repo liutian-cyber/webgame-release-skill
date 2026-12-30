@@ -2,7 +2,7 @@
 name: webgame-release-skill
 description: Research, select, design, build, test, and release mobile-first HTML5 casual games. Use for new games or updates involving market evidence, visual direction and cover art, first-session playability, commercial asset rights, reproducible QA, ethical ads, marketplace packaging, post-launch organic discovery, and evidence-based iteration. Do not use for unrelated websites or equate a smoke test with market demand.
 metadata:
-  version: "1.1.31"
+  version: "1.1.34"
   language: "en, zh-CN"
   updated: "2026-12-30"
 ---
@@ -72,6 +72,7 @@ For motion comfort and readable event feedback, use the independent [actual-moti
 When a result, pause, upgrade or next-chapter overlay replaces a live drag surface, run the [terminal gesture and chapter-transition gate](references/acceptance-checklist.md). The gesture that was already in progress must not trigger a newly visible irreversible action; do not remove native keyboard activation. Distinguish actual outcomes/continuation from scripted fixtures, and separate genuinely different chapter objectives from retention claims. 中文：实时动作面换结算/切关时验旧触点释放不误触、新独立操作有效且键盘可用；实际结果、合成存档和真人留存分开。
 
 For asynchronous essential scene assets, apply the [transactional scene-load P0](references/acceptance-checklist.md#transactional-scene-load-p0--弱网原子切关): decode all needed assets, commit only the current request, preserve the last playable state and Retry on failure. Test real browser failures and out-of-order results separately from model mocks. 中文：异步关键素材完整解码、仅当前请求提交；失败保留旧图及进度、支持重试并实测网络失败和乱序，不用mock代替。
+For actual cross-stage input, delayed completion or uncertain durable local writes, apply the conditional [handoff and ambiguous-save checks](references/acceptance-checklist.md#cross-stage-control-handoff-and-ambiguous-save-recovery--跨场景交接与不确定写入). Verify true control hit and consequence, immutable same-attempt native submission evidence, and operation-bound readback/idempotent recovery. Do not confuse source wrapper/notification/timer with actual readiness, or ambiguous write with success. 中文：真实控件命中及后果、同一尝试中间提交、写后不确定恢复须独立实测，结构检查不替代原门。
 
 Run python scripts/validate_release_zip.py candidate.zip for structure and static HTML references. Dynamic resources, rights, gameplay, retention and SDK status require separate checks. Mark each check PASS / FAIL / BLOCKED / NOT TESTED; unresolved P0 stops public release; visual P0 also stops owner acceptance links and content expansion.
 
