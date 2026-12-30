@@ -50,6 +50,10 @@ Read [production-and-technical-reuse.md](references/production-and-technical-reu
 
 优先低成本且已验证的技术路线：先定艺术与操控首屏、规则和美术同步验证一局后再扩关、按真实交互和试玩反馈扩展。不同模型/协作者按实际可用能力分工，禁止假装已经调用或无依据宣称提速。
 
+## 3A. Owner-delivery hard gate / 交付七项硬门（P0）
+
+Before any owner acceptance link (including private previews), content expansion, external submission or publication, apply [the seven non-compensating owner-delivery gates](references/owner-delivery-hard-gate.md). An open owner rejection, missing actual designated reference, any critical missing/failed/untested item or any independent visual/product dissent is HOLD; never average numeric scores, override with automated tests, or present a private link as exempt. Rights, true same-size gameplay reference, unaided cold-start 10s/meaningful loop 90s, within first 3–5 minutes ≥180s active meaningful participation, actual consequence/error recovery/second mechanism/replay (two meaningful strategies where applicable), two independent calibrated reviewers on the same exact build and environment, actual target/audio/language/save/ads, and child-education-specific interaction/privacy are separate hard checks. Use the empty private record and optional offline checker; READY_FOR_INDEPENDENT_REVIEW is structure consistency only, never approval. If HOLD, do reversible work with a verified rollback, fix the observed root cause and independently retest; do not hand off a weaker artifact or call AI behavior real retention/learning. 中文：版权、同屏实机参照、无提示首局、真实连续参与、两位独立逐项否决、真设备与实际行为、儿童教育专项均为硬门。任意否决或未测阻断私链验收/扩关/发行，禁止平均、自评分、自动通关冒充，机器一致性不等于通过。
+
 ## 4. Prove quality at three separate layers | 测试门
 
 Read [acceptance-checklist.md](references/acceptance-checklist.md): P0 gate, P1 improvements, M post-release metrics. Keep the distinct visual P0 review in addition to independent evidence for:
