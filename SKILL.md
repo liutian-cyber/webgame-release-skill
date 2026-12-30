@@ -2,7 +2,7 @@
 name: webgame-release-skill
 description: Research, select, design, build, test, and release mobile-first HTML5 casual games. Use for new games or updates involving market evidence, visual direction and cover art, first-session playability, commercial asset rights, reproducible QA, ethical ads, marketplace packaging, post-launch organic discovery, and evidence-based iteration. Do not use for unrelated websites or equate a smoke test with market demand.
 metadata:
-  version: "1.1.39"
+  version: "1.1.41"
   language: "en, zh-CN"
   updated: "2026-12-30"
 ---
@@ -22,6 +22,8 @@ Before approval, use the independent [asset provenance evidence gate](references
 **Second operating principle: actively solve blockers and report verified measures/results/next steps instead of only reporting problems.** Use the [named comparator visual acceptance gate](references/benchmark-visual-acceptance.md) when a specific benchmark is designated; no icon, mockup or same-name match substitutes for verified actual gameplay. 中文：版权后第二前提主动解决；指定竞品实机UI为最低参照，未核实继续合法整改且不标通过。
 
 ## 1. Start with intent and evidence | 立项与证据
+
+**Gameplay formation before development:** follow [the complete gameplay formation workflow](references/gameplay-formation.md): opportunity/evidence, actual comparator play and limitations, independent team disagreement, original decision, every level's mechanic/actions/resources/win/failure/retry/reward/UI cues, first 3–5-minute active slice, art/rights/owner approval before development, and independent real QA before expansion. Optional private outline checker validates structure only. 中文：选题→实际试玩→独立研判分歧→原创决策→逐关大纲与玩法字段→真实首局；商业美术和版权未过不开发，用户确认后才实现，实玩未过不扩关。
 
 - **Hands-on comparator before design:** use [the actual competitor playthrough and original differentiation workflow](references/competitor-hands-on.md). Use lawful ordinary UI to play a scoped natural loop through actual result and deliberate replay; log identity, evidence and limits. Do not equate promo/video with personal play, AI with human retention, naturally displayed ad with ad testing, or copied expression with an original game. Optional offline check only reports consistency and private byte readback, never commercial or release approval. 中文：先真实试玩拆解五维及原创实验，无法访问如实标未试玩，不绕权限/广告/版权。
 - New game: define the audience, platform, budget and time. Research real comparable products and reviews, decide whether to build a small playable prototype or stop. Read [market-and-open-source.md](references/market-and-open-source.md).
