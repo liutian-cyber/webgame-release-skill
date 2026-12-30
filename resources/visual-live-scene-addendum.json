@@ -1,0 +1,20 @@
+{
+  "comparison_index": null,
+  "scope": null,
+  "actual_runtime_capture": false,
+  "same_camera_state": false,
+  "native_display_size": false,
+  "motion_candidate_sha256": null,
+  "motion_samples": [],
+  "foreground": null,
+  "reflection": null,
+  "geospatial": null,
+  "route": {
+    "budget_minutes": null,
+    "elapsed_minutes": null,
+    "decision": "HOLD",
+    "technical_status": "NOT_TESTED",
+    "maker_id": null,
+    "reviews": []
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "access": {
+    "status": "BLOCKED",
+    "evidence_sha256": null,
+    "rules_reviewed": false,
+    "no_bypass": true
+  },
+  "session": {
+    "kind": "NOT_PLAYED",
+    "scope": "REPRESENTATIVE_LOOP",
+    "identity_evidence_sha256": null,
+    "session_evidence_sha256": null,
+    "natural_ui_only": false,
+    "artifacts_privately_retained": false,
+    "events": [],
+    "claim": "SCOPED_PLAY",
+    "full_scope_evidence_sha256": null,
+    "coverage": {
+      "total_units": null,
+      "completed_units": null
+    },
+    "human_metrics_claim": false,
+    "commercial": {
+      "ad_status": "NOT_OBSERVED",
+      "ad_evidence_sha256": null,
+      "production_ad_interaction": false,
+      "artificial_traffic": false
+    },
+    "optional_branches": {
+      "hint": "NOT_OBSERVED",
+      "failure": "NOT_OBSERVED",
+      "save": "NOT_OBSERVED",
+      "audio": "NOT_OBSERVED"
+    }
+  },
+  "analysis": [
+    {
+      "dimension": "VISUAL",
+      "kind": "UNKNOWN",
+      "event_index": null,
+      "observation": "Not observed"
+    },
+    {
+      "dimension": "MECHANICS",
+      "kind": "UNKNOWN",
+      "event_index": null,
+      "observation": "Not observed"
+    },
+    {
+      "dimension": "PROGRESSION",
+      "kind": "UNKNOWN",
+      "event_index": null,
+      "observation": "Not observed"
+    },
+    {
+      "dimension": "REPLAY",
+      "kind": "UNKNOWN",
+      "event_index": null,
+      "observation": "Not observed"
+    },
+    {
+      "dimension": "MONETIZATION",
+      "kind": "UNKNOWN",
+      "event_index": null,
+      "observation": "Not observed"
+    }
+  ],
+  "adaptation": {
+    "original_hypothesis": null,
+    "copied_protected_content": null,
+    "originality_review_sha256": null,
+    "experiment": null,
+    "expected_observable": null,
+    "rollback": null,
+    "reviewer_id": null,
+    "maker_id": null,
+    "decision": "HOLD",
+    "review_evidence_sha256": null
+  },
+  "evidence_files": {}
+}
