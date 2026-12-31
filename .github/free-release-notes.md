@@ -1,5 +1,3 @@
-# v1.1.51 — Offline character authoring and protected-region LOD / 本地人物建模与重点区域保真
-
-- Separate exact-version GPL tool code used locally from licensed graphical components, authored output and independent third-party rights. Optional MPFB 2.0.18 route with official references, no bundled tool or source/character assets.
-- Verify actual low-poly loader evidence and matched face/eyes/hand/joint crops with source-frame bounds, planned visibility and occlusion evidence, distinct device declarations, and no cross-group crop reuse.
-- 34 fictional consistency cases; independently reproduced and repaired adversarial omissions. No authenticity, rights, artistic, physical-device or publishing certification. No real game, character or private evidence supplied.
+# v1.1.55: Evidence-driven iteration and first-use truth
+106-file original free edition. Includes the first-use and owner-veto gates, true simulation and complete legitimate competitive play; seven original game-specific mappings inspired by Lauren Tan (poteto) [pstack v0.15.51](https://github.com/cursor/plugins/tree/aa9d1dfec8a1e0a24e6cd71fb4f85d8ce66e75cb/pstack) (MIT). The full upstream index and license are referenced; no upstream code or runtime integration bundled. Queue and lease operations now reject unresolved effects as evidence of completion. 13 pre-fix counterexamples, 36 orchestration tests, 44 first-use fixture cases, and full existing regression suite passed. Synthetic evidence does not certify an external operation or a game's quality.
+中文：加入首局真实体验、玩家否决、竞品实玩和模拟真实性硬门；结合土豆姐方法形成原创解决闭环，并修复任务状态误报。完整保留旧版本。
