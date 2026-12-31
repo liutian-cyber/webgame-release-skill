@@ -1,0 +1,176 @@
+{
+  "schema": 1,
+  "candidate_sha256": null,
+  "environment_sha256": null,
+  "maker_id": null,
+  "revision": null,
+  "version_label": null,
+  "owner_user_id": null,
+  "first_use": {
+    "tester_id": null,
+    "tester_kind": null,
+    "actual_ui": null,
+    "ordinary_input": null,
+    "fresh_start": null,
+    "external_help": null,
+    "prior_source_or_script": null,
+    "prefilled_or_restored_state": null,
+    "injected_or_auto_completed": null,
+    "diagnostic_or_prototype": null,
+    "trace_sha256": null,
+    "stages": [
+      {
+        "stage": "GOAL",
+        "verdict": "NOT_TESTED",
+        "visible_cue": null,
+        "at_ms": null,
+        "evidence_sha256": null,
+        "ordinary_ui": null
+      },
+      {
+        "stage": "FIRST_ACTION",
+        "verdict": "NOT_TESTED",
+        "visible_cue": null,
+        "at_ms": null,
+        "evidence_sha256": null,
+        "ordinary_ui": null
+      },
+      {
+        "stage": "VISIBLE_OUTCOME",
+        "verdict": "NOT_TESTED",
+        "visible_cue": null,
+        "at_ms": null,
+        "evidence_sha256": null,
+        "ordinary_ui": null
+      },
+      {
+        "stage": "NEXT_ACTION",
+        "verdict": "NOT_TESTED",
+        "visible_cue": null,
+        "at_ms": null,
+        "evidence_sha256": null,
+        "ordinary_ui": null
+      }
+    ]
+  },
+  "feedback": {
+    "auditor_id": null,
+    "audit_sha256": null,
+    "history_complete": null,
+    "through_revision": null,
+    "latest_event_seq": null,
+    "candidate_frozen_after_event_seq": null,
+    "events": [],
+    "repair": null
+  },
+  "reference_fidelity": {
+    "player_id": null,
+    "player_kind": null,
+    "reference_identity_sha256": null,
+    "reference_version_evidence_sha256": null,
+    "reference_play_sha256": null,
+    "actual_full_core_loop": null,
+    "ordinary_input": null,
+    "external_video_or_concept_only": null,
+    "auto_or_injected": null,
+    "evidence_scope": null,
+    "shots": [
+      {
+        "role": "ENTRY",
+        "reference_sha256": null,
+        "candidate_capture_sha256": null,
+        "reference_version_evidence_sha256": null,
+        "candidate_sha256": null,
+        "environment_sha256": null,
+        "actual_runtime": null,
+        "same_state_context": null,
+        "actual_comparison_note": null,
+        "verdict": "NOT_TESTED"
+      },
+      {
+        "role": "GAMEPLAY",
+        "reference_sha256": null,
+        "candidate_capture_sha256": null,
+        "reference_version_evidence_sha256": null,
+        "candidate_sha256": null,
+        "environment_sha256": null,
+        "actual_runtime": null,
+        "same_state_context": null,
+        "actual_comparison_note": null,
+        "verdict": "NOT_TESTED"
+      },
+      {
+        "role": "CAMERA",
+        "reference_sha256": null,
+        "candidate_capture_sha256": null,
+        "reference_version_evidence_sha256": null,
+        "candidate_sha256": null,
+        "environment_sha256": null,
+        "actual_runtime": null,
+        "same_state_context": null,
+        "actual_comparison_note": null,
+        "verdict": "NOT_TESTED"
+      },
+      {
+        "role": "MATERIAL",
+        "reference_sha256": null,
+        "candidate_capture_sha256": null,
+        "reference_version_evidence_sha256": null,
+        "candidate_sha256": null,
+        "environment_sha256": null,
+        "actual_runtime": null,
+        "same_state_context": null,
+        "actual_comparison_note": null,
+        "verdict": "NOT_TESTED"
+      },
+      {
+        "role": "HUD",
+        "reference_sha256": null,
+        "candidate_capture_sha256": null,
+        "reference_version_evidence_sha256": null,
+        "candidate_sha256": null,
+        "environment_sha256": null,
+        "actual_runtime": null,
+        "same_state_context": null,
+        "actual_comparison_note": null,
+        "verdict": "NOT_TESTED"
+      },
+      {
+        "role": "ACTION_FEEDBACK",
+        "reference_sha256": null,
+        "candidate_capture_sha256": null,
+        "reference_version_evidence_sha256": null,
+        "candidate_sha256": null,
+        "environment_sha256": null,
+        "actual_runtime": null,
+        "same_state_context": null,
+        "actual_comparison_note": null,
+        "verdict": "NOT_TESTED"
+      },
+      {
+        "role": "RESULT",
+        "reference_sha256": null,
+        "candidate_capture_sha256": null,
+        "reference_version_evidence_sha256": null,
+        "candidate_sha256": null,
+        "environment_sha256": null,
+        "actual_runtime": null,
+        "same_state_context": null,
+        "actual_comparison_note": null,
+        "verdict": "NOT_TESTED"
+      }
+    ]
+  },
+  "world_truth": {
+    "declared_target": null,
+    "target_source_sha256": null,
+    "genre": null,
+    "actual_world": null,
+    "mechanics": null,
+    "actual_geometry": null,
+    "actual_3d_camera": null,
+    "forced_static_substitution": null,
+    "actual_input_result": null,
+    "evidence_sha256": null
+  }
+}
