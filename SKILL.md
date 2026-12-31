@@ -1,10 +1,10 @@
 ---
 name: webgame-release-skill
-description: Research, select, design, build, test, and release mobile-first HTML5 casual games. Use for new games or updates involving market evidence, visual direction and cover art, first-session playability, commercial asset rights, reproducible QA, ethical ads, marketplace packaging, post-launch organic discovery, and evidence-based iteration. Do not use for unrelated websites or equate a smoke test with market demand.
+description: Research, select, design, build, test, and release mobile-first HTML5 casual games. Use for new games or updates involving market evidence, tool selection, camera transitions, visual direction and cover art, first-session playability, commercial asset rights, reproducible QA, ethical ads, marketplace packaging, post-launch organic discovery, and evidence-based iteration. Do not use for unrelated websites or equate a smoke test with market demand.
 metadata:
-  version: "1.1.55"
+  version: "1.1.57"
   language: "en, zh-CN"
-  updated: "2026-12-30"
+  updated: "2026-12-31"
 ---
 
 # Webgame Release Skill | 网页小游戏研发发行标准
@@ -47,6 +47,8 @@ Before approval, use the independent [asset provenance evidence gate](references
 先观察两个同类免费公开游戏的实画面、定原创美术方向、做高质量可触控首屏与一局；独立审美验收实际360/390/桌面视口及操作反馈。审美P0未通过就不扩关、不交用户验收链接、不公开发布，功能通过不得抵消。用原创或许可明确的资产构建统一的配色、材质、按钮、图标、反馈与结算页；广告不能是通关必需项。海外市场默认英文，中文即切即用，按实际视口证据验收。
 
 ## 3. Build only what the gate needs | 研发门
+
+**Before adopting a library or changing a camera, renderer or touch control**, use [Tool fit and camera paths](references/tool-fit-and-camera.md) and the [trial record](resources/tool-fit.tsv). Compare baseline, direct integration and a minimal adaptation. Test every directed camera pair at intermediate poses, not just endpoints. No unverified license or device-performance claim. / 先用玩家能看见的问题选工具。以 camera-controls 为例，保留已有取景，验证整个转场；模型通过不等于真机通过。
 
 Read [production-and-technical-reuse.md](references/production-and-technical-reuse.md) to select the engine, reuse components and define MVP scope. For existing genres, read the matching section in [game-profiles.md](references/game-profiles.md). Split game rules, UI/state, assets, save/migration, audio and platform adapters. One owner per code or art edit; independent review. Preserve proven quality and avoid duplicate tests. For open-source learning, handle one bounded topic and relevant primary repository/revision/license at a time: report actual source observation → original adaptation hypothesis → independent before/after verification on the same frozen input → minimal applied change with measured result and rollback. Do not import code, change engines or expand scope merely because a repository is popular. Record a verified reusable lesson in the Skill only after the evidence is checked; mark untested proposals separately. See [raster visibility and visual regression](references/acceptance-checklist.md#raster-visibility-regression--栅格可见性回归). 中文：分批学习开源、逐项给出源/许可及拟应用点，独立用同条件前后实测，小改动真实应用并保存证据/回滚，确认后才沉淀Skill；不因星标数盲目迁移引擎。 Tools must be legal, authorized and within budget.
 
