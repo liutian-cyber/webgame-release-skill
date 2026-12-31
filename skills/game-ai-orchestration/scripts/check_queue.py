@@ -2,7 +2,7 @@
 """Offline orchestration task ledger validation and triage; no network or mutations."""
 import argparse, datetime as dt, json, re, sys
 from pathlib import Path
-from lease_gate import release_like
+from lease_gate import release_like, unresolved
 
 STATES = {"ready","running","verifying","blocked","external_wait","complete","cancelled"}
 OUTCOMES = {"success","retryable_failure","permission_required","service_unavailable","no_response","no_progress"}
@@ -33,6 +33,7 @@ def check(data, asof):
             if not nonempty(t.get(f)):errors.append(k+": missing "+f)
         st=t.get("status")
         if st not in STATES:errors.append(k+": invalid status");continue
+        if st in ("complete","cancelled","ready") and unresolved(t):errors.append(k+": unresolved operation/lease cannot be ready or terminal")
         for f in ("last_update","next_check"):
             if safe_time(t.get(f)) is None:errors.append(k+": invalid "+f)
         deadline=t.get("deadline")
@@ -43,7 +44,7 @@ def check(data, asof):
         if not isinstance(ac,list) or not ac or any(not isinstance(x,dict) or not nonempty(x.get("criterion")) or type(x.get("verified")) is not bool for x in ac):errors.append(k+": missing explicit acceptance criteria");ac=[]
         if st=="complete" and (not ac or not all(x["verified"] for x in ac) or not any(x.get("kind") in ("independent_test","authoritative_readback","verified_artifact") for x in ev)): errors.append(k+": completion requires all criteria and verified evidence")
         if st=="ready" and not nonempty(t.get("lane")):errors.append(k+": ready task needs a work lane before claim")
-        if st in ("running","verifying") or t.get("stale_lease") or t.get("uncertain_effect"):
+        if st in ("running","verifying") or unresolved(t):
             lane=t.get("lane")
             if not nonempty(lane):errors.append(k+": active task needs owned lane")
             elif lane in lanes:errors.append(k+": shared active lane conflicts with "+lanes[lane])
