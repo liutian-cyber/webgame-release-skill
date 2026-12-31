@@ -30,6 +30,9 @@ def release_like(t):
 def _require_nonrelease(t):
     if release_like(t):raise ValueError("task must be explicitly LOCAL or READ_ONLY; publisher writes use typed release wrapper")
 
+def unresolved(t):
+    return bool(t.get("lease") or t.get("stale_lease") or t.get("uncertain_effect"))
+
 def claim(ledger,key,worker,now,minutes=15):
     """General non-release task lease. Release tasks require separate platform preflight."""
     _require_nonrelease(task(ledger,key))
@@ -39,11 +42,11 @@ def _claim(ledger,key,worker,now,minutes=15):
     """Internal lease transition; release wrapper recomputes the platform gate first."""
     if not worker or not isinstance(minutes,int) or not 1<=minutes<=60:raise ValueError("invalid worker or lease time")
     rows=copy.deepcopy(ledger);t=task(rows,key)
-    if t.get("status")!="ready" or t.get("lease"):raise ValueError("not ready; reconcile prior lease")
-    if any(task(rows,d).get("status")!="complete" for d in t.get("dependencies",[])):
+    if t.get("status")!="ready" or unresolved(t):raise ValueError("not ready; reconcile prior lease/effect")
+    if any(task(rows,d).get("status")!="complete" or unresolved(task(rows,d)) for d in t.get("dependencies",[])):
         raise ValueError("unmet dependency")
     lane=t.get("lane")
-    if not lane or any(x is not t and x.get("lane")==lane and (x.get("status") in ("running","verifying") or x.get("stale_lease") or x.get("uncertain_effect")) for x in rows):
+    if not lane or any(x is not t and x.get("lane")==lane and (x.get("status") in ("running","verifying") or unresolved(x)) for x in rows):
         raise ValueError("lane occupied or missing")
     t["owner"]=worker;t["status"]="running";t["generation"]=t.get("generation",0)+1
     t["lease"]={"token":uuid.uuid4().hex,"expires_at":(now+dt.timedelta(minutes=minutes)).isoformat()}
@@ -63,6 +66,7 @@ def finish(ledger,key,token,now,acceptance,evidence):
     return _finish(ledger,key,token,now,acceptance,evidence)
 def _finish(ledger,key,token,now,acceptance,evidence):
     rows=copy.deepcopy(ledger);t=task(rows,key);owned(t,token,now)
+    if t.get("stale_lease") or t.get("uncertain_effect"):raise ValueError("reconcile prior unresolved effect/worker before finish")
     if not acceptance or not all(x.get("verified") is True and x.get("criterion") for x in acceptance):
         raise ValueError("unverified acceptance")
     if [x["criterion"] for x in acceptance]!=[x["criterion"] for x in t["acceptance"]]:
