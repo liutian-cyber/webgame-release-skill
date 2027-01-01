@@ -1,4 +1,7 @@
-# Camera paths and tool selection / 切镜与工具选型
-Compare the baseline, a direct library trial and a narrow adaptation before adopting code. Includes a bilingual test guide, editable TSV, input safeguards and Y8/TapTap packaging checks. Tested on an original car model: 20 of 36 direct paths clipped; retaining the existing framing prevented clipping at all sampled poses. This is a geometry check, not mobile frame rate or a certification. No third-party libraries, private game files or paid-only worksheets are in this archive.
+# Parallel work / 多任务并行
 
-用原车模核验三种画幅、四个机位。新增 108 文件免费版的工具对照流程、中间帧检查、手势保护和平台打包复核。实测只证明取景边界，不代表真机通过。保留旧版。
+Urgent requests add work without replacing open tasks. Run independent authorized steps together. Queue only the constrained step and record when it can resume. Respect explicit stops until the user restarts that scope. Track acknowledgments, verification and next steps per task.
+
+加急任务另编号，旧任务照常推进。互不依赖且已授权的步骤立即并行，只排队受影响的步骤并记录恢复条件。用户叫停哪一项就只停哪一项，未经明确重启不恢复。逐项保留双向回执、验证证据和下一步。
+
+Updated both skill entry points and README. This is workflow guidance, not a background service. / 本次只改两个技能入口和说明文档，不新增后台执行服务。

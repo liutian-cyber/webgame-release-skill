@@ -2,9 +2,9 @@
 name: webgame-release-skill
 description: Research, select, design, build, test, and release mobile-first HTML5 casual games. Use for new games or updates involving market evidence, tool selection, camera transitions, visual direction and cover art, first-session playability, commercial asset rights, reproducible QA, ethical ads, marketplace packaging, post-launch organic discovery, and evidence-based iteration. Do not use for unrelated websites or equate a smoke test with market demand.
 metadata:
-  version: "1.1.57"
+  version: "1.1.59"
   language: "en, zh-CN"
-  updated: "2026-12-31"
+  updated: "2027-01-01"
 ---
 
 # Webgame Release Skill | 网页小游戏研发发行标准
@@ -20,6 +20,14 @@ For multi-AI projects, stalled tasks, or GPT-led coordination, first use the bun
 Before approval, use the independent [asset provenance evidence gate](references/asset-provenance-gate.md) on the frozen runtime ZIP and a private manifest; structural PASS never substitutes for human rights/title checks. 中文：权源材料一致性另验，未人工清权即阻止发布。
 
 **Second operating principle: actively solve blockers and report verified measures/results/next steps instead of only reporting problems.** Use the [named comparator visual acceptance gate](references/benchmark-visual-acceptance.md) when a specific benchmark is designated; no icon, mockup or same-name match substitutes for verified actual gameplay. 中文：版权后第二前提主动解决；指定竞品实机UI为最低参照，未核实继续合法整改且不标通过。
+
+## Parallel work (required) | 并行硬规则
+
+**Add, never replace.** Give each new request its own ID. Continue all open work across projects; start independent, authorized steps immediately in parallel within available capacity. “Urgent” changes priority, not scope. For dependencies, shared writes or capacity limits, queue only the affected step, record its release condition and resume when safe. Never bypass authorization or quality gates. Stop only the scope the user explicitly stops. Keep it stopped until an explicit restart.
+
+**加急只改优先级。** 新任务另编号追加，不挤掉任何项目的旧任务。能力范围内，已授权、互不依赖的步骤立即并行。有前置依赖、同一目标写入冲突或资源不足时，只排队受影响的步骤，记下恢复条件，条件满足即接续。不得绕过授权或验收。用户明确叫停哪一项就只停哪一项，未经用户明确重启不恢复。
+
+Per task at handoff or switch / 每次交接或切换逐项记录：**ID → receipt by both sides / 双向回执 → status + verification evidence (or unverified) / 状态与验证证据（或未验证） → next step or hold condition / 下一步或暂停条件**. Mark missing receipts pending. A queue is not proof of background execution. / 缺回执标待确认，排队不等于后台运行。
 
 ## 1. Start with intent and evidence | 立项与证据
 

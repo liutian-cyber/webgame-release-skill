@@ -7,6 +7,14 @@ description: Use when coordinating multiple AI assistants or human collaborators
 
 Use the strongest **actually available** assistant as the coordinator. The goal is a finished, rights-safe playable game, not a desk full of AI conversations. A standalone ChatGPT chat, browser tool, native coding agent, provider API, and a manually supplied response are different capabilities. Never claim that a prompt sent was executed.
 
+## Parallel work (required) | 并行硬规则
+
+**Add, never replace.** Give each new request its own ID. Continue all open work across projects; start independent, authorized steps immediately in parallel within available capacity. “Urgent” changes priority, not scope. For dependencies, shared writes or capacity limits, queue only the affected step, record its release condition and resume when safe. Never bypass authorization or quality gates. Stop only the scope the user explicitly stops. Keep it stopped until an explicit restart.
+
+**加急只改优先级。** 新任务另编号追加，不挤掉任何项目的旧任务。能力范围内，已授权、互不依赖的步骤立即并行。有前置依赖、同一目标写入冲突或资源不足时，只排队受影响的步骤，记下恢复条件，条件满足即接续。不得绕过授权或验收。用户明确叫停哪一项就只停哪一项，未经用户明确重启不恢复。
+
+Per task at handoff or switch / 每次交接或切换逐项记录：**ID → receipt by both sides / 双向回执 → status + verification evidence (or unverified) / 状态与验证证据（或未验证） → next step or hold condition / 下一步或暂停条件**. Mark missing receipts pending. A queue is not proof of background execution. / 缺回执标待确认，排队不等于后台运行。
+
 ## Start here / 从这里开始
 
 1. Agree on target player, platform/device, actual reference game, an original differentiated core loop, a quality threshold and the authority to publish. Record the reference as a quality benchmark rather than permission to copy. Rights and playable quality are hard gates.
