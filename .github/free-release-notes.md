@@ -1,4 +1,6 @@
-# TapTap Android review recovery / 安卓复审经验
-An ordinary returned review was corrected by preserving attribution and license disclosures, updating the team's own explanatory UI and store text, and providing genuine same-version Simplified Chinese gameplay media. Android second-review approval and online/playability flags were observed; iOS/PC flags remained false. Actual launch and human-player metrics unverified, ads disabled. This is a historical anonymous example, not an approval guarantee. Separate endpoint evidence and reconcile unknown receipts before any retry.
+# Continuous drag checks / 连续拖动验收
+A trail can break even when the final pointer position is correct. The bilingual guide and offline checker cover delayed pointer events, coalesced samples, real turns in a path, cancellations and resource debits. Run the 12 synthetic checks with `node --test scripts/test_spatial_gesture_trace.mjs`.
 
-新增匿名安卓复审案例：署名位置及语言整改，保留权属与原素材，同版真实实战图和视频。安卓获准复审且后台显示在线及可玩标记；iOS、PC标记为否，实际启动与真人数据未验证，广告关闭。逐端验真，提交超时先读回，不重复提交。未加入任何第三方素材、代码或账户信息。
+Scope: single-pointer distance-only traces with fixed integer cost and no refill. The checker does not authenticate observations, test the device or prove geometry, performance or gameplay quality.
+
+新增双语指南和离线检查器，用 12 个合成用例核对延迟移动、合并事件、转角、取消和重复扣减。仅适用于单指、按距离触发、固定整数扣减且不补充资源的记录。检查通过不等于真机、命中、画质或玩法验收。没有用户轨迹或游戏素材。
