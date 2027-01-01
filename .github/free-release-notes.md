@@ -1,7 +1,4 @@
-# Parallel work / 多任务并行
+# TapTap Android review recovery / 安卓复审经验
+An ordinary returned review was corrected by preserving attribution and license disclosures, updating the team's own explanatory UI and store text, and providing genuine same-version Simplified Chinese gameplay media. Android second-review approval and online/playability flags were observed; iOS/PC flags remained false. Actual launch and human-player metrics unverified, ads disabled. This is a historical anonymous example, not an approval guarantee. Separate endpoint evidence and reconcile unknown receipts before any retry.
 
-Urgent requests add work without replacing open tasks. Run independent authorized steps together. Queue only the constrained step and record when it can resume. Respect explicit stops until the user restarts that scope. Track acknowledgments, verification and next steps per task.
-
-加急任务另编号，旧任务照常推进。互不依赖且已授权的步骤立即并行，只排队受影响的步骤并记录恢复条件。用户叫停哪一项就只停哪一项，未经明确重启不恢复。逐项保留双向回执、验证证据和下一步。
-
-Updated both skill entry points and README. This is workflow guidance, not a background service. / 本次只改两个技能入口和说明文档，不新增后台执行服务。
+新增匿名安卓复审案例：署名位置及语言整改，保留权属与原素材，同版真实实战图和视频。安卓获准复审且后台显示在线及可玩标记；iOS、PC标记为否，实际启动与真人数据未验证，广告关闭。逐端验真，提交超时先读回，不重复提交。未加入任何第三方素材、代码或账户信息。
