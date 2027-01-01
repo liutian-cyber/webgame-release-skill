@@ -2,7 +2,7 @@
 name: webgame-release-skill
 description: Research, select, design, build, test, and release mobile-first HTML5 casual games. Use for new games or updates involving market evidence, tool selection, camera transitions, visual direction and cover art, first-session playability, commercial asset rights, reproducible QA, ethical ads, marketplace packaging, post-launch organic discovery, and evidence-based iteration. Do not use for unrelated websites or equate a smoke test with market demand.
 metadata:
-  version: "1.1.63"
+  version: "1.1.65"
   language: "en, zh-CN"
   updated: "2027-01-01"
 ---
@@ -90,6 +90,8 @@ Read [acceptance-checklist.md](references/acceptance-checklist.md): P0 gate, P1 
 For a rendering or performance change, apply the [rendered-performance regression gate](references/acceptance-checklist.md#rendered-performance-regression--真实画面性能回归). An apparently faster blank or wrong layer is a failed test, not an improvement. For 3D render-pass or material/shadow changes, also apply [the renderer pass accounting gate](references/simulator-and-media-evidence.md#renderer-pass-accounting-and-material-preserving-optimization--渲染通道与材质保真). Match counter scope and preserve actual alpha/optical/depth/motion functions. A state-complete run with missing real middle or ending frames remains visual HOLD; counters alone do not establish phone FPS. 中文：优化先验证真实画面和动作完整；空白或错层产生的虚高帧率无效。
 
 For motion comfort and readable event feedback, use the independent [actual-motion and input gate](references/acceptance-checklist.md). Respect reduced-motion preference for nonessential animation, keep essential game motion and state feedback intact, convey critical information through text or shape as well as color, and measure reachable controls at the actual CSS size. 中文：必要动作保留、非必要景滚/粒子/抖动可减停；重要状态不可只靠颜色，实际测触控目标大小与重叠。
+
+Before optimizing geometry/contact work, use the [hit-equivalence comparison](references/hit-equivalence.md): preserve nearest surface, blockers, classification, effects, resource debit and ordered states on the same input; component counters are not device performance. / 命中提速前后逐样本核最近接触、遮挡、分类、实际效果、扣减及连续状态；组件计数不等真机速度。
 
 For distance-based gestures, [check spatial traces](references/spatial-gesture-trace.md). Measure spacing along the actual drag path. A late frame must not erase a real movement or spend a player's resources twice. / 连续拖动按实际折线路程取样。慢帧不能吞掉真实移动，也不应额外扣减资源。离线核对不代替真机验收。
 
