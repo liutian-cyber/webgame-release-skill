@@ -1,7 +1,5 @@
-# First independent decision / 首次独立判断
+# Webgame Release Skill v1.1.69 / 游戏研发发行技能
 
-Separate first explicit joint choice, revealing help (including no submission), actual closure and error recovery on the same frozen cases. Compare fixed-choice and clue-following policies without dropping unfinished cases; ordinary exploration and non-revealing replay do not count as commits. Atomic full-choice traces only; actual withdrawals and independently committed slots need a separate model. The bilingual guide and zero-dependency offline checker include 13 synthetic positive and negative tests. Run `node --test scripts/test_first_decision.mjs`.
+Per-change evidence and readback: distinguish realistic generated and camera-captured art; require full frozen scene or faction coverage, exact off-target pixels, old save and attribution, temporary transformation expiry, bosses/settlement and unchanged pause protection. For each confirmed change, keep bilingual Skill updates and same-project current-version X segments with matching images; authorized destinations only, exact readback and deduplication. UNKNOWN writes are not success. Includes an offline declaration checker with 22 fictional tests. No actual game approval, real-device performance, posting or publishing is inferred; prior versions and free/paid boundaries are retained.
 
-The checker compares declared traces only: no authentication of source events, actual game outcomes, human comprehension, learning gains, device performance or release.
-
-新增双语流程、零依赖检查器与13个合成测试：同题同口径分开首次明确联合提交、泄题帮助（含未提交）、最终结案和错后恢复，保留未结案；擦过或普通重听不算提交。仅支持完整原子提交，撤销或分槽需要独立模型。脚本不能证明真人学习效果、真机或发布。不含真实游戏资料。
+每次改动的生成、测试、确认、同步与逐端读回。写实生成不冒充实拍；找茬约定全景5+3、非目标像素、旧档和署名；射击全阵营、到期恢复、关底结算及原暂停阈值。Skill和X同版分项目、逐段对应真实图片，授权后同步、去重、未知不重提。22项虚构测试仅核声明，不证明实机、发行或真实玩家。专业版1.1.70对应共用免费核心，付费独立工具保持原样。
