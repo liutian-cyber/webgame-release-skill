@@ -140,3 +140,19 @@ Use this narrow procedure **only when an adequate local candidate was lost and a
 Copy the fictional fixture field shape in `scripts/test_recovered_runtime_release.py` privately. The narrow checker expects root-relative committed-file exports without .git internals, exactly reviewed runtime inventory and optional explicit recognized host metadata paths (hosting.json, .openai/hosting.json, .gitignore, .gitattributes); another metadata layout needs independent manual review, not a wildcard ignore or weakening the checker. It streams payload hashes/CRC, validates runtime paths with the existing offline handoff helper, requires full source-to-runtime projection and exact ZIP payload identity, and requires same existing listing/slot declarations plus the separately read-back archive's actual byte digest and size. It rejects same-file/hardlink readback but cannot prove a separately copied file originated from the official server. Per-host build identity/real natural play/save-relaunch/overlay are **declared** separate gates; reported failure or missing state remains a blocker. Output `RUNTIME_DISTRIBUTION_BYTES_CONSISTENT_ONLY` means record and supplied byte comparisons are internally consistent, not that source authority, download origin, actual host or release was authenticated. Use the underlying actual official evidence and independent owner/product/platform gates for any next action. A host save or overlay failure does not disappear because all 27 fictional archive tests pass. The checker reads private local files only, performs no network or upload, and never authorizes release.
 
 **中文：**临时机丢档后先从现有正式部署官方记录核**当时精确commit**，不是当前HEAD；授权恢复并逐字节验真实运行文件、版权/QA证据。用明确清单投影运行目录，排除经核实的宿主专用描述/Git元数据，不打包.git/秘密/证据；同内容重新压缩允许外层ZIP不同，但运行路径/每文件哈希/字节必须一致。保留旧包、原条目、价格、设置和回滚，只操作已授权原条目和槽位一次；官方支持下载时从正确最新槽位独立新下载并比外层SHA/大小，不拿本地副本/硬链接/原文件名冒充，未知结果先查不重传。随后进入真实iframe/平台预览确认确切新版本，普通输入实玩结算。宿主必须另测真实保存、刷新/重开恢复、动态安全区和平台遮挡；实玩成功但刷新丢档或按钮被平台挡住仍失败HOLD，不称已修复；使用经核实当前官方SDK/安全区能力，不注入不越权。真实发布状态、存档、视觉、真设备、用户 QA、权属互不抵消。离线仅核声明和字节，一切真实来源与权限须独立核验。
+
+
+## Per-endpoint acceptance | 逐端验收
+
+One row per platform, device endpoint, version and observation time. Keep exact IDs, screenshots, payloads and hashes privately, not in public examples. Do not infer one endpoint from another. Verify field semantics in the current official interface/documentation.
+
+| Separate evidence / 独立证据 | What to record / 实际填写 |
+|---|---|
+| Review / 审核 | Official decision and scope, candidate and timestamp. Approval is not publication. |
+| Published/version / 发布 | Official release state and exact version, distinguishing current live from approved candidate. |
+| Trial/playability flag / 试玩版可玩标记 | Android, iOS, PC or other endpoint separately; true/false/unknown. A flag is not actual launch. |
+| Store visibility / 商店可见 | Official visibility flag and current version state; distinguish public access checked from dashboard-only. |
+| Actual start and play / 实际启动试玩 | Authorized ordinary entry, exact endpoint/version and visible first interaction/result; distinguish internal QA from a human player. Untested means unverified. |
+| Metrics and ads / 数据与广告 | Source, period, scope and actual metrics (views/clicks/players/playtime/retention/downloads if reported), no missing-to-zero conversion, no inferred player totals. Ads enabled/disabled and certification separate. |
+
+中文：逐端记审核、正式版本状态、试玩可玩标记、商店可见、实际启动与实玩、真实数据，分别填证据时间和未核验项。审核通过不等于上线，后台在线或可玩标记不等于实际启动，商店可见/曝光/点击/内部启动不等于真人数。关广告不代表广告测试通过。未知提交结果先锁定写入、官方读回并确认无旧效果，不重复提交；按现行官方要求与授权再决定是否重试。

@@ -1,9 +1,9 @@
 {
-  "version": "1.1.59",
-  "tag": "v1.1.59",
-  "asset": "dist/webgame-release-skill-v1.1.59.zip",
-  "sha256": "d07871d64d1b45af2c24aed518253d106df54c96f3189f18aff9e831672ad974",
-  "size": 425332,
+  "version": "1.1.61",
+  "tag": "v1.1.61",
+  "asset": "dist/webgame-release-skill-v1.1.61.zip",
+  "sha256": "426e5e5874ea4d118141b92cec0b45b5bd4c0c5ae929c8aaae64a6a1895b6136",
+  "size": 427737,
   "files": [
     "README.md",
     "SKILL.md",
