@@ -2,7 +2,7 @@
 name: webgame-release-skill
 description: Research, select, design, build, test, and release mobile-first HTML5 casual games. Use for new games or updates involving market evidence, tool selection, camera transitions, visual direction and cover art, first-session playability, commercial asset rights, reproducible QA, ethical ads, marketplace packaging, post-launch organic discovery, and evidence-based iteration. Do not use for unrelated websites or equate a smoke test with market demand.
 metadata:
-  version: "1.1.71"
+  version: "1.1.73"
   language: "en, zh-CN"
   updated: "2027-01-02"
 ---
@@ -90,6 +90,8 @@ Read [acceptance-checklist.md](references/acceptance-checklist.md): P0 gate, P1 
 For a rendering or performance change, apply the [rendered-performance regression gate](references/acceptance-checklist.md#rendered-performance-regression--真实画面性能回归). An apparently faster blank or wrong layer is a failed test, not an improvement. For 3D render-pass or material/shadow changes, also apply [the renderer pass accounting gate](references/simulator-and-media-evidence.md#renderer-pass-accounting-and-material-preserving-optimization--渲染通道与材质保真). Match counter scope and preserve actual alpha/optical/depth/motion functions. A state-complete run with missing real middle or ending frames remains visual HOLD; counters alone do not establish phone FPS. 中文：优化先验证真实画面和动作完整；空白或错层产生的虚高帧率无效。
 
 For motion comfort and readable event feedback, use the independent [actual-motion and input gate](references/acceptance-checklist.md). Respect reduced-motion preference for nonessential animation, keep essential game motion and state feedback intact, convey critical information through text or shape as well as color, and measure reachable controls at the actual CSS size. 中文：必要动作保留、非必要景滚/粒子/抖动可减停；重要状态不可只靠颜色，实际测触控目标大小与重叠。
+
+For visual hints, see [Visible hints, not automatic answers / 明显提示不代答](references/hint-visibility.md). Verify paired alignment, contrast, hollow nonblocking rings, persistence without new charges, actual tap completion and reset. / 双图对位、深浅可见、空心不拦点、持续提示不重扣、实点才消退、换题清空。
 
 For timed stage scores, replays or local leaderboards, see [Stage bests on this device / 本机分关成绩榜](references/stage-bests.md). Check valid clears, clock precision, ties and one best per stage per mode against actual short-screen controls and independent storage reads. / 分关计分、重玩或本机榜须验有效通关、计时取整、同分、各模式分关最佳，短屏实点并独立读档。
 
