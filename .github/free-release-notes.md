@@ -1,5 +1,5 @@
-# v1.1.71 · Stage bests on this device / 本机分关成绩榜
+# v1.1.73 · Visible hints, not automatic answers / 明显提示不代答
 
-Distinguish this clear, stage best and sum of stage bests. Replay synthetic transitions offline to catch duplicate credit, lower overwrites, clock rounding, mixed modes and false persistence. Includes a bilingual guide, Node.js reference checker and 35 synthetic tests. Checks supplied records, not gameplay, publication or user activity.
+Bilingual acceptance card and offline checker with 26 synthetic tests for paired nonblocking rings, motion, charges, and actual hit/reset declarations. Checks recorded consistency only, not mobile gameplay.
 
-区分本次得分、该关最佳和各关最佳合计。离线复算合成记录，识别重复加分、低分覆盖、计时取整错误、混排和错误存档声明。附双语指南、Node.js 参考验算器及 35 项合成测试。只核对输入记录，不证明真实试玩、上架或玩家活跃。
+双语验收卡、离线声明检查器及 26 项合成测试。双图空心不拦点、减动效、提示不重扣、实点与换题清空。只核记录，不证明手机实玩通过。
