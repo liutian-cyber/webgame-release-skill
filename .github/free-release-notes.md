@@ -1,5 +1,5 @@
-# Webgame Release Skill v1.1.69 / 游戏研发发行技能
+# v1.1.71 · Stage bests on this device / 本机分关成绩榜
 
-Per-change evidence and readback: distinguish realistic generated and camera-captured art; require full frozen scene or faction coverage, exact off-target pixels, old save and attribution, temporary transformation expiry, bosses/settlement and unchanged pause protection. For each confirmed change, keep bilingual Skill updates and same-project current-version X segments with matching images; authorized destinations only, exact readback and deduplication. UNKNOWN writes are not success. Includes an offline declaration checker with 22 fictional tests. No actual game approval, real-device performance, posting or publishing is inferred; prior versions and free/paid boundaries are retained.
+Distinguish this clear, stage best and sum of stage bests. Replay synthetic transitions offline to catch duplicate credit, lower overwrites, clock rounding, mixed modes and false persistence. Includes a bilingual guide, Node.js reference checker and 35 synthetic tests. Checks supplied records, not gameplay, publication or user activity.
 
-每次改动的生成、测试、确认、同步与逐端读回。写实生成不冒充实拍；找茬约定全景5+3、非目标像素、旧档和署名；射击全阵营、到期恢复、关底结算及原暂停阈值。Skill和X同版分项目、逐段对应真实图片，授权后同步、去重、未知不重提。22项虚构测试仅核声明，不证明实机、发行或真实玩家。专业版1.1.70对应共用免费核心，付费独立工具保持原样。
+区分本次得分、该关最佳和各关最佳合计。离线复算合成记录，识别重复加分、低分覆盖、计时取整错误、混排和错误存档声明。附双语指南、Node.js 参考验算器及 35 项合成测试。只核对输入记录，不证明真实试玩、上架或玩家活跃。
